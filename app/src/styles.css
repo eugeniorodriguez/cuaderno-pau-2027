@@ -90,3 +90,20 @@ button { font: inherit; cursor: pointer; }
 .wiki code { font-family: var(--mono); font-size: .88em; background: var(--superficie); border: 1px solid var(--borde); padding: 0 4px; border-radius: 4px; }
 .wiki .roto { color: var(--acento); text-decoration: underline dotted; }
 .lateral ul { padding-left: 1.1em; margin: 0 0 14px; }
+
+/* ---------- Temario ---------- */
+.enlace { text-decoration: none; color: var(--texto); transition: border-color .15s; }
+.enlace:hover { border-color: var(--acento); }
+.apagada { opacity: .55; box-shadow: none; }
+.volver { display: inline-block; margin-bottom: 8px; text-decoration: none; font-size: .9rem; }
+.pestanas { display: flex; gap: 6px; margin: 16px 0; border-bottom: 1px solid var(--borde); }
+.pestanas button { background: none; border: 0; border-bottom: 3px solid transparent; padding: 8px 12px; color: var(--suave); font-weight: 600; }
+.pestanas button.activa { color: var(--acento); border-bottom-color: var(--acento); }
+.tema-cuerpo { display: grid; gap: 16px; }
+@media (min-width: 900px) { .tema-cuerpo { grid-template-columns: 1fr 240px; align-items: start; } .tema-cuerpo .puntos { order: 2; position: sticky; top: 70px; } }
+.puntos ol { margin: 0; padding-left: 1.2em; }
+.puntos li { margin: 4px 0; }
+.wiki h2[id] { scroll-margin-top: 70px; }
+.anterior-siguiente { display: flex; justify-content: space-between; gap: 12px; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--borde); font-size: .9rem; }
+.anterior-siguiente a { text-decoration: none; max-width: 48%; }
+.anterior-siguiente a:last-child { text-align: right; }

@@ -14,7 +14,13 @@ La base de conocimiento para preparar la PAU de Andalucía (junio de 2027). Se c
 - [[log]]: registro de cada ingesta.
 
 ## Asignaturas
-*(Vacío. Se crean en la fase 2, una página por asignatura en `asignaturas/`, a partir de las orientaciones oficiales.)*
+- [[historia-de-espana]] (29 temas)
+- [[lengua-castellana-y-literatura-ii]] (23 temas)
+- El resto, en cuanto se puedan descargar sus orientaciones oficiales (ver [[hot]]).
+
+## Fuentes
+- [[his-orientaciones-2026-2027]] · [[len-orientaciones-2026-2027]]
+- [[pau-tabla-junta]] · [[pau-catalogo]] · [[matesenaccion-conceptos]]
 
 ## Secciones de la wiki
 - `fuentes/`: una página por archivo de `raw/`.

@@ -23,8 +23,29 @@ export const paginas = Object.fromEntries(Object.entries(archivos).map(([ruta, t
   const { meta, cuerpo } = leerFrontmatter(texto);
   const titulo = cuerpo.match(/^# (.+)$/m)?.[1] ?? nombre;
   const enlaces = [...cuerpo.matchAll(/\[\[([^\]|#]+)/g)].map((x) => x[1].trim());
-  return [nombre, { nombre, carpeta, meta, cuerpo, titulo, enlaces }];
+  const asignatura = meta.tipo === "asignatura" ? nombre : carpeta.split("/")[1] ?? null;
+  return [nombre, { nombre, carpeta, meta, tipo: meta.tipo, asignatura, cuerpo, titulo, enlaces }];
 }));
+
+/** Dónde se abre cada página: los temas y las asignaturas en Temario; el resto, en Wiki. */
+export function rutaDe(p) {
+  if (p.tipo === "tema") return `#/temario/${p.asignatura}/${p.nombre}`;
+  if (p.tipo === "asignatura") return `#/temario/${p.nombre}`;
+  return `#/wiki/${encodeURIComponent(p.nombre)}`;
+}
+
+/** Temas de una asignatura, en orden (el número tNN va en el nombre). */
+export const temasDe = (asig) => Object.values(paginas)
+  .filter((p) => p.tipo === "tema" && p.asignatura === asig)
+  .sort((a, b) => a.nombre.localeCompare(b.nombre));
+
+/** Parte el cuerpo por sus títulos «## …»: [{ titulo, id, md }]. Lo de antes del primer título va con titulo "". */
+export function secciones(cuerpo) {
+  const partes = cuerpo.split(/^## (.+)$/m);
+  const lista = [{ titulo: "", id: "", md: partes[0] }];
+  for (let i = 1; i < partes.length; i += 2) lista.push({ titulo: partes[i].trim(), id: slug(partes[i]), md: partes[i + 1] });
+  return lista;
+}
 
 /** Páginas que enlazan a la página dada (enlaces entrantes). */
 export const enlazadoDesde = (nombre) => Object.values(paginas).filter((p) => p.enlaces.includes(nombre));
@@ -38,40 +59,40 @@ function enLinea(t) {
     .replace(/\*(.+?)\*/g, "<em>$1</em>")
     .replace(/\[\[([^\]|#]+)(?:#([^\]|]+))?(?:\|([^\]]+))?\]\]/g, (_, nombre, seccion, texto) => {
       const p = paginas[nombre.trim()];
-      const destino = `#/wiki/${encodeURIComponent(nombre.trim())}${seccion ? "/" + slug(seccion) : ""}`;
+      const destino = p ? rutaDe(p) + (seccion ? "/" + slug(seccion) : "") : "";
       return p ? `<a href="${destino}">${texto ?? esc(p.titulo)}</a>` : `<span class="roto" title="Enlace roto">${texto ?? nombre}</span>`;
     });
 }
 
-/** Markdown mínimo y seguro: se escapa TODO primero y luego títulos, listas, citas, negritas y [[wikilinks]]. */
+/** Markdown mínimo y seguro: se escapa TODO primero y luego títulos, listas (anidadas), citas, negritas y [[wikilinks]]. */
 export function aHtml(md) {
-  let html = "", lista = null, parrafo = [];
-  // Las líneas seguidas forman un solo párrafo, como en cualquier Markdown.
-  const cerrar = () => {
-    if (lista) { html += `</${lista}>`; lista = null; }
-    if (parrafo.length) { html += `<p>${enLinea(parrafo.join(" "))}</p>`; parrafo = []; }
-  };
+  let html = "", parrafo = [];
+  const pila = []; // listas abiertas: [{ tipo, nivel }]
+  const cerrarListas = (hasta = -1) => { while (pila.length && pila.at(-1).nivel > hasta) html += `</li></${pila.pop().tipo}>`; };
+  const cerrarParrafo = () => { if (parrafo.length) { html += `<p>${enLinea(parrafo.join(" "))}</p>`; parrafo = []; } };
   for (const crudo of esc(md).split("\n")) {
     const l = crudo.trimEnd();
     let m;
-    if (!l.trim()) { cerrar(); continue; }
+    if (!l.trim()) { cerrarParrafo(); cerrarListas(); continue; }
     if ((m = l.match(/^(#{1,4}) (.+)/))) {
-      cerrar();
+      cerrarParrafo(); cerrarListas();
       const n = Math.min(m[1].length + 1, 4);
       html += `<h${n} id="${slug(m[2])}">${enLinea(m[2])}</h${n}>`;
       continue;
     }
-    if ((m = l.match(/^&gt; (.+)/))) { cerrar(); html += `<blockquote>${enLinea(m[1])}</blockquote>`; continue; }
-    if ((m = l.match(/^\s*(- |\d+\. )(.+)/))) {
-      const tipo = m[1] === "- " ? "ul" : "ol";
-      if (lista !== tipo) { cerrar(); lista = tipo; html += `<${tipo}>`; }
-      parrafo = [];
-      html += `<li>${enLinea(m[2])}</li>`;
+    if ((m = l.match(/^&gt; (.+)/))) { cerrarParrafo(); cerrarListas(); html += `<blockquote>${enLinea(m[1])}</blockquote>`; continue; }
+    if ((m = l.match(/^( *)(- |\d+\. )(.+)/))) {
+      cerrarParrafo();
+      const nivel = Math.floor(m[1].length / 2), tipo = m[2] === "- " ? "ul" : "ol";
+      if (pila.length && pila.at(-1).nivel === nivel && pila.at(-1).tipo !== tipo) cerrarListas(nivel - 1);
+      if (!pila.length || pila.at(-1).nivel < nivel) { html += `<${tipo}><li>`; pila.push({ tipo, nivel }); }
+      else { cerrarListas(nivel); html += `</li><li>`; }
+      html += enLinea(m[3]);
       continue;
     }
-    if (lista) cerrar();
+    cerrarListas();
     parrafo.push(l.trim());
   }
-  cerrar();
+  cerrarParrafo(); cerrarListas();
   return html;
 }

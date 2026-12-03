@@ -27,7 +27,6 @@ raw/                 fuentes originales, inmutables
 wiki/                la base de conocimiento (se puede abrir con Obsidian)
   index.md · hot.md · log.md
   fuentes/ asignaturas/ temario/<asig>/ ejercicios/<asig>/ examenes/<asig>/ conceptos/<asig>/<bloque>/
-wiki-v1/             wiki anterior (Historia de España y Lengua II), pendiente de migrar al formato nuevo
 scripts/             scraping de la web oficial y de matesenaccion.com
 app/                 la web: React 18 + Vite (más adelante Firebase, PWA y el bot en app/bot/)
   src/domain/        datos, rutas y la lectura de la wiki (wiki.js)
@@ -48,12 +47,13 @@ app/                 la web: React 18 + Vite (más adelante Firebase, PWA y el b
 ## Cómo se trabaja
 - Desarrollo: `npm --prefix app run dev` → http://localhost:5174 (sin `.env` arranca en **modo local**, con los datos en memoria).
 - Compilar: `npm --prefix app run build` (tiene que acabar sin errores antes de dar algo por terminado).
+- Lint de la wiki: `python3 .claude/skills/ingesta-wiki/lint.py` (0 errores antes de dar algo por terminado; informa de las cifras).
 - Descargar fuentes oficiales: `node scripts/scraping-examenes.mjs` (despacio, con reintentos y copia local; reintenta solo lo que falta).
 - Publicar: `firebase deploy --only hosting` (proyecto `cuaderno-pau-2027`, sirve `app/dist`). En la fase 6 pasa a hacerlo la skill `publicar`.
 
 ## Fases (PROMPT.md §8)
-1. Esqueleto ← **aquí**
-2. Fuentes oficiales y una página por asignatura
+1. Esqueleto ✔
+2. Fuentes oficiales y una página por asignatura ← **aquí** (Historia y Lengua hechas; el resto espera a la web de la Junta)
 3. Firebase + Auth + reglas + PWA
 4. Bot con NVIDIA (middleware local + Cloudflare Worker)
 5. Primer tema real

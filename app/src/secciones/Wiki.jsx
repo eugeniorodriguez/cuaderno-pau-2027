@@ -1,5 +1,5 @@
 // Wiki: la base de conocimiento completa. Al lado de cada página, las que la enlazan.
-import { paginas, enlazadoDesde, aHtml } from "../domain/wiki.js";
+import { paginas, enlazadoDesde, aHtml, rutaDe } from "../domain/wiki.js";
 import { useEffect } from "react";
 
 export default function Wiki({ ruta }) {
@@ -14,7 +14,7 @@ export default function Wiki({ ruta }) {
       <aside className="tarjeta lateral">
         <div className="etiqueta">Enlazan aquí</div>
         {entrantes.length
-          ? <ul>{entrantes.map((e) => <li key={e.nombre}><a href={`#/wiki/${e.nombre}`}>{e.titulo}</a></li>)}</ul>
+          ? <ul>{entrantes.map((e) => <li key={e.nombre}><a href={rutaDe(e)}>{e.titulo}</a></li>)}</ul>
           : <p className="suave">Ninguna página todavía.</p>}
         <div className="etiqueta">Archivo</div>
         <p className="suave mono">wiki/{p.carpeta ? p.carpeta + "/" : ""}{p.nombre}.md</p>

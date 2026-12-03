@@ -7,14 +7,16 @@ fecha_actualizacion: 2026-12-03
 ---
 # En qué punto estamos
 
-**Fase actual:** 1 · Esqueleto (pendiente de validar).
+**Fase actual:** 2 · Fuentes oficiales (a medias: la web de la Junta no responde).
 
 ## Hecho
-- Estructura de carpetas (`raw/`, `wiki/`, `scripts/`, `app/`) y app React en modo local con las secciones vacías.
+- Fase 1 validada: estructura de carpetas y app React en modo local.
+- [[historia-de-espana]] (29 temas) y [[lengua-castellana-y-literatura-ii]] (23 temas), migradas de la wiki anterior al formato de temario. Todos los temas están en **borrador**: los redactó Claude a partir de [[his-orientaciones-2026-2027]] y [[len-orientaciones-2026-2027]] y falta que los revise alguien que sepa de la materia.
+- Páginas de fuente para todo lo que hay en `raw/` y lint sin errores.
 
 ## Pendiente
-- **Fase 2 · Fuentes oficiales.** La web de la Junta no responde: solo tenemos las orientaciones de Historia de España y de Lengua II (`raw/pau/`).
-- **Migrar `wiki-v1/`**: 54 páginas de Historia de España y Lengua II redactadas con el formato anterior. Hay que pasarlas a `asignaturas/`, `temario/` y `conceptos/` con el frontmatter nuevo y la densidad de enlaces que pide el lint.
+- **Descargar el resto de orientaciones y los exámenes 2024-2026.** juntadeandalucia.es y su espejo distritounicoandaluz.es cortan la conexión desde este ordenador (probablemente bloquearon la IP tras el scraping). Hay que probar desde otra red o bajarlos a mano a `raw/inbox/`.
+- Avisos del lint: los temas tienen 3-5 enlaces (piden 8) y pocos entrantes. Se resuelve en la fase 5, con las páginas de conceptos.
 
 ## Por decidir
 - Asignatura del directo del 18 de diciembre (en las diapositivas pone Biología).

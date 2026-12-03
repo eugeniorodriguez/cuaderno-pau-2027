@@ -1,6 +1,8 @@
 // Portada: cuenta atrás a la PAU, próximos exámenes y lo último añadido.
 import { FECHA_PAU, agenda } from "../domain/datos.js";
 import { paginas } from "../domain/wiki.js";
+
+const nTemas = Object.values(paginas).filter((p) => p.tipo === "tema").length;
 import Vacio from "../componentes/Vacio.jsx";
 
 export default function Portada() {
@@ -21,9 +23,9 @@ export default function Portada() {
           {agenda.length ? null : <Vacio titulo="Sin exámenes apuntados" fase={3}>Los apuntarás en la Agenda.</Vacio>}
         </section>
         <section className="tarjeta">
-          <div className="etiqueta">En la wiki</div>
-          <p className="cifra">{Object.keys(paginas).length} <small>páginas</small></p>
-          <a href="#/wiki">Abrir la wiki →</a>
+          <div className="etiqueta">Temario</div>
+          <p className="cifra">{nTemas} <small>temas · {Object.keys(paginas).length} páginas en la wiki</small></p>
+          <a href="#/temario">Abrir el temario →</a>
         </section>
       </div>
     </>
