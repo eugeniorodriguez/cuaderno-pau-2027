@@ -15,8 +15,8 @@ const FUENTE = "https://www.juntadeandalucia.es/economiaconocimientoempresasyuni
 const BASE = new URL(".", FUENTE).href;
 const AÑOS = ["2024", "2025", "2026"];
 const RAIZ = path.resolve(import.meta.dirname, "..");
-const DESTINO = path.join(RAIZ, "public", "examenes");
-const CATALOGO = path.join(RAIZ, "public", "datos", "asignaturas.json");
+const DESTINO = path.join(RAIZ, "raw", "pau");
+const CATALOGO = path.join(RAIZ, "raw", "pau", "catalogo.json");
 const soloCatalogo = process.argv.includes("--solo-catalogo");
 
 // Asignaturas por itinerario (nombre tal como aparece en la tabla de la Junta).
@@ -52,7 +52,7 @@ async function pedir(url, intentos = 4) {
 }
 const limpiar = (s) => s.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 
-const COPIA = path.join(RAIZ, "fuentes", "tabla-junta.html");
+const COPIA = path.join(RAIZ, "raw", "pau", "tabla-junta.html");
 
 async function leerTabla() {
   let bytes;
@@ -62,7 +62,7 @@ async function leerTabla() {
     await writeFile(COPIA, bytes); // copia local por si la web no responde otro día
   } catch (e) {
     if (!existsSync(COPIA)) throw e;
-    console.warn("⚠️  La web no responde: uso la copia guardada en fuentes/tabla-junta.html");
+    console.warn("⚠️  La web no responde: uso la copia guardada en raw/pau/tabla-junta.html");
     bytes = await readFile(COPIA);
   }
   const html = new TextDecoder("latin1").decode(bytes); // la página está en ISO-8859-1
@@ -120,7 +120,7 @@ for (const [id, it] of Object.entries(ITINERARIOS)) {
       const f = path.join(dir, "orientaciones-2026-2027.pdf");
       try { if (await descargar(fila.orientaciones, f)) console.log(`  ↓ ${nombre}: orientaciones`); }
       catch (e) { console.warn(`  ✗ ${nombre} orientaciones: ${e.cause?.code ?? e.message}`); pendientes++; }
-      if (existsSync(f)) a.orientaciones = `examenes/${s}/orientaciones-2026-2027.pdf`;
+      if (existsSync(f)) a.orientaciones = `raw/pau/${s}/orientaciones-2026-2027.pdf`;
     }
     for (const año of AÑOS) {
       const url = fila.examenes[año];
@@ -135,7 +135,7 @@ for (const [id, it] of Object.entries(ITINERARIOS)) {
       }
       const archivos = await pdfsDe(dirAño);
       if (archivos.length) {
-        a.examenes.push({ año, archivos: archivos.map((f) => ({ nombre: path.basename(f, ".pdf"), ruta: `examenes/${s}/${año}/${f}` })) });
+        a.examenes.push({ año, archivos: archivos.map((f) => ({ nombre: path.basename(f, ".pdf"), ruta: `raw/pau/${s}/${año}/${f}` })) });
       }
     }
     asignaturas.push(a);
@@ -146,5 +146,5 @@ for (const [id, it] of Object.entries(ITINERARIOS)) {
 await mkdir(path.dirname(CATALOGO), { recursive: true });
 await writeFile(CATALOGO, JSON.stringify(catalogo, null, 2));
 const total = catalogo.itinerarios.flatMap((i) => i.asignaturas).reduce((n, a) => n + a.examenes.reduce((m, e) => m + e.archivos.length, 0), 0);
-console.log(`✔ Catálogo: ${total} PDFs → public/datos/asignaturas.json`);
+console.log(`✔ Catálogo: ${total} PDFs → raw/pau/catalogo.json`);
 if (pendientes) { console.log(`⏳ Faltan ${pendientes} descargas: vuelve a ejecutar el script más tarde.`); process.exit(3); }

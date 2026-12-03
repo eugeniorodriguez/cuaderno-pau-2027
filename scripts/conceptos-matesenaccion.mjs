@@ -1,5 +1,5 @@
 // Trae los conceptos de Matemáticas de 2º de Bachillerato desde matesenaccion.com
-// (explicación, animaciones y vídeos por concepto) y los guarda en public/datos/conceptos.json.
+// (explicación, animaciones y vídeos por concepto) y los guarda en raw/matesenaccion/conceptos.json.
 //
 //   node scripts/conceptos-matesenaccion.mjs
 
@@ -9,7 +9,7 @@ import path from "node:path";
 
 const SITIO = "https://matesenaccion.com";
 const RAIZ = path.resolve(import.meta.dirname, "..");
-const SALIDA = path.join(RAIZ, "public", "datos", "conceptos.json");
+const SALIDA = path.join(RAIZ, "raw", "matesenaccion", "conceptos.json");
 const CURSOS = { "2bach": "matematicas-ii", "2ccss": "matematicas-aplicadas-a-las-cc-sociales-ii" };
 
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -41,4 +41,4 @@ for (const url of urls) {
 
 await mkdir(path.dirname(SALIDA), { recursive: true });
 await writeFile(SALIDA, JSON.stringify(salida, null, 2));
-console.log(`✔ ${urls.length} conceptos → public/datos/conceptos.json`);
+console.log(`✔ ${urls.length} conceptos → raw/matesenaccion/conceptos.json`);

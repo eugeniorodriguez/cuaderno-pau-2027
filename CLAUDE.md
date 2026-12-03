@@ -1,40 +1,60 @@
-# App de la charla · IES Alguadaíra 2026
+# Cuaderno PAU 2027
 
-Esta app se construye **en directo** durante una charla para alumnos de 2º de Bachillerato (17–18 años).
-Los alumnos la usan desde el móvil mientras ven en el proyector cómo Claude la amplía.
+App para preparar la PAU de Andalucía (junio de 2027): temario explicado, exámenes resueltos, una wiki de conceptos
+enlazados, agenda, progreso y un bot de ayuda. Se construye siguiendo el encargo de [PROMPT.md](PROMPT.md), por fases.
 
-## Reglas importantes
-- **Todo anónimo.** Nunca pidas nombres, correos, fotos ni ningún dato personal.
-- **Moderación.** Cualquier texto escrito por alumnos que se muestre a los demás o en el proyector debe quedar pendiente hasta que el admin lo apruebe en /admin.
-- **Cambios pequeños y rápidos.** Estamos en directo: prioriza que funcione a la primera. No reestructures lo que ya existe.
-- Interfaz y textos en **español**, pensada primero para **móvil**.
-- Comprueba que no hay errores antes de decir que está listo.
+**Escribe siempre en español**: código comentado, textos, commits y páginas. Si delegas en subagentes, diles
+literalmente «Escribe todo en español».
+
+## Principios (mandan sobre todo lo demás)
+1. **Las fuentes son sagradas.** `raw/` nunca se edita; todo lo demás se deriva de ahí.
+2. **No inventes el temario.** Lo que entra en la PAU sale de las orientaciones oficiales (`raw/pau/`). Si algo no está, «pendiente de verificar».
+3. **Recalcula todo.** Ningún resultado se copia sin comprobarlo. Las erratas se anotan en la página de la fuente.
+4. **Explica para que se entienda**: intuición → fórmula → ejemplo resuelto → errores típicos → preguntas de comprobación.
+5. **Las claves nunca llegan al navegador** ni al repositorio (`.env*` está en `.gitignore`). Los secretos se guardan en 1Password.
+6. **Lee de verdad los documentos con imágenes**, página a página.
+7. **Nada de datos personales** de nadie en la app ni en el repositorio.
+8. Trabaja **por fases**: al acabar cada una, enséñala (captura en escritorio y en móvil) y para hasta que se valide.
 
 ## Estructura
-- `public/index.html` + `js/alumno.js`: vista del móvil.
-- `public/presentar.html` + `js/presentar.js`: el proyector (diapositivas de `js/slides.js`).
-- `public/admin.html` + `js/admin.js`: panel del presentador (control, notas, moderación).
-- `js/firebase.js`: conexión. **Importa siempre de aquí** (reexporta todo Firestore, más `db`, `auth`).
-- `js/estado.js`: utilidades (`esc()` para escapar HTML: úsalo SIEMPRE con texto de alumnos).
-- `firestore.rules`: reglas de seguridad. Cada colección nueva necesita sus reglas (hay un hueco marcado al final).
+```
+raw/                 fuentes originales, inmutables
+  pau/<asignatura>/  orientaciones oficiales y exámenes PAU (scraping de la web de la Junta)
+  pau/catalogo.json  itinerarios y asignaturas, generado por scripts/scraping-examenes.mjs
+  pau/tabla-junta.html  copia local de la tabla oficial (por si la web no responde)
+  matesenaccion/     conceptos de Matemáticas II traídos de matesenaccion.com
+  inbox/ apuntes/ ejercicios/
+wiki/                la base de conocimiento (se puede abrir con Obsidian)
+  index.md · hot.md · log.md
+  fuentes/ asignaturas/ temario/<asig>/ ejercicios/<asig>/ examenes/<asig>/ conceptos/<asig>/<bloque>/
+wiki-v1/             wiki anterior (Historia de España y Lengua II), pendiente de migrar al formato nuevo
+scripts/             scraping de la web oficial y de matesenaccion.com
+app/                 la web: React 18 + Vite (más adelante Firebase, PWA y el bot en app/bot/)
+  src/domain/        datos, rutas y la lectura de la wiki (wiki.js)
+  src/secciones/     Portada, Temario, Exámenes, Wiki, Agenda, Progreso
+  src/styles.css     todos los estilos (variables, claro/oscuro, móvil primero)
+.claude/launch.json  servidor de desarrollo
+```
 
-## Cómo se añade una funcionalidad: un módulo
-1. Crea `public/js/modulos/<id>.js` con `export default { id, titulo, alumno(el, ctx), proyector?(el, ctx), admin?(el, ctx) }`.
-   - `ctx = { uid, codigo, esAdmin }`. Los alumnos ya han entrado de forma anónima (`uid`).
-   - `proyector` puede devolver una función para dejar de escuchar Firestore.
-2. Regístralo en `public/js/modulos/index.js`.
-3. Si hay una diapositiva `{ tipo: "modulo", modulo: "<id>" }` en `slides.js`, el proyector mostrará `proyector()` ahí.
-4. Añade sus reglas en `firestore.rules`. Un admin se reconoce con `esAdmin()`.
-5. Publica con `firebase deploy` y pulsa "Recargar móviles" en /admin.
+## La wiki (patrón LLM Wiki de Karpathy)
+- Se **compila una vez** a partir de `raw/` y se reutiliza todo el curso.
+- Archivos en kebab-case y sin tildes; nombres únicos en toda la wiki.
+- Frontmatter YAML con exactamente 5 campos: `tags`, `tipo`, `fuentes`, `fecha_creacion`, `fecha_actualizacion`.
+- Enlaces con `[[nombre]]`, `[[nombre|texto]]` o `[[nombre#Sección|texto]]`. Mínimo 8 por página y 5 entrantes en las páginas temáticas.
+- Temas: `## N. Título` por punto, con la ficha `> **Explicación:** esqueleto | borrador | validado · **Iteración:** N` y las secciones finales que pide PROMPT.md.
+- Cada ingesta se registra en `log.md`; `hot.md` dice en qué punto estamos.
+- La app lee `wiki/**/*.md` directamente con `import.meta.glob` (`app/src/domain/wiki.js`): no hay que compilar nada aparte.
 
-Estilos: usa las clases que ya existen en `css/estilo.css` (`tarjeta`, `opciones`, `fila`, `suave`, `nota-grande`…).
+## Cómo se trabaja
+- Desarrollo: `npm --prefix app run dev` → http://localhost:5174 (sin `.env` arranca en **modo local**, con los datos en memoria).
+- Compilar: `npm --prefix app run build` (tiene que acabar sin errores antes de dar algo por terminado).
+- Descargar fuentes oficiales: `node scripts/scraping-examenes.mjs` (despacio, con reintentos y copia local; reintenta solo lo que falta).
+- Publicar: `firebase deploy --only hosting` (proyecto `cuaderno-pau-2027`, sirve `app/dist`). En la fase 6 pasa a hacerlo la skill `publicar`.
 
-## La wiki de conceptos (patrón LLM Wiki de Karpathy)
-- Fuentes en bruto: `public/examenes/<asignatura>/` (orientaciones oficiales y exámenes PAU 2024-2026).
-- Wiki compilada: `wiki/<asignatura>/<id-concepto>.md`, con cabecera `titulo`, `bloque`, `orden`, `descripcion`, `fuente`.
-  Los enlaces entre conceptos se escriben `[[id-concepto]]` o `[[id|texto]]`. Mira `wiki/historia-de-espana/` como ejemplo.
-- **No inventes el temario:** los conceptos y su orden salen de las orientaciones oficiales. Cita en «Cómo cae en la PAU» preguntas reales.
-- Compila con `node scripts/compilar-wiki.mjs` (comprueba los enlaces y genera `public/datos/wiki.json`). La app lo muestra sola.
-
-## Probar en local
-`firebase emulators:start --project demo` (necesita Java) y abrir http://127.0.0.1:5050.
+## Fases (PROMPT.md §8)
+1. Esqueleto ← **aquí**
+2. Fuentes oficiales y una página por asignatura
+3. Firebase + Auth + reglas + PWA
+4. Bot con NVIDIA (middleware local + Cloudflare Worker)
+5. Primer tema real
+6. Publicar

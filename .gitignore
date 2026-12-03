@@ -1,4 +1,14 @@
+# Dependencias y compilados
 node_modules/
+dist/
+# Secretos: nunca entran en el repositorio
+.env
+.env.*
+!.env.example
+*.pem
+service-account*.json
+.dev.vars
+# Firebase y sistema
 .firebase/
 *.log
 .DS_Store

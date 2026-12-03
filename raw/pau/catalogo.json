@@ -1,0 +1,137 @@
+{
+  "fuente": "https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/g_b_examenes_anteriores.php",
+  "actualizado": "2026-12-03",
+  "años": [
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "itinerarios": [
+    {
+      "id": "comunes",
+      "nombre": "Comunes (fase de acceso)",
+      "asignaturas": [
+        {
+          "id": "lengua-castellana-y-literatura-ii",
+          "nombre": "Lengua Castellana y Literatura II",
+          "orientaciones": "raw/pau/lengua-castellana-y-literatura-ii/orientaciones-2026-2027.pdf",
+          "examenes": []
+        },
+        {
+          "id": "historia-de-espana",
+          "nombre": "Historia de España",
+          "orientaciones": "raw/pau/historia-de-espana/orientaciones-2026-2027.pdf",
+          "examenes": []
+        },
+        {
+          "id": "historia-de-la-filosofia",
+          "nombre": "Historia de la Filosofía",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "lengua-extranjera-ingles-ii",
+          "nombre": "Lengua Extranjera: Inglés II",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "lengua-extranjera-frances-ii",
+          "nombre": "Lengua Extranjera: Francés II",
+          "orientaciones": null,
+          "examenes": []
+        }
+      ]
+    },
+    {
+      "id": "ciencias",
+      "nombre": "Ciencias y Tecnología",
+      "asignaturas": [
+        {
+          "id": "matematicas-ii",
+          "nombre": "Matemáticas II",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "fisica",
+          "nombre": "Física",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "quimica",
+          "nombre": "Química",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "biologia",
+          "nombre": "Biología",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "dibujo-tecnico-ii",
+          "nombre": "Dibujo Técnico II",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "tecnologia-e-ingenieria-ii",
+          "nombre": "Tecnología e Ingeniería II",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "geologia-y-ciencias-ambientales",
+          "nombre": "Geología y Ciencias Ambientales",
+          "orientaciones": null,
+          "examenes": []
+        }
+      ]
+    },
+    {
+      "id": "ccss",
+      "nombre": "Humanidades y Ciencias Sociales",
+      "asignaturas": [
+        {
+          "id": "matematicas-aplicadas-a-las-cc-sociales-ii",
+          "nombre": "Matemáticas Aplicadas a las CC. Sociales II",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "empresa-y-diseno-de-modelos-de-negocio",
+          "nombre": "Empresa y Diseño de Modelos de Negocio",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "geografia",
+          "nombre": "Geografía",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "historia-del-arte",
+          "nombre": "Historia del Arte",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "latin-ii",
+          "nombre": "Latín II",
+          "orientaciones": null,
+          "examenes": []
+        },
+        {
+          "id": "griego-ii",
+          "nombre": "Griego II",
+          "orientaciones": null,
+          "examenes": []
+        }
+      ]
+    }
+  ]
+}

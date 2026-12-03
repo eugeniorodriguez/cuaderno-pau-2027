@@ -1,0 +1,77 @@
+// La wiki dentro de la app: importa todos los .md de ../wiki con import.meta.glob.
+// No hay copia ni sincronización: lo que se escribe en wiki/ aparece al recargar, y en el build va empaquetado.
+const archivos = import.meta.glob("../../../wiki/**/*.md", { query: "?raw", import: "default", eager: true });
+
+/** "Hola, Qué tal" → "hola-que-tal" (para enlaces a secciones y nombres de archivo). */
+export const slug = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
+  .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+function leerFrontmatter(texto) {
+  const m = texto.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  if (!m) return { meta: {}, cuerpo: texto };
+  const meta = Object.fromEntries(m[1].split("\n").filter((l) => l.includes(":")).map((l) => {
+    const i = l.indexOf(":");
+    return [l.slice(0, i).trim(), l.slice(i + 1).trim()];
+  }));
+  return { meta, cuerpo: m[2] };
+}
+
+/** Todas las páginas, por nombre (los nombres son únicos en toda la wiki). */
+export const paginas = Object.fromEntries(Object.entries(archivos).map(([ruta, texto]) => {
+  const nombre = ruta.split("/").pop().replace(/\.md$/, "");
+  const carpeta = ruta.replace(/^.*\/wiki\//, "").split("/").slice(0, -1).join("/");
+  const { meta, cuerpo } = leerFrontmatter(texto);
+  const titulo = cuerpo.match(/^# (.+)$/m)?.[1] ?? nombre;
+  const enlaces = [...cuerpo.matchAll(/\[\[([^\]|#]+)/g)].map((x) => x[1].trim());
+  return [nombre, { nombre, carpeta, meta, cuerpo, titulo, enlaces }];
+}));
+
+/** Páginas que enlazan a la página dada (enlaces entrantes). */
+export const enlazadoDesde = (nombre) => Object.values(paginas).filter((p) => p.enlaces.includes(nombre));
+
+const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+function enLinea(t) {
+  return t
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\*(.+?)\*/g, "<em>$1</em>")
+    .replace(/\[\[([^\]|#]+)(?:#([^\]|]+))?(?:\|([^\]]+))?\]\]/g, (_, nombre, seccion, texto) => {
+      const p = paginas[nombre.trim()];
+      const destino = `#/wiki/${encodeURIComponent(nombre.trim())}${seccion ? "/" + slug(seccion) : ""}`;
+      return p ? `<a href="${destino}">${texto ?? esc(p.titulo)}</a>` : `<span class="roto" title="Enlace roto">${texto ?? nombre}</span>`;
+    });
+}
+
+/** Markdown mínimo y seguro: se escapa TODO primero y luego títulos, listas, citas, negritas y [[wikilinks]]. */
+export function aHtml(md) {
+  let html = "", lista = null, parrafo = [];
+  // Las líneas seguidas forman un solo párrafo, como en cualquier Markdown.
+  const cerrar = () => {
+    if (lista) { html += `</${lista}>`; lista = null; }
+    if (parrafo.length) { html += `<p>${enLinea(parrafo.join(" "))}</p>`; parrafo = []; }
+  };
+  for (const crudo of esc(md).split("\n")) {
+    const l = crudo.trimEnd();
+    let m;
+    if (!l.trim()) { cerrar(); continue; }
+    if ((m = l.match(/^(#{1,4}) (.+)/))) {
+      cerrar();
+      const n = Math.min(m[1].length + 1, 4);
+      html += `<h${n} id="${slug(m[2])}">${enLinea(m[2])}</h${n}>`;
+      continue;
+    }
+    if ((m = l.match(/^&gt; (.+)/))) { cerrar(); html += `<blockquote>${enLinea(m[1])}</blockquote>`; continue; }
+    if ((m = l.match(/^\s*(- |\d+\. )(.+)/))) {
+      const tipo = m[1] === "- " ? "ul" : "ol";
+      if (lista !== tipo) { cerrar(); lista = tipo; html += `<${tipo}>`; }
+      parrafo = [];
+      html += `<li>${enLinea(m[2])}</li>`;
+      continue;
+    }
+    if (lista) cerrar();
+    parrafo.push(l.trim());
+  }
+  cerrar();
+  return html;
+}

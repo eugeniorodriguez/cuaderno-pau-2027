@@ -1,0 +1,92 @@
+/* Estilos de toda la app: un solo archivo, con variables. Claro y oscuro; primero el móvil. */
+
+:root {
+  --fondo: #f6f5f1;
+  --superficie: #ffffff;
+  --borde: #e3e0d6;
+  --texto: #1d1c19;
+  --suave: #6b675c;
+  --acento: #d6453b;
+  --acento-2: #2f6fd6;
+  --resalte: #fff4cc;
+  --radio: 14px;
+  --sombra: 0 1px 2px #0000000d, 0 4px 16px #0000000a;
+  --fuente: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) {
+    --fondo: #12141a; --superficie: #1b1e27; --borde: #2c3140; --texto: #eceef4; --suave: #9ba1b3;
+    --acento: #ff6b5e; --acento-2: #79a8ff; --resalte: #3a3420; --sombra: none; color-scheme: dark;
+  }
+}
+:root[data-tema="oscuro"] {
+  --fondo: #12141a; --superficie: #1b1e27; --borde: #2c3140; --texto: #eceef4; --suave: #9ba1b3;
+  --acento: #ff6b5e; --acento-2: #79a8ff; --resalte: #3a3420; --sombra: none; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--fondo); color: var(--texto); font-family: var(--fuente); line-height: 1.55; }
+a { color: var(--acento-2); }
+h1 { font-size: 1.7rem; line-height: 1.2; margin: 8px 0 6px; }
+h2 { font-size: 1.15rem; margin: 26px 0 10px; }
+button { font: inherit; cursor: pointer; }
+
+/* ---------- Estructura ---------- */
+.app { min-height: 100vh; padding-bottom: 76px; }
+.cabecera {
+  position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 12px;
+  padding: 10px 16px; background: var(--fondo); border-bottom: 1px solid var(--borde);
+  /* Sin backdrop-filter: haría que la barra inferior (position: fixed) se quedara dentro de la cabecera. */
+}
+.marca { font-weight: 800; color: var(--texto); text-decoration: none; margin-right: auto; }
+.marca span { color: var(--acento); }
+.tema { background: var(--superficie); border: 1px solid var(--borde); color: var(--texto); border-radius: 99px; width: 36px; height: 36px; }
+.contenido { max-width: 1040px; margin: 0 auto; padding: 16px; }
+.aviso-local { margin: 0; text-align: center; font-size: .8rem; color: var(--suave); background: var(--resalte); padding: 4px 8px; }
+
+/* Navegación: barra inferior en el móvil… */
+.nav {
+  position: fixed; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(6, 1fr);
+  background: var(--superficie); border-top: 1px solid var(--borde); padding-bottom: env(safe-area-inset-bottom);
+}
+.nav a { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0; font-size: .7rem; color: var(--suave); text-decoration: none; }
+.nav a .icono { font-size: 1.2rem; line-height: 1; }
+.nav a.activa { color: var(--acento); font-weight: 700; }
+/* …y en la cabecera en pantallas anchas. */
+@media (min-width: 760px) {
+  .app { padding-bottom: 0; }
+  .nav { position: static; display: flex; gap: 4px; background: none; border: 0; padding: 0; }
+  .nav a { flex-direction: row; font-size: .9rem; padding: 6px 10px; border-radius: 99px; }
+  .nav a .icono { font-size: .9rem; }
+  .nav a.activa { background: var(--superficie); box-shadow: var(--sombra); }
+}
+
+/* ---------- Piezas ---------- */
+.entradilla { color: var(--suave); font-size: 1.05rem; margin: 0 0 18px; }
+.rejilla { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.tarjeta { background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 16px; box-shadow: var(--sombra); }
+.tarjeta.destacada { border-color: var(--acento); }
+.tarjeta.asignatura { display: flex; flex-direction: column; gap: 4px; }
+.etiqueta { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--suave); margin-bottom: 6px; font-weight: 600; }
+.cifra { font-size: 2.4rem; font-weight: 800; margin: 0; line-height: 1.1; }
+.cifra small { font-size: .9rem; font-weight: 500; color: var(--suave); }
+.suave { color: var(--suave); font-size: .9rem; }
+.mono { font-family: var(--mono); font-size: .8rem; word-break: break-all; }
+.vacio { border: 1px dashed var(--borde); border-radius: var(--radio); padding: 16px; margin: 14px 0; color: var(--suave); }
+.vacio strong { color: var(--texto); }
+.vacio p { margin: 4px 0 10px; }
+.vacio .etiqueta { display: inline-block; background: var(--resalte); color: var(--texto); padding: 2px 8px; border-radius: 99px; margin: 0; }
+
+/* ---------- Wiki ---------- */
+.wiki-pagina { display: grid; gap: 16px; }
+@media (min-width: 900px) { .wiki-pagina { grid-template-columns: 1fr 260px; align-items: start; } .lateral { position: sticky; top: 70px; } }
+.wiki h2 { font-size: 1.7rem; margin-top: 0; }
+.wiki h3 { font-size: 1.15rem; margin: 22px 0 8px; }
+.wiki h4 { font-size: 1rem; margin: 16px 0 6px; }
+.wiki ul, .wiki ol { padding-left: 1.3em; }
+.wiki blockquote { margin: 10px 0; padding: 8px 14px; border-left: 4px solid var(--acento); background: var(--superficie); border-radius: 6px; }
+.wiki code { font-family: var(--mono); font-size: .88em; background: var(--superficie); border: 1px solid var(--borde); padding: 0 4px; border-radius: 4px; }
+.wiki .roto { color: var(--acento); text-decoration: underline dotted; }
+.lateral ul { padding-left: 1.1em; margin: 0 0 14px; }
