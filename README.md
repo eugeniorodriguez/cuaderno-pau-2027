@@ -1,4 +1,23 @@
-# App de la charla Alguadaíra 2026
+# Cuaderno PAU 2027
+
+App para preparar la PAU de Andalucía (junio de 2027), construida en directo con alumnos de 2º de Bachillerato
+del IES Alguadaíra el 18 de diciembre de 2026.
+
+- **Conceptos** de cada asignatura, enlazados, con explicación y animación (Matemáticas: [matesenaccion.com](https://matesenaccion.com)).
+- **Exámenes PAU 2024, 2025 y 2026** de las asignaturas de Ciencias y Tecnología y de Humanidades y Ciencias Sociales.
+  Fuente: [web oficial de la Junta de Andalucía](https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/g_b_examenes_anteriores.php). Los derechos de los exámenes son de sus autores; aquí solo se recopilan para estudiar.
+- **Pregúntale a Claude** en cada concepto (solo durante la charla).
+
+Hecho con Claude Desktop (de pago). El código y el contenido de este repositorio son gratuitos.
+
+## Cómo está hecho
+- `scripts/scraping-examenes.mjs`: lee la tabla oficial de la Junta y descarga los exámenes (despacio, con reintentos y una copia local de la tabla).
+- `scripts/conceptos-matesenaccion.mjs`: trae los conceptos de Matemáticas de matesenaccion.com.
+- `public/`: la app (HTML + JavaScript sin compilación) sobre Firebase Hosting y Firestore.
+
+---
+
+# Para el presentador
 
 La presentación ES la app: el proyector, los móviles de los alumnos y tu panel están sincronizados con Firebase.
 
