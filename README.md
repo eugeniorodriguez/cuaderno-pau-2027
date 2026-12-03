@@ -43,8 +43,8 @@ El proyecto real es `cuaderno-pau-2027` (https://cuaderno-pau-2027.web.app), con
 
 ## Juego del prompt corrector
 - El prompt corrector y la tarea están en `public/js/slides.js` (`PROMPT_CORRECTOR`, `TAREA_JUEGO`).
-- La corrección la hace Claude desde **tu navegador** en /admin: pega allí la clave de la API (sácala de 1Password). No se publica ni se guarda en Firebase; solo vive en esa pestaña.
-- Marca "Corregir automáticamente" para que corrija cada prompt según llega.
+- La corrección se hace **con Claude Desktop, sin API**: en /admin, "1 · Copiar pendientes para Claude" copia el prompt corrector con todos los prompts; lo pegas en Claude Desktop, copias su respuesta (un JSON) y la pegas en /admin → "Poner las notas".
+- Opcional: con una clave de la API de Claude (en el desplegable "Con clave de la API") corrige solo y se activa "Pregúntale a Claude". La clave solo vive en esa pestaña; no se guarda en Firebase.
 
 ## Puntos de control (plan B en directo)
 `git tag` muestra los puntos de control. Si algo falla en directo: `git checkout <tag> && firebase deploy`, y luego "Recargar móviles".

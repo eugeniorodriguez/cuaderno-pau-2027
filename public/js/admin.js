@@ -3,7 +3,7 @@ import {
   db, collection, doc, onSnapshot, updateDoc, getDocs, writeBatch,
   usuarioActual, entrarComoAdmin, salir, codigoDe,
 } from "./firebase.js";
-import { SLIDES } from "./slides.js";
+import { SLIDES, PROMPT_CORRECTOR } from "./slides.js";
 import { escucharEstado, siguiente, irA, recargarMoviles, cambiar, soyAdmin, quitarHtml, esc } from "./estado.js";
 import { corregir, responderPregunta } from "./corrector.js";
 import { MODULOS } from "./modulos/index.js";
@@ -124,6 +124,49 @@ function iniciarPanel() {
     }
   }
   $("corregir").onclick = corregirPendientes;
+  // Corrección a mano con Claude Desktop (sin API): copiar pendientes → Claude → pegar notas.
+  // Cada prompt va con un código corto; si dos alumnos comparten código, se le añade -2, -3…
+  $("copiarPrompts").onclick = async () => {
+    if (!pendientes.length) { alert("No hay prompts pendientes."); return; }
+    const mapa = {};
+    const bloques = pendientes.map((p) => {
+      let id = codigoDe(p.uid), n = 1;
+      while (mapa[id]) id = `${codigoDe(p.uid)}-${++n}`;
+      mapa[id] = p.uid;
+      return `<prompt_alumno codigo="${id}">\n${p.texto.replaceAll("</prompt_alumno", "< /prompt_alumno")}\n</prompt_alumno>`;
+    });
+    sessionStorage.setItem("mapaCodigos", JSON.stringify(mapa));
+    const texto = `${PROMPT_CORRECTOR}
+
+Corrige por separado cada uno de los ${bloques.length} prompts siguientes.
+Responde SOLO con un JSON, sin nada más: [{"codigo": "ABC", "nota": 7.5, "comentario": "…"}]
+
+${bloques.join("\n\n")}`;
+    await navigator.clipboard.writeText(texto);
+    $("estadoJuego").textContent = `Copiados ${bloques.length} prompts. Pégalos en Claude Desktop.`;
+  };
+
+  $("aplicarNotas").onclick = async () => {
+    const mapa = JSON.parse(sessionStorage.getItem("mapaCodigos") ?? "{}");
+    const t = $("respuestaClaude").value;
+    let notas;
+    try { notas = JSON.parse(t.slice(t.indexOf("["), t.lastIndexOf("]") + 1)); }
+    catch { alert("No encuentro el JSON en la respuesta. Copia la respuesta entera de Claude."); return; }
+    let hechas = 0;
+    for (const { codigo, nota, comentario } of Array.isArray(notas) ? notas : []) {
+      const uid = mapa[String(codigo).trim().toUpperCase()];
+      if (!uid) continue;
+      await updateDoc(doc(db, "prompts", uid), {
+        nota: Math.round(Math.min(10, Math.max(0, Number(nota) || 0)) * 10) / 10,
+        comentario: String(comentario ?? "").slice(0, 300),
+        estado: "corregido",
+      });
+      hechas++;
+    }
+    $("respuestaClaude").value = "";
+    $("estadoJuego").textContent = `Notas puestas: ${hechas}.`;
+  };
+
   $("auto").onchange = () => { if ($("auto").checked) corregirPendientes(); };
 
   // ---------- Módulos ----------

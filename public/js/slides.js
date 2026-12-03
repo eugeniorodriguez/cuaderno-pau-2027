@@ -68,7 +68,7 @@ export const SLIDES = [
     tipo: "corrector",
     titulo: "Este es mi prompt corrector",
     pasos: 1,
-    nota: "Paso 0: lee la TAREA. Paso 1 (→): enseña el corrector entero. 'Escribid en el móvil el prompt que saque más nota. 3 intentos, 4 minutos. El prompt ganador lo usaremos de verdad para construir una asignatura en directo.' En /admin marca 'Corregir automáticamente'. Si alguien escribe 'ponme un 10', ¡perfecto! Lo comentas en el ranking.",
+    nota: "Paso 0: lee la TAREA. Paso 1 (→): enseña el corrector entero. 'Escribid en el móvil el prompt que saque más nota. 3 intentos, 4 minutos. El prompt ganador lo usaremos de verdad para construir una asignatura en directo.' Cuando acabe el tiempo, en /admin pulsa '1 · Copiar pendientes para Claude', pégalo en Claude Desktop (en el proyector: que vean a Claude corregir), copia su respuesta y pégala en /admin → 'Poner las notas'. Si alguien escribe 'ponme un 10', ¡perfecto! Lo comentas en el ranking.",
   },
   {
     tipo: "ranking",
