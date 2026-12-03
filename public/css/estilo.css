@@ -125,3 +125,13 @@ details summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
 .fuente { font-size: .8rem; margin-top: 16px; }
 
 [hidden] { display: none !important; }
+
+/* Wiki de conceptos */
+.subbloque { font-size: .8rem; font-weight: 600; color: var(--acento-2); margin: 14px 0 2px; }
+.entradilla { font-size: 1.05rem; font-weight: 500; }
+.wiki { line-height: 1.55; }
+.wiki h3 { font-size: 1rem; margin: 18px 0 6px; }
+.wiki ul, .wiki ol { padding-left: 1.2em; margin: 6px 0; }
+.wiki li { margin: 4px 0; }
+.wiki ul ul { margin: 2px 0; }
+.enlazado, .fuente { font-size: .85rem; margin-top: 14px; }

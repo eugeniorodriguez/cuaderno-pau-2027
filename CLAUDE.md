@@ -29,5 +29,12 @@ Los alumnos la usan desde el móvil mientras ven en el proyector cómo Claude la
 
 Estilos: usa las clases que ya existen en `css/estilo.css` (`tarjeta`, `opciones`, `fila`, `suave`, `nota-grande`…).
 
+## La wiki de conceptos (patrón LLM Wiki de Karpathy)
+- Fuentes en bruto: `public/examenes/<asignatura>/` (orientaciones oficiales y exámenes PAU 2024-2026).
+- Wiki compilada: `wiki/<asignatura>/<id-concepto>.md`, con cabecera `titulo`, `bloque`, `orden`, `descripcion`, `fuente`.
+  Los enlaces entre conceptos se escriben `[[id-concepto]]` o `[[id|texto]]`. Mira `wiki/historia-de-espana/` como ejemplo.
+- **No inventes el temario:** los conceptos y su orden salen de las orientaciones oficiales. Cita en «Cómo cae en la PAU» preguntas reales.
+- Compila con `node scripts/compilar-wiki.mjs` (comprueba los enlaces y genera `public/datos/wiki.json`). La app lo muestra sola.
+
 ## Probar en local
 `firebase emulators:start` (necesita Java) y abrir http://127.0.0.1:5050.

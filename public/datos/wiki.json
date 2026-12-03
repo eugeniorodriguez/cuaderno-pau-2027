@@ -1,0 +1,960 @@
+{
+ "historia-de-espana": [
+  {
+   "id": "00-como-es-el-examen",
+   "titulo": "Cómo es el examen de Historia de España",
+   "bloque": "Empieza aquí",
+   "orden": 0,
+   "descripcion": "Tres partes (cuestiones, documento y tema), dos itinerarios y 90 minutos para sumar 10 puntos.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Las tres partes\n- **I. Cuestiones (3 puntos).** Contestas 2 de 4, de bloques distintos de la [[b1-prehistoria-a-visigodos|Agrupación I]] (bloques 1 a 4). Cada una vale hasta 1,5.\n- **II. Documento (4 puntos).** Un texto, cuadro, gráfica o mapa. Dos preguntas fijas: **a)** analiza el hecho histórico (2 puntos) y **b)** explica el contexto y las consecuencias (2 puntos).\n- **III. Tema (3 puntos).** Desarrollas uno de los dos que te ofrecen.\n\n## Los dos itinerarios\nEliges A o B y respondes documento y tema **del mismo itinerario**:\n- **Itinerario A:** documento de la Agrupación II (siglo XIX) y tema de la Agrupación III (siglo XX).\n- **Itinerario B:** documento de la Agrupación III y tema de la Agrupación II.\n\nPor eso tienes que llevar preparados los **25 temas** de las agrupaciones II y III: cualquiera puede caer como documento o como tema.\n\n## Cómo te corrigen el tema\n- Hasta 1,5: situarlo en el tiempo y el espacio, sus componentes (económicos, sociales, políticos, culturales) y cómo evoluciona.\n- Hasta 1,5: causas, cambios y permanencias, y por qué importa para la España actual.\n\n## Ortografía\nLas dos primeras faltas no cuentan; desde la tercera, −0,10 cada una. Por redacción, hasta −0,5. Nunca más de −1 punto en total.\n\n## Cómo practicar\n1. Elige un tema y escribe un guion de 5 líneas sin mirar.\n2. Compáralo con la página del tema en esta wiki.\n3. Haz un examen real de 2024, 2025 o 2026 cronometrándote.",
+   "enlaces": [
+    "b1-prehistoria-a-visigodos"
+   ],
+   "enlazadoDesde": []
+  },
+  {
+   "id": "b1-prehistoria-a-visigodos",
+   "titulo": "De los primeros humanos a los visigodos (hasta 711)",
+   "bloque": "Agrupación I · Cuestiones",
+   "orden": 1,
+   "descripcion": "Prehistoria, pueblos prerromanos, romanización y reino visigodo. Solo cae como cuestión corta.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Prehistoria:** Atapuerca (Homo antecessor, hace unos 800.000 años); arte rupestre de Altamira (Paleolítico) y arte levantino; Neolítico (agricultura y ganadería); megalitismo (dólmenes de Antequera, en Andalucía).\n- **Pueblos prerromanos:** íberos (sur y levante), celtas (meseta y norte), Tartessos (bajo Guadalquivir). Colonizadores: fenicios (Gadir), griegos y cartagineses.\n- **Romanización (218 a. C. – siglo V):** proceso por el que la península adopta la lengua (latín), el derecho, la religión, las ciudades, las calzadas y la ciudadanía romanas. Instrumentos: ejército, ciudades, vías, colonias y municipios, el latín. La Bética (capital Corduba) fue de las provincias más romanizadas.\n- **Visigodos (siglos V–711):** capital en Toledo; Leovigildo unifica el territorio; Recaredo se convierte al catolicismo (III Concilio de Toledo, 589); Recesvinto unifica la ley (Liber Iudiciorum, 654). Monarquía electiva e inestable.\n\n## Pregunta típica\n«Define el concepto de romanización y describe los instrumentos para llevarla a cabo» (modelo oficial 2026-27).\n\n## Relacionado\nSigue en [[b2-edad-media]].",
+   "enlaces": [
+    "b2-edad-media"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "b2-edad-media"
+   ]
+  },
+  {
+   "id": "b2-edad-media",
+   "titulo": "La Edad Media: tres culturas (711-1474)",
+   "bloque": "Agrupación I · Cuestiones",
+   "orden": 2,
+   "descripcion": "Al-Ándalus, los reinos cristianos y la convivencia entre cristianos, musulmanes y judíos.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Conquista musulmana (711):** Tariq derrota a Rodrigo en Guadalete. Fue rápida por la crisis interna visigoda (guerra entre nobles), los pactos con la nobleza local y la tolerancia con quien pagaba tributo.\n- **Etapas de Al-Ándalus:** emirato dependiente y emirato independiente (Abderramán I, 756), **califato de Córdoba** (Abderramán III, 929; esplendor), reinos de taifas (1031), almorávides y almohades, **reino nazarí de Granada** (1238-1492).\n- **Reinos cristianos:** Asturias (Covadonga, c. 722), León, Castilla, Navarra, Aragón y condados catalanes. Hitos: Toledo (1085), Las Navas de Tolosa (1212), conquista del valle del Guadalquivir (Fernando III: Córdoba 1236, Sevilla 1248).\n- **Repoblación:** presura, concejos, órdenes militares, repartimientos (en Andalucía, grandes latifundios).\n- **Tres culturas:** Escuela de Traductores de Toledo; juderías y morerías; convivencia con tensiones (pogromos de 1391).\n- **Siglos XIV–XV:** crisis (Peste Negra), guerras civiles, Trastámaras.\n\n## Pregunta típica\n«¿Cuándo se produce la invasión musulmana? ¿Qué factores explican la rapidez de la conquista?»\n\n## Relacionado\nViene de [[b1-prehistoria-a-visigodos]] · sigue en [[b3-monarquia-hispanica]].",
+   "enlaces": [
+    "b1-prehistoria-a-visigodos",
+    "b3-monarquia-hispanica"
+   ],
+   "enlazadoDesde": [
+    "b1-prehistoria-a-visigodos",
+    "b3-monarquia-hispanica"
+   ]
+  },
+  {
+   "id": "b3-monarquia-hispanica",
+   "titulo": "La Monarquía Hispánica y su expansión (1474-1700)",
+   "bloque": "Agrupación I · Cuestiones",
+   "orden": 3,
+   "descripcion": "Reyes Católicos, el imperio de los Austrias, América y la decadencia del siglo XVII.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Reyes Católicos** (Isabel I de Castilla y Fernando II de Aragón; título de «Católicos» dado por el papa Alejandro VI en 1496). Unión dinástica, no política: cada reino conserva sus leyes.\n- **Monarquía autoritaria:** el rey concentra el poder frente a la nobleza; consejos, corregidores, Santa Hermandad, ejército permanente, Inquisición (1478), unidad religiosa (expulsión de los judíos, 1492).\n- **1492:** toma de Granada, llegada de Colón a América, gramática de Nebrija.\n- **Austrias mayores:** Carlos I (imperio europeo; Comunidades y Germanías, 1520-22) y Felipe II (Lepanto 1571, unión con Portugal 1580, Armada Invencible 1588).\n- **América:** conquista (Cortés, Pizarro), virreinatos, Casa de Contratación de Sevilla, llegada de metales preciosos.\n- **Austrias menores (siglo XVII):** validos (Lerma, Olivares), expulsión de los moriscos (1609), crisis de 1640 (Cataluña y Portugal), Paz de Westfalia (1648), muerte sin herederos de Carlos II (1700).\n\n## Pregunta típica\n«¿Por qué apelativo son conocidos Isabel I y Fernando II? Explique las características de la monarquía autoritaria.»\n\n## Relacionado\nViene de [[b2-edad-media]] · sigue en [[b4-borbones-siglo-xviii]].",
+   "enlaces": [
+    "b2-edad-media",
+    "b4-borbones-siglo-xviii"
+   ],
+   "enlazadoDesde": [
+    "b2-edad-media",
+    "b4-borbones-siglo-xviii"
+   ]
+  },
+  {
+   "id": "b4-borbones-siglo-xviii",
+   "titulo": "Los primeros Borbones y el reformismo (1700-1788)",
+   "bloque": "Agrupación I · Cuestiones",
+   "orden": 4,
+   "descripcion": "Guerra de Sucesión, centralización con los Decretos de Nueva Planta y despotismo ilustrado de Carlos III.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Guerra de Sucesión (1701-1714):** Felipe de Anjou (Borbón) frente al archiduque Carlos de Austria. Tratado de Utrecht (1713): Felipe V es rey, pero España pierde territorios en Europa, Gibraltar y Menorca.\n- **Decretos de Nueva Planta (1707-1716):** suprimen los fueros de Aragón, Valencia, Mallorca y Cataluña (que los apoyaron contra él). Estado centralista al modo francés: secretarías, intendentes, capitanes generales. Navarra y País Vasco conservan sus fueros.\n- **Despotismo ilustrado:** «Todo para el pueblo, pero sin el pueblo». Reformas desde arriba, sin ceder poder.\n- **Carlos III (1759-1788):** el gran monarca ilustrado. Ministros reformistas (Campomanes, Floridablanca, Jovellanos); motín de Esquilache (1766); expulsión de los jesuitas (1767); libre comercio con América (1778); **Nuevas Poblaciones de Sierra Morena y Andalucía** (Olavide: La Carolina, La Carlota, La Luisiana).\n\n## Pregunta típica\n«¿Qué es el despotismo ilustrado? ¿Quién es el principal monarca ilustrado de España y por qué?»\n\n## Relacionado\nViene de [[b3-monarquia-hispanica]] · lo que sigue es la crisis del Antiguo Régimen: [[guerra-de-la-independencia]].",
+   "enlaces": [
+    "b3-monarquia-hispanica",
+    "guerra-de-la-independencia"
+   ],
+   "enlazadoDesde": [
+    "b3-monarquia-hispanica",
+    "guerra-de-la-independencia"
+   ]
+  },
+  {
+   "id": "guerra-de-la-independencia",
+   "titulo": "Crisis de la monarquía borbónica y Guerra de la Independencia (1808-1814)",
+   "bloque": "Bloque 5 · Crisis del Antiguo Régimen (1788-1833)",
+   "orden": 11,
+   "descripcion": "Napoleón ocupa España, los Borbones abdican en Bayona y el pueblo se levanta: guerra y revolución a la vez.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Crisis:** Carlos IV y su valido Godoy; Tratado de Fontainebleau (1807) que deja pasar tropas francesas; **motín de Aranjuez** (marzo de 1808): cae Godoy y Fernando VII es rey.\n- **Abdicaciones de Bayona** (mayo de 1808): Carlos IV y Fernando VII ceden la corona a Napoleón, que nombra rey a su hermano **José I** (Estatuto de Bayona).\n- **Levantamiento del 2 de mayo** en Madrid y formación de **Juntas** provinciales y de la Junta Suprema Central: el pueblo asume la soberanía.\n- **Fases de la guerra:** victoria española en **Bailén** (julio de 1808, primera derrota de un ejército napoleónico); sitios de Zaragoza y Gerona; dominio francés (1809-1812) frente a la **guerrilla**; ofensiva angloespañola de Wellington (Arapiles 1812, Vitoria 1813). **Tratado de Valençay** (1813): Fernando VII vuelve.\n- **Bandos:** afrancesados, patriotas absolutistas y patriotas liberales.\n\n## Consecuencias\nPérdida de población y destrozos, deuda, inicio de la independencia americana y nacimiento del liberalismo en las [[cortes-de-cadiz-1812]].\n\n## Relacionado\nAntes: [[b4-borbones-siglo-xviii]] · después: [[fernando-vii]].",
+   "enlaces": [
+    "cortes-de-cadiz-1812",
+    "b4-borbones-siglo-xviii",
+    "fernando-vii"
+   ],
+   "enlazadoDesde": [
+    "b4-borbones-siglo-xviii",
+    "cortes-de-cadiz-1812"
+   ]
+  },
+  {
+   "id": "cortes-de-cadiz-1812",
+   "titulo": "Las Cortes de Cádiz y la Constitución de 1812",
+   "bloque": "Bloque 5 · Crisis del Antiguo Régimen (1788-1833)",
+   "orden": 12,
+   "descripcion": "En plena guerra, unas Cortes reunidas en Cádiz aprueban la primera Constitución española, «la Pepa».",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Las Cortes** se reúnen en 1810 en la Isla de León y luego en Cádiz, la ciudad que resiste a los franceses. Cámara única, mayoría de diputados liberales.\n- **Constitución de 19 de marzo de 1812** («la Pepa»):\n  - **soberanía nacional**, no del rey;\n  - **división de poderes** (rey, Cortes, tribunales);\n  - sufragio universal masculino indirecto;\n  - derechos: libertad de imprenta, igualdad ante la ley, propiedad;\n  - confesionalidad católica (era el precio del consenso);\n  - Milicia Nacional.\n- **Decretos:** abolición de los señoríos jurisdiccionales, de la Inquisición y de los gremios; primeras desamortizaciones.\n- **Diputados americanos** presentes: la Constitución vale para «los españoles de ambos hemisferios».\n\n## Por qué importa\nEs el modelo del liberalismo español del siglo XIX y una referencia en Europa y América. Fernando VII la anula en 1814, y vuelve a estar vigente en 1820-1823 y 1836-1837.\n\n## Cómo cae en la PAU\nTema completo (modelo oficial 2026-27, itinerario B) o documento (un artículo de la Constitución).\n\n## Relacionado\n[[guerra-de-la-independencia]] · [[fernando-vii]] · [[desamortizaciones]].",
+   "enlaces": [
+    "guerra-de-la-independencia",
+    "fernando-vii",
+    "desamortizaciones"
+   ],
+   "enlazadoDesde": [
+    "desamortizaciones",
+    "fernando-vii",
+    "guerra-de-la-independencia"
+   ]
+  },
+  {
+   "id": "fernando-vii",
+   "titulo": "Restauración del absolutismo e intentos liberales con Fernando VII (1814-1833)",
+   "bloque": "Bloque 5 · Crisis del Antiguo Régimen (1788-1833)",
+   "orden": 13,
+   "descripcion": "Fernando VII vuelve, anula la obra de Cádiz y alterna absolutismo y liberalismo hasta abrir el pleito sucesorio.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Etapas\n1. **Sexenio absolutista (1814-1820):** Manifiesto de los Persas y Decreto de Valencia (mayo de 1814): se anula la Constitución. Persecución de liberales y afrancesados; pronunciamientos fracasados.\n2. **Trienio liberal (1820-1823):** pronunciamiento de **Riego** en Cabezas de San Juan (Sevilla). Vuelve la Constitución de 1812. Liberales moderados («doceañistas») frente a exaltados.\n3. **Década ominosa (1823-1833):** los **Cien Mil Hijos de San Luis** (Santa Alianza) devuelven el poder absoluto al rey. Represión (Torrijos, Mariana Pineda).\n\n## Independencia de América\nEntre 1810 y 1824 se independiza casi toda la América española (Bolívar, San Martín; Ayacucho, 1824). Solo quedan Cuba, Puerto Rico y Filipinas.\n\n## El problema sucesorio\nFernando VII solo tiene una hija, Isabel. Con la **Pragmática Sanción** (1830) permite reinar a las mujeres. Su hermano **Carlos María Isidro** no lo acepta: es el origen del carlismo y de la [[regencias-isabel-ii|Primera Guerra Carlista]].\n\n## Relacionado\n[[cortes-de-cadiz-1812]] · [[regencias-isabel-ii]].",
+   "enlaces": [
+    "regencias-isabel-ii",
+    "cortes-de-cadiz-1812"
+   ],
+   "enlazadoDesde": [
+    "cortes-de-cadiz-1812",
+    "guerra-de-la-independencia",
+    "regencias-isabel-ii"
+   ]
+  },
+  {
+   "id": "regencias-isabel-ii",
+   "titulo": "Las regencias de Isabel II y la Primera Guerra Carlista (1833-1843)",
+   "bloque": "Bloque 6 · Construcción del Estado liberal (1833-1874)",
+   "orden": 21,
+   "descripcion": "Mientras Isabel es niña gobiernan dos regentes, triunfa la revolución liberal y se gana la guerra a los carlistas.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Regencia de María Cristina (1833-1840):** se apoya en los liberales para defender el trono de su hija.\n- **Primera Guerra Carlista (1833-1840):** carlistas («Dios, Patria, Rey y fueros»: absolutismo, Iglesia, fueros; fuertes en el País Vasco, Navarra, Cataluña y el Maestrazgo; Zumalacárregui, Cabrera) contra isabelinos liberales. Termina con el **Convenio de Vergara** (1839, Espartero y Maroto).\n- **Revolución liberal:** Estatuto Real (1834, carta otorgada); **desamortización de Mendizábal** (1836); motín de La Granja (1836); **Constitución de 1837** (progresista, soberanía nacional).\n- **Partidos:** moderados (soberanía compartida, sufragio muy restringido) y progresistas (soberanía nacional, Milicia Nacional).\n- **Regencia de Espartero (1840-1843):** el general progresista gobierna de forma autoritaria; bombardea Barcelona (1842) y cae. Isabel II es declarada mayor de edad con 13 años.\n\n## Relacionado\n[[fernando-vii]] · [[desamortizaciones]] · [[reinado-isabel-ii]].",
+   "enlaces": [
+    "fernando-vii",
+    "desamortizaciones",
+    "reinado-isabel-ii"
+   ],
+   "enlazadoDesde": [
+    "desamortizaciones",
+    "fernando-vii",
+    "reinado-isabel-ii"
+   ]
+  },
+  {
+   "id": "reinado-isabel-ii",
+   "titulo": "Construcción y evolución del Estado liberal con Isabel II (1843-1868)",
+   "bloque": "Bloque 6 · Construcción del Estado liberal (1833-1874)",
+   "orden": 22,
+   "descripcion": "Moderados y progresistas se turnan mediante pronunciamientos hasta que la reina cae en 1868.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Etapas\n1. **Década moderada (1844-1854):** gobierna Narváez. **Constitución de 1845** (soberanía compartida rey-Cortes, sufragio censitario muy restringido); Guardia Civil (1844); reforma fiscal de Mon; **Concordato de 1851** con la Iglesia; Estado centralizado.\n2. **Bienio progresista (1854-1856):** la Vicalvarada y el Manifiesto de Manzanares llevan al poder a Espartero y O'Donnell. **Desamortización de Madoz** (1855), Ley de Ferrocarriles (1855), Constitución de 1856 «non nata».\n3. **Unión Liberal y crisis final (1856-1868):** O'Donnell gobierna con estabilidad y expansión exterior (guerra de África). Luego, gobiernos autoritarios, crisis económica (1866), noche de San Daniel (1865) y **Pacto de Ostende** (1866) entre progresistas y demócratas para echar a la reina.\n\n## Ideas clave\n- El ejército decide los cambios: **pronunciamientos** y «espadones» (Narváez, Espartero, O'Donnell).\n- Sistema liberal pero poco democrático: votaba menos del 1 % de la población.\n\n## Relacionado\n[[regencias-isabel-ii]] · [[desamortizaciones]] · [[sexenio-1869-amadeo]].",
+   "enlaces": [
+    "regencias-isabel-ii",
+    "desamortizaciones",
+    "sexenio-1869-amadeo"
+   ],
+   "enlazadoDesde": [
+    "desamortizaciones",
+    "regencias-isabel-ii",
+    "sexenio-1869-amadeo"
+   ]
+  },
+  {
+   "id": "sexenio-1869-amadeo",
+   "titulo": "El Sexenio Democrático: revolución, Constitución de 1869 y Amadeo de Saboya",
+   "bloque": "Bloque 6 · Construcción del Estado liberal (1833-1874)",
+   "orden": 23,
+   "descripcion": "La Gloriosa echa a Isabel II, llega la constitución más democrática del siglo y se busca un rey nuevo.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **La Gloriosa (septiembre de 1868):** pronunciamiento de Topete en Cádiz, con Prim y Serrano; derrota de las tropas isabelinas en Alcolea (Córdoba). Isabel II se exilia. Juntas revolucionarias.\n- **Gobierno provisional** (Serrano, Prim) y elecciones por sufragio universal masculino.\n- **Constitución de 1869:** soberanía nacional, **sufragio universal masculino**, amplia declaración de derechos (asociación, reunión), **libertad de cultos**, monarquía democrática. Regencia de Serrano mientras se busca rey.\n- **Amadeo I de Saboya (1871-1873):** elegido por las Cortes. Pierde a su gran apoyo, **Prim**, asesinado en diciembre de 1870. Le rechazan la nobleza, la Iglesia, los carlistas, los republicanos y los alfonsinos. Abdica en febrero de 1873.\n\n## Problemas del Sexenio\nGuerra de los Diez Años en Cuba (1868-1878), Tercera Guerra Carlista (1872-1876), conflictividad obrera (llega la AIT) y división de los partidos.\n\n## Relacionado\n[[reinado-isabel-ii]] · [[primera-republica]].",
+   "enlaces": [
+    "reinado-isabel-ii",
+    "primera-republica"
+   ],
+   "enlazadoDesde": [
+    "primera-republica",
+    "reinado-isabel-ii"
+   ]
+  },
+  {
+   "id": "primera-republica",
+   "titulo": "El Sexenio Democrático: la Primera República y su fracaso (1873-1874)",
+   "bloque": "Bloque 6 · Construcción del Estado liberal (1833-1874)",
+   "orden": 24,
+   "descripcion": "Once meses, cuatro presidentes, tres guerras a la vez y un golpe militar que la disuelve.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Proclamación:** 11 de febrero de 1873, al abdicar Amadeo I.\n- **Cuatro presidentes:** Figueras, **Pi y Margall** (federalista), Salmerón (dimite por no firmar penas de muerte) y **Castelar** (gira a la autoridad).\n- **Proyecto de Constitución federal de 1873:** 17 estados; nunca se aprobó.\n- **Problemas:** cantonalismo (el cantón de **Cartagena** resiste hasta enero de 1874; también hubo cantones en Andalucía: Sevilla, Cádiz, Málaga), guerra carlista, guerra de Cuba, división entre republicanos unitarios y federales, falta de apoyos sociales.\n- **Fin:** golpe del general **Pavía** (3 de enero de 1874), que disuelve las Cortes. República unitaria y autoritaria de Serrano durante 1874. **Pronunciamiento de Martínez Campos en Sagunto** (diciembre de 1874): vuelven los Borbones con Alfonso XII.\n\n## Por qué fracasó\nLlegó sin republicanos suficientes, en guerra y con sus partidarios divididos.\n\n## Relacionado\n[[sexenio-1869-amadeo]] · [[restauracion-sistema-canovista]].",
+   "enlaces": [
+    "sexenio-1869-amadeo",
+    "restauracion-sistema-canovista"
+   ],
+   "enlazadoDesde": [
+    "restauracion-sistema-canovista",
+    "sexenio-1869-amadeo"
+   ]
+  },
+  {
+   "id": "restauracion-sistema-canovista",
+   "titulo": "La Restauración: implantación y funcionamiento del sistema canovista",
+   "bloque": "Bloque 7 · La Restauración (1874-1902)",
+   "orden": 31,
+   "descripcion": "Cánovas diseña un sistema estable de dos partidos que se turnan en el poder gracias al fraude y al caciquismo.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Manifiesto de Sandhurst** (1874): Alfonso XII se presenta como rey católico, liberal y constitucional. Pronunciamiento de Martínez Campos.\n- **Constitución de 1876:** **soberanía compartida** rey-Cortes, Cortes bicamerales, el rey con amplios poderes, confesionalidad católica con tolerancia de otros cultos, derechos que se regulan por leyes posteriores. Muy flexible: duró hasta 1923.\n- **Turnismo:** el Partido Conservador (**Cánovas**) y el Partido Liberal (**Sagasta**) se alternan pacíficamente. Primero se decide el cambio de gobierno y luego se «fabrican» las elecciones.\n- **Caciquismo y fraude:** el ministro de la Gobernación hace el *encasillado* (lista de ganadores), los **caciques** locales lo garantizan y, si hace falta, *pucherazo*.\n- **Pacificación:** fin de la guerra carlista (1876) y Paz de Zanjón en Cuba (1878). El ejército deja de dar pronunciamientos.\n\n## Oposición fuera del sistema\nRepublicanos, carlistas, **nacionalismos** (catalán: Bases de Manresa, 1892; vasco: Sabino Arana, PNV, 1895) y **movimiento obrero** (PSOE 1879, UGT 1888, anarquismo).\n\n## Relacionado\n[[primera-republica]] · [[restauracion-alfonso-xii-regencia]] · [[alfonso-xiii-regeneracionismo]].",
+   "enlaces": [
+    "primera-republica",
+    "restauracion-alfonso-xii-regencia",
+    "alfonso-xiii-regeneracionismo"
+   ],
+   "enlazadoDesde": [
+    "industrializacion-movimiento-obrero",
+    "primera-republica",
+    "restauracion-alfonso-xii-regencia"
+   ]
+  },
+  {
+   "id": "restauracion-alfonso-xii-regencia",
+   "titulo": "La Restauración: Alfonso XII, la Regencia y la alternancia conservadora y liberal",
+   "bloque": "Bloque 7 · La Restauración (1874-1902)",
+   "orden": 32,
+   "descripcion": "De 1875 a 1902 el turno funciona: los conservadores consolidan el régimen y los liberales lo abren.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Alfonso XII (1875-1885):** gobiernos sobre todo conservadores de Cánovas: Constitución de 1876, orden y centralismo, censura de prensa, restricción del voto (sufragio censitario).\n- **Pacto de El Pardo (1885):** a la muerte del rey, Cánovas y Sagasta acuerdan mantener el turno para proteger la **Regencia de María Cristina de Habsburgo** (1885-1902), con Alfonso XIII aún sin nacer.\n- **«Parlamento largo» de Sagasta (1885-1890):** reformas liberales: Ley de Asociaciones (1887), juicio por jurado, Código Civil (1889) y **sufragio universal masculino (1890)**, aunque el fraude electoral lo vacía de contenido.\n- **Conservadores (1890-):** vuelta al **proteccionismo** (arancel de 1891).\n- **Final:** asesinato de Cánovas (1897) y [[crisis-de-1898]].\n\n## Cómo cae en la PAU\nTema completo (modelo oficial 2026-27, itinerario B). Diferéncialo bien de [[restauracion-sistema-canovista]]: aquel explica **cómo funciona** el sistema; este, **qué hizo cada gobierno**.\n\n## Relacionado\n[[restauracion-sistema-canovista]] · [[crisis-de-1898]].",
+   "enlaces": [
+    "crisis-de-1898",
+    "restauracion-sistema-canovista"
+   ],
+   "enlazadoDesde": [
+    "crisis-de-1898",
+    "restauracion-sistema-canovista"
+   ]
+  },
+  {
+   "id": "crisis-de-1898",
+   "titulo": "Guerra colonial y crisis de 1898",
+   "bloque": "Bloque 7 · La Restauración (1874-1902)",
+   "orden": 33,
+   "descripcion": "España pierde Cuba, Puerto Rico y Filipinas frente a Estados Unidos y entra en una crisis de conciencia.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Antecedentes:** Guerra de los Diez Años (1868-1878) y Paz de Zanjón; promesas de reformas incumplidas; Cuba depende comercialmente de EE. UU.\n- **Guerra de Cuba (1895):** Grito de Baire; José Martí y Antonio Maceo. El general **Weyler** concentra a la población campesina. **Filipinas** se subleva en 1896 (José Rizal, fusilado).\n- **Intervención de EE. UU.:** explosión del acorazado **Maine** en La Habana (febrero de 1898). Guerra hispano-estadounidense: la flota española es destruida en **Cavite** (Filipinas) y **Santiago de Cuba**.\n- **Tratado de París (diciembre de 1898):** Cuba independiente (bajo tutela de EE. UU.); Puerto Rico, Filipinas y Guam pasan a EE. UU. En 1899 se venden a Alemania las Carolinas, Marianas y Palaos.\n\n## Consecuencias\n- No hubo crisis política inmediata (el turno sigue), pero sí una **crisis moral**: el «Desastre».\n- **Regeneracionismo** (Joaquín Costa: «escuela y despensa») y **Generación del 98** en literatura.\n- Auge de los nacionalismos periféricos y antimilitarismo; el ejército se vuelca en Marruecos.\n\n## Relacionado\n[[restauracion-alfonso-xii-regencia]] · [[alfonso-xiii-regeneracionismo]].",
+   "enlaces": [
+    "restauracion-alfonso-xii-regencia",
+    "alfonso-xiii-regeneracionismo"
+   ],
+   "enlazadoDesde": [
+    "alfonso-xiii-regeneracionismo",
+    "restauracion-alfonso-xii-regencia"
+   ]
+  },
+  {
+   "id": "desamortizaciones",
+   "titulo": "Cambios agrarios en el siglo XIX: las desamortizaciones",
+   "bloque": "Bloque 8 · Economía del siglo XIX",
+   "orden": 41,
+   "descripcion": "El Estado expropia tierras de la Iglesia y los ayuntamientos y las subasta; cambian de dueño, pero no se reparten.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Qué es desamortizar\nQue el Estado **expropie** bienes «amortizados» (que no se podían vender: de la Iglesia, de los municipios) y los **subaste**. Las tierras pasan a ser propiedad privada libre.\n\n## Las principales\n- Antecedentes: **Godoy** (1798), las [[cortes-de-cadiz-1812]] y el Trienio.\n- **Mendizábal (1836):** bienes del **clero regular**. Objetivos: pagar la deuda, financiar la guerra contra los carlistas y crear propietarios que apoyaran el liberalismo.\n- **Madoz (1855), la «general»:** sobre todo bienes de los **ayuntamientos** (propios y comunes), además de la Iglesia y el Estado. Con el dinero se financian los ferrocarriles.\n\n## Consecuencias\n- Compraron la nobleza y la burguesía con dinero; **no hubo reforma agraria**.\n- En Andalucía y Extremadura se reforzó el **latifundio** y creció el número de jornaleros sin tierra.\n- Los campesinos pobres perdieron el uso de los bienes comunales.\n- Ruptura con la Iglesia (resuelta con el Concordato de 1851); pérdida de patrimonio artístico.\n- Más tierra cultivada, pero con poca productividad.\n\n## Relacionado\n[[regencias-isabel-ii]] · [[reinado-isabel-ii]] · [[industrializacion-movimiento-obrero]].",
+   "enlaces": [
+    "cortes-de-cadiz-1812",
+    "regencias-isabel-ii",
+    "reinado-isabel-ii",
+    "industrializacion-movimiento-obrero"
+   ],
+   "enlazadoDesde": [
+    "cortes-de-cadiz-1812",
+    "industrializacion-movimiento-obrero",
+    "regencias-isabel-ii",
+    "reinado-isabel-ii"
+   ]
+  },
+  {
+   "id": "industrializacion-movimiento-obrero",
+   "titulo": "La transición al capitalismo en el siglo XIX: industrialización y movimiento obrero",
+   "bloque": "Bloque 8 · Economía del siglo XIX",
+   "orden": 42,
+   "descripcion": "Una industrialización tardía y concentrada en pocas zonas, y un movimiento obrero dividido entre anarquistas y socialistas.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Industrialización\n- **Textil catalán** del algodón: el sector pionero (máquinas de vapor desde 1830).\n- **Siderurgia:** primero en **Málaga** (Marbella, años 1830), luego Asturias (carbón) y, sobre todo, **Vizcaya** (hierro exportado a Inglaterra y vuelta con carbón inglés).\n- **Minería:** Ley de Minas (1868); explotación por compañías extranjeras (Río Tinto en Huelva, Linares, Almadén).\n- **Ferrocarril:** Barcelona-Mataró (1848); Ley de Ferrocarriles (1855), red radial con capital extranjero.\n- **Debate comercial:** librecambio (arancel Figuerola, 1869) frente a proteccionismo (arancel de 1891).\n- **Por qué fue un desarrollo insuficiente:** agricultura atrasada y poco mercado interior, falta de capital y de carbón de calidad, dependencia exterior.\n\n## Movimiento obrero\n- **Ludismo:** incendio de la fábrica Bonaplata (Barcelona, 1835).\n- **AIT** (1868, llega Fanelli): se divide en **anarquismo** (mayoritario, fuerte en Cataluña y en el campo andaluz; la Mano Negra) y **socialismo** marxista.\n- **PSOE** (Pablo Iglesias, 1879) y **UGT** (1888). Más tarde, **CNT** (1910), anarcosindicalista.\n\n## Relacionado\n[[desamortizaciones]] · [[restauracion-sistema-canovista]] · [[crisis-de-1917]].",
+   "enlaces": [
+    "desamortizaciones",
+    "restauracion-sistema-canovista",
+    "crisis-de-1917"
+   ],
+   "enlazadoDesde": [
+    "crisis-de-1917",
+    "desamortizaciones"
+   ]
+  },
+  {
+   "id": "alfonso-xiii-regeneracionismo",
+   "titulo": "Alfonso XIII y los intentos de regeneración del sistema político (1902-1917)",
+   "bloque": "Bloque 9 · Crisis de la Restauración (1902-1931)",
+   "orden": 51,
+   "descripcion": "Maura y Canalejas intentan reformar el sistema desde dentro, pero chocan con Marruecos, la cuestión catalana y la conflictividad obrera.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Alfonso XIII** jura la Constitución en 1902 e interviene mucho en política.\n- **Relevo de líderes:** muertos Cánovas y Sagasta, los partidos se dividen en facciones.\n- **Maura (conservador):** «revolución desde arriba» para acabar con el caciquismo (Ley Electoral de 1907, proyecto de administración local).\n- **Semana Trágica (Barcelona, julio de 1909):** protesta contra el envío de reservistas a **Marruecos** (desastre del Barranco del Lobo); quema de conventos, dura represión, fusilamiento de Ferrer Guardia. Cae Maura.\n- **Canalejas (liberal, 1910-1912):** servicio militar obligatorio, **Ley del Candado** (limita nuevas órdenes religiosas), impuesto de consumos. Asesinado en 1912.\n- **Cataluña:** Solidaridad Catalana (1906) tras la Ley de Jurisdicciones; **Mancomunidad** (1914).\n- **Primera Guerra Mundial:** España neutral; beneficios para unos pocos e inflación para la mayoría.\n\n## Relacionado\n[[crisis-de-1898]] · [[crisis-de-1917]].",
+   "enlaces": [
+    "crisis-de-1898",
+    "crisis-de-1917"
+   ],
+   "enlazadoDesde": [
+    "crisis-de-1898",
+    "crisis-de-1917",
+    "restauracion-sistema-canovista"
+   ]
+  },
+  {
+   "id": "crisis-de-1917",
+   "titulo": "La crisis de 1917 y la crisis del sistema de la Restauración",
+   "bloque": "Bloque 9 · Crisis de la Restauración (1902-1931)",
+   "orden": 52,
+   "descripcion": "En un mismo verano se rebelan el ejército, los políticos y los obreros; el sistema sobrevive, pero herido de muerte.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## La triple crisis de 1917\n1. **Militar:** las **Juntas de Defensa** (oficiales que protestan por sueldos y ascensos).\n2. **Política:** la **Asamblea de Parlamentarios** en Barcelona (Cambó, de la Lliga) pide Cortes constituyentes.\n3. **Social:** **huelga general** de agosto (UGT y CNT), duramente reprimida por el ejército.\n\n## Crisis del sistema (1917-1923)\n- **Gobiernos de concentración** que duran meses: el turno ya no funciona.\n- **Trienio bolchevique** (1918-1920) en el campo andaluz: ocupaciones de tierras.\n- **Pistolerismo** en Barcelona entre patronos y sindicalistas; asesinato de Dato (1921).\n- **Desastre de Annual** (1921) en Marruecos: miles de muertos. El **expediente Picasso** busca responsables, también cerca del rey.\n\n## Final\nEn septiembre de 1923, el golpe de [[primo-de-rivera]] acaba con el sistema.\n\n## Relacionado\n[[alfonso-xiii-regeneracionismo]] · [[industrializacion-movimiento-obrero]] · [[primo-de-rivera]].",
+   "enlaces": [
+    "primo-de-rivera",
+    "alfonso-xiii-regeneracionismo",
+    "industrializacion-movimiento-obrero"
+   ],
+   "enlazadoDesde": [
+    "alfonso-xiii-regeneracionismo",
+    "industrializacion-movimiento-obrero",
+    "primo-de-rivera"
+   ]
+  },
+  {
+   "id": "primo-de-rivera",
+   "titulo": "La dictadura de Primo de Rivera (1923-1930)",
+   "bloque": "Bloque 9 · Crisis de la Restauración (1902-1931)",
+   "orden": 53,
+   "descripcion": "Un general da un golpe con el visto bueno del rey, gana la guerra de Marruecos y cae sin apoyos, arrastrando a la monarquía.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Golpe de Estado** (13 de septiembre de 1923) del capitán general de Cataluña. Alfonso XIII lo acepta: suspende la Constitución de 1876.\n- **Directorio militar (1923-1925):** estado de guerra, disolución de las Cortes, fin de la Mancomunidad catalana. **Desembarco de Alhucemas** (1925) con Francia: fin de la guerra de Marruecos.\n- **Directorio civil (1925-1930):** partido único (**Unión Patriótica**), Asamblea Nacional Consultiva (1927), obras públicas (carreteras, confederaciones hidrográficas), monopolios (CAMPSA, Telefónica), **Exposiciones de Sevilla y Barcelona (1929)**. Colaboración de la UGT; persecución de la CNT.\n- **Caída:** oposición de intelectuales (Unamuno) y estudiantes, de republicanos y catalanistas y de parte del ejército; crisis económica de 1929. Dimite en enero de 1930.\n\n## Y luego\n«Dictablanda» de Berenguer y gobierno de Aznar; **Pacto de San Sebastián** (agosto de 1930) entre republicanos, socialistas y catalanistas. Llega la [[segunda-republica-1931]].\n\n## Relacionado\n[[crisis-de-1917]] · [[segunda-republica-1931]].",
+   "enlaces": [
+    "segunda-republica-1931",
+    "crisis-de-1917"
+   ],
+   "enlazadoDesde": [
+    "crisis-de-1917",
+    "segunda-republica-1931"
+   ]
+  },
+  {
+   "id": "segunda-republica-1931",
+   "titulo": "La implantación de la Segunda República y la Constitución de 1931",
+   "bloque": "Bloque 10 · Segunda República y Guerra Civil (1931-1939)",
+   "orden": 61,
+   "descripcion": "Unas elecciones municipales traen la República sin violencia, y una Constitución democrática y laica.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Elecciones municipales (12 de abril de 1931):** ganan republicanos y socialistas en las ciudades. El **14 de abril** se proclama la República; Alfonso XIII se exilia.\n- **Gobierno provisional** (Alcalá-Zamora, Azaña, Largo Caballero…): primeras reformas y elecciones a Cortes constituyentes.\n- **Constitución de diciembre de 1931:**\n  - «República democrática de trabajadores de toda clase»;\n  - **Estado integral** que permite autonomías;\n  - Cortes **unicamerales** y Presidente de la República;\n  - **sufragio universal** con voto femenino (debate Clara Campoamor – Victoria Kent);\n  - **Estado laico:** separación Iglesia-Estado, matrimonio civil y divorcio (artículo 26);\n  - amplios derechos y Tribunal de Garantías Constitucionales.\n- Alcalá-Zamora, presidente de la República; Azaña, del Gobierno.\n\n## Relacionado\n[[primo-de-rivera]] · [[bienios-y-frente-popular]].",
+   "enlaces": [
+    "primo-de-rivera",
+    "bienios-y-frente-popular"
+   ],
+   "enlazadoDesde": [
+    "bienios-y-frente-popular",
+    "primo-de-rivera"
+   ]
+  },
+  {
+   "id": "bienios-y-frente-popular",
+   "titulo": "La Segunda República: bienio reformista, bienio conservador y Frente Popular",
+   "bloque": "Bloque 10 · Segunda República y Guerra Civil (1931-1939)",
+   "orden": 62,
+   "descripcion": "Tres etapas en cinco años: grandes reformas, frenazo y revolución de Asturias, y la polarización que desemboca en la guerra.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## 1. Bienio reformista (1931-1933), gobierna Azaña\n- **Reforma agraria** (1932, Instituto de Reforma Agraria): lenta y decepcionante, sobre todo para los jornaleros andaluces y extremeños.\n- **Reforma militar** (menos oficiales, lealtad a la República), **religiosa** (laicismo, disolución de los jesuitas) y **educativa** (miles de escuelas, Misiones Pedagógicas).\n- **Estatuto de Cataluña** (1932).\n- Problemas: golpe de **Sanjurjo** (la Sanjurjada, 1932) e insurrecciones anarquistas (**Casas Viejas**, Cádiz, 1933).\n\n## 2. Bienio radical-cedista (1933-1936)\n- Gobiernan el Partido Radical (Lerroux) con el apoyo de la **CEDA** (Gil Robles). Primeras elecciones con voto femenino.\n- Se frenan o revierten las reformas.\n- **Revolución de octubre de 1934:** huelga general; en **Asturias** es una revolución reprimida por el ejército (Franco). Se suspende la autonomía catalana.\n- Escándalos de corrupción (estraperlo).\n\n## 3. Frente Popular (febrero-julio de 1936)\n- Coalición de izquierdas que gana las elecciones. Azaña, Presidente de la República.\n- Amnistía, vuelta de las reformas y del Estatuto catalán.\n- **Polarización y violencia** callejera; asesinato del teniente Castillo y de **Calvo Sotelo** (julio). El golpe ya se estaba preparando.\n\n## Relacionado\n[[segunda-republica-1931]] · [[guerra-civil-militar]].",
+   "enlaces": [
+    "segunda-republica-1931",
+    "guerra-civil-militar"
+   ],
+   "enlazadoDesde": [
+    "guerra-civil-militar",
+    "segunda-republica-1931"
+   ]
+  },
+  {
+   "id": "guerra-civil-militar",
+   "titulo": "Sublevación militar y Guerra Civil: evolución militar y consecuencias (1936-1939)",
+   "bloque": "Bloque 10 · Segunda República y Guerra Civil (1931-1939)",
+   "orden": 63,
+   "descripcion": "Un golpe que fracasa a medias se convierte en una guerra de casi tres años que gana el bando sublevado.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## La sublevación\nPlaneada por el general **Mola**. Empieza el **17 de julio de 1936** en Marruecos y el 18 en la península. Triunfa en la mitad del país (incluida Sevilla, con Queipo de Llano) y fracasa en Madrid, Barcelona y las zonas industriales: España queda dividida.\n\n## Evolución militar\n1. **Avance hacia Madrid** (1936): el Ejército de África cruza el Estrecho con ayuda alemana e italiana; Badajoz; Madrid resiste (noviembre de 1936).\n2. **Batallas alrededor de Madrid** (1937): Jarama, Guadalajara.\n3. **Campaña del Norte** (1937): **bombardeo de Guernica** (abril), caída de Bilbao, Santander y Asturias. Ofensivas republicanas de Brunete y Belchite.\n4. **Teruel y llegada al Mediterráneo** (1938): la zona republicana queda partida en dos.\n5. **Batalla del Ebro** (julio-noviembre de 1938): la más larga; derrota republicana.\n6. **Final:** caída de Cataluña (enero de 1939) y de Madrid. Último parte de guerra: **1 de abril de 1939**.\n\n## Consecuencias\nCientos de miles de muertos, **exilio** (unos 450.000 cruzan a Francia en 1939), **represión** en ambos bandos durante la guerra y del vencedor después, destrucción económica y una dictadura de casi 40 años.\n\n## Relacionado\n[[bienios-y-frente-popular]] · [[guerra-civil-politica]] · [[franquismo-1939-1959]].",
+   "enlaces": [
+    "bienios-y-frente-popular",
+    "guerra-civil-politica",
+    "franquismo-1939-1959"
+   ],
+   "enlazadoDesde": [
+    "bienios-y-frente-popular",
+    "guerra-civil-politica"
+   ]
+  },
+  {
+   "id": "guerra-civil-politica",
+   "titulo": "La Guerra Civil: evolución política en ambos bandos y relaciones internacionales",
+   "bloque": "Bloque 10 · Segunda República y Guerra Civil (1931-1939)",
+   "orden": 64,
+   "descripcion": "Un bando republicano dividido entre revolución y guerra frente a un bando sublevado unificado bajo Franco, en plena Europa de los fascismos.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Bando republicano\n- **Revolución social** en el verano de 1936: colectivizaciones, comités, milicias.\n- **Gobierno de Largo Caballero** (septiembre de 1936): integra a todas las fuerzas, incluidos anarquistas; Ejército Popular.\n- **Hechos de mayo de 1937** en Barcelona: choque entre anarquistas y POUM, por un lado, y comunistas y Gobierno, por otro.\n- **Gobierno de Negrín** (1937-1939): «resistir es vencer», los Trece Puntos; esperanza en una guerra europea. Golpe de Casado (marzo de 1939).\n\n## Bando sublevado\n- Junta de Defensa Nacional; **Franco, Generalísimo y jefe del Estado** (octubre de 1936).\n- **Decreto de Unificación** (abril de 1937): partido único, FET y de las JONS.\n- Apoyo de la **Iglesia** (Carta colectiva del episcopado, 1937: «cruzada»). Primeras leyes del nuevo régimen (Fuero del Trabajo, 1938).\n\n## Relaciones internacionales\n- **Comité de No Intervención** (Reino Unido y Francia): perjudica a la República.\n- Con los sublevados: **Alemania** (Legión Cóndor) e **Italia** (Corpo Truppe Volontarie); también Portugal.\n- Con la República: la **URSS** (armas pagadas con el oro del Banco de España), México y las **Brigadas Internacionales**.\n\n## Relacionado\n[[guerra-civil-militar]] · [[franquismo-1939-1959]].",
+   "enlaces": [
+    "guerra-civil-militar",
+    "franquismo-1939-1959"
+   ],
+   "enlazadoDesde": [
+    "franquismo-1939-1959",
+    "guerra-civil-militar"
+   ]
+  },
+  {
+   "id": "franquismo-1939-1959",
+   "titulo": "La creación del Estado franquista: ideología, autarquía y consolidación (1939-1959)",
+   "bloque": "Bloque 11 · La dictadura franquista (1939-1975)",
+   "orden": 71,
+   "descripcion": "Una dictadura personal que sobrevive a la caída del fascismo europeo y a los años del hambre gracias a la Guerra Fría.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Bases ideológicas\n- Poder personal de Franco (Caudillo), **antiliberalismo y anticomunismo**, nacionalismo español centralista, **nacionalcatolicismo**.\n- **Familias** del régimen: militares, falangistas, católicos y monárquicos.\n- **Leyes Fundamentales:** Fuero del Trabajo (1938), Ley de Cortes (1942), Fuero de los Españoles (1945), Ley de Referéndum (1945), Ley de Sucesión (1947: España es un «reino»).\n\n## Represión\nLey de Responsabilidades Políticas (1939), cárceles y campos de concentración, depuraciones, exilio. Guerrilla del **maquis** hasta comienzos de los años 50.\n\n## Autarquía\nAutoabastecimiento e intervención del Estado (INI, 1941). **Racionamiento** (hasta 1952), **estraperlo**, hambre: «los años del hambre».\n\n## Política exterior\n- Segunda Guerra Mundial: de la neutralidad a la «no beligerancia» (División Azul) y vuelta a la neutralidad.\n- **Aislamiento** internacional (condena de la ONU, 1946).\n- La **Guerra Fría** lo salva: **Concordato con el Vaticano y acuerdos con EE. UU. (1953)**, entrada en la ONU (1955).\n\n## Relacionado\n[[guerra-civil-politica]] · [[franquismo-1959-1975]].",
+   "enlaces": [
+    "guerra-civil-politica",
+    "franquismo-1959-1975"
+   ],
+   "enlazadoDesde": [
+    "franquismo-1959-1975",
+    "guerra-civil-militar",
+    "guerra-civil-politica"
+   ]
+  },
+  {
+   "id": "franquismo-1959-1975",
+   "titulo": "El Estado franquista: del desarrollismo a la crisis final (1959-1975)",
+   "bloque": "Bloque 11 · La dictadura franquista (1939-1975)",
+   "orden": 72,
+   "descripcion": "La economía se moderniza a gran velocidad mientras la dictadura no cambia y crece la oposición.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Desarrollismo\n- **Plan de Estabilización (1959)** de los ministros tecnócratas (cercanos al Opus Dei): fin de la autarquía, apertura al exterior.\n- **Planes de Desarrollo** (desde 1964). Crecimiento gracias al **turismo**, las **remesas de los emigrantes** (a Europa) y la **inversión extranjera**.\n- Gran **éxodo rural** (desde Andalucía a Cataluña, Madrid y Europa); nace una sociedad urbana y de consumo.\n\n## El régimen se adapta, pero no cambia\n- Ley de Principios del Movimiento (1958), Ley de Prensa de **Fraga** (1966), Ley Orgánica del Estado (1967).\n- **Juan Carlos de Borbón**, sucesor a título de rey (1969).\n- **Carrero Blanco**, presidente en 1973, asesinado por ETA en diciembre de ese año. **Arias Navarro**: el «espíritu del 12 de febrero» (1974).\n\n## Oposición y crisis final\n- **Comisiones Obreras**, movimiento estudiantil, parte de la Iglesia (tras el Concilio Vaticano II), nacionalismos, **ETA** (primer asesinato en 1968). «Contubernio» de Múnich (1962).\n- Crisis del petróleo (1973), últimas ejecuciones (septiembre de 1975), Marcha Verde sobre el Sáhara.\n- **Muerte de Franco: 20 de noviembre de 1975.**\n\n## Relacionado\n[[franquismo-1939-1959]] · [[transicion-1975-1978]].",
+   "enlaces": [
+    "franquismo-1939-1959",
+    "transicion-1975-1978"
+   ],
+   "enlazadoDesde": [
+    "franquismo-1939-1959",
+    "transicion-1975-1978"
+   ]
+  },
+  {
+   "id": "transicion-1975-1978",
+   "titulo": "El proceso de transición a la democracia (1975-1978)",
+   "bloque": "Bloque 12 · Democracia e integración en Europa (desde 1975)",
+   "orden": 81,
+   "descripcion": "De la dictadura a la democracia «de la ley a la ley», mediante el consenso y sin ruptura violenta.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Juan Carlos I** es proclamado rey (22 de noviembre de 1975). Primer gobierno de **Arias Navarro**: demasiado inmovilista.\n- **Adolfo Suárez**, presidente (julio de 1976). **Ley para la Reforma Política**, aprobada por las propias Cortes franquistas y en **referéndum** (diciembre de 1976): «de la ley a la ley».\n- Amnistía; legalización de partidos y sindicatos; **legalización del PCE** (abril de 1977, Sábado Santo), tras la **matanza de Atocha** (enero de 1977).\n- **Elecciones del 15 de junio de 1977**, las primeras libres desde 1936: gana la **UCD** de Suárez, seguida del PSOE.\n- **Pactos de la Moncloa** (octubre de 1977) para afrontar la crisis económica.\n- Restablecimiento provisional de la Generalitat (Tarradellas) y preautonomías.\n- **Constitución**, aprobada en referéndum el **6 de diciembre de 1978**.\n\n## Dificultades\nCrisis económica, terrorismo (ETA, GRAPO, extrema derecha) y la amenaza de un golpe militar.\n\n## Cómo cae en la PAU\nTema completo (modelo oficial 2026-27, itinerario A).\n\n## Relacionado\n[[franquismo-1959-1975]] · [[constitucion-1978-y-ucd]].",
+   "enlaces": [
+    "franquismo-1959-1975",
+    "constitucion-1978-y-ucd"
+   ],
+   "enlazadoDesde": [
+    "constitucion-1978-y-ucd",
+    "franquismo-1959-1975"
+   ]
+  },
+  {
+   "id": "constitucion-1978-y-ucd",
+   "titulo": "La Constitución de 1978 y los primeros gobiernos democráticos (1978-1982)",
+   "bloque": "Bloque 12 · Democracia e integración en Europa (desde 1975)",
+   "orden": 82,
+   "descripcion": "Una Constitución de consenso, el Estado de las autonomías, el 23-F y el final de la UCD.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## La Constitución de 1978\n- Redactada por consenso (los «padres de la Constitución»).\n- España es un **Estado social y democrático de Derecho**; **monarquía parlamentaria**; soberanía nacional.\n- Amplios derechos y libertades; aconfesionalidad; Cortes bicamerales; Tribunal Constitucional.\n- **Estado de las autonomías** (Título VIII): vía rápida (artículo 151) y vía lenta (artículo 143).\n\n## Gobiernos de la UCD\n- **Suárez** gana las elecciones de 1979. Estatutos de autonomía del País Vasco y Cataluña (1979).\n- **Andalucía:** referéndum del **28 de febrero de 1980** por la vía del artículo 151; Estatuto de 1981.\n- Crisis interna de la UCD, terrorismo y crisis económica. Suárez dimite (enero de 1981).\n- **Golpe del 23-F (1981):** Tejero asalta el Congreso; fracasa, en parte por la intervención del rey.\n- **Calvo-Sotelo:** entrada en la **OTAN** (1982), LOAPA, ley del divorcio (1981).\n- **Elecciones de octubre de 1982:** mayoría absoluta del PSOE.\n\n## Relacionado\n[[transicion-1975-1978]] · [[etapa-socialista]].",
+   "enlaces": [
+    "transicion-1975-1978",
+    "etapa-socialista"
+   ],
+   "enlazadoDesde": [
+    "alternancia-1996-2012",
+    "etapa-socialista",
+    "transicion-1975-1978"
+   ]
+  },
+  {
+   "id": "etapa-socialista",
+   "titulo": "La etapa socialista: modernización e integración europea (1982-1996)",
+   "bloque": "Bloque 12 · Democracia e integración en Europa (desde 1975)",
+   "orden": 83,
+   "descripcion": "Catorce años de gobiernos de Felipe González: entrada en Europa, Estado del bienestar y, al final, corrupción y crisis.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Lo esencial\n- **Felipe González** gana con mayoría absoluta en 1982, 1986 y 1989; en 1993 gobierna en minoría.\n- **Economía:** **reconversión industrial** (cierres en la siderurgia y los astilleros, conflictividad), modernización; huelga general del **14-D (1988)**.\n- **Estado del bienestar:** sanidad universal (Ley General de Sanidad, 1986), educación (LODE 1985, LOGSE 1990), pensiones no contributivas.\n- **Europa:** ingreso en la **CEE el 1 de enero de 1986**; referéndum de permanencia en la **OTAN** (1986); tratado de Maastricht (1992).\n- **1992:** Exposición Universal de **Sevilla** (y el AVE Madrid-Sevilla) y Juegos Olímpicos de Barcelona.\n- Ejército bajo control civil; desarrollo del Estado autonómico.\n- **Final:** crisis económica (1993), casos de corrupción y los GAL. En 1996 gana el PP.\n\n## Relacionado\n[[constitucion-1978-y-ucd]] · [[alternancia-1996-2012]].",
+   "enlaces": [
+    "constitucion-1978-y-ucd",
+    "alternancia-1996-2012"
+   ],
+   "enlazadoDesde": [
+    "alternancia-1996-2012",
+    "constitucion-1978-y-ucd"
+   ]
+  },
+  {
+   "id": "alternancia-1996-2012",
+   "titulo": "La alternancia política en democracia (1996-2012)",
+   "bloque": "Bloque 12 · Democracia e integración en Europa (desde 1975)",
+   "orden": 84,
+   "descripcion": "Gobiernos de Aznar (PP) y Zapatero (PSOE): el euro, el 11-M, nuevos derechos y la gran crisis de 2008.",
+   "fuente": "Orientaciones PAU 2026-2027 de Historia de España (Junta de Andalucía)",
+   "cuerpo": "## Aznar (PP, 1996-2004)\n- Primero en minoría, con apoyo de los nacionalistas; mayoría absoluta en 2000.\n- Crecimiento económico, privatizaciones, entrada en el **euro** (moneda en circulación desde 2002), fin del servicio militar obligatorio.\n- Apoyo a la **guerra de Irak** (2003), muy contestado; catástrofe del Prestige (2002).\n- **Atentados del 11-M** (Madrid, 11 de marzo de 2004), tres días antes de las elecciones.\n\n## Zapatero (PSOE, 2004-2011)\n- Retirada de las tropas de Irak.\n- Nuevos derechos: **matrimonio entre personas del mismo sexo** (2005), Ley de Dependencia (2006), Ley de Igualdad (2007), Ley de Memoria Histórica (2007).\n- Reformas de estatutos de autonomía (Cataluña 2006, Andalucía 2007).\n- **Crisis económica de 2008:** burbuja inmobiliaria, paro muy alto, recortes; reforma del artículo 135 de la Constitución (2011). Movimiento 15-M (2011).\n- **ETA** anuncia el cese definitivo de la violencia (octubre de 2011).\n\n## Final de la etapa\nElecciones de noviembre de 2011: mayoría absoluta del PP con **Rajoy**.\n\n## Relacionado\n[[etapa-socialista]] · [[constitucion-1978-y-ucd]].",
+   "enlaces": [
+    "etapa-socialista",
+    "constitucion-1978-y-ucd"
+   ],
+   "enlazadoDesde": [
+    "etapa-socialista"
+   ]
+  }
+ ],
+ "lengua-castellana-y-literatura-ii": [
+  {
+   "id": "00-como-es-el-examen",
+   "titulo": "Cómo es el examen de Lengua",
+   "bloque": "Empieza aquí",
+   "orden": 0,
+   "descripcion": "90 minutos, un texto periodístico o ensayístico y cinco preguntas: comunicación (4), lengua (3) y literatura (3).",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Bloque 1 · El texto (4 puntos)\n1. **Ideas, organización y estructura** (1,5): [[ideas-y-estructura]].\n2. **Intención comunicativa** (0,5): [[intencion-comunicativa]].\n3. **Texto argumentativo** de 200 a 250 palabras (2): [[texto-argumentativo]].\n\n## Bloque 2 · Cuestiones (6 puntos)\n- **4a** (1,5): relaciones entre oraciones o análisis sintáctico: [[oracion-compuesta]].\n- **4b** (1) y **4c** (0,5): [[formacion-de-palabras]], [[sentido-y-clase-de-palabras]], [[cohesion-y-marcadores]], [[objetividad-y-subjetividad]], [[variedades-y-registros]] o [[lenguas-de-espana-y-andaluz]].\n- **5a** (1,5): tres preguntas cortas sobre uno de los **9 temas de historia de la literatura** (empieza por [[novela-1900-1939]]).\n- **5b** (1,5): tres preguntas sobre un fragmento de una de las **4 lecturas**: [[el-arbol-de-la-ciencia]], [[la-realidad-y-el-deseo]], [[la-casa-de-bernarda-alba]] y [[el-cuarto-de-atras]].\n\n## Ortografía y expresión: hasta −2 puntos\n- −0,2 por cada falta de letra y hasta −0,1 por tilde (las repetidas no cuentan dos veces).\n- Hasta −1 por expresión y hasta −0,5 por presentación.\n\nEn Lengua la ortografía pesa mucho más que en otras materias: repasa tildes y puntuación.\n\n## Consejo\nEn las cuestiones con dos opciones, responde **solo una**: si respondes más, solo cuenta la primera.",
+   "enlaces": [
+    "ideas-y-estructura",
+    "intencion-comunicativa",
+    "texto-argumentativo",
+    "oracion-compuesta",
+    "formacion-de-palabras",
+    "sentido-y-clase-de-palabras",
+    "cohesion-y-marcadores",
+    "objetividad-y-subjetividad",
+    "variedades-y-registros",
+    "lenguas-de-espana-y-andaluz",
+    "novela-1900-1939",
+    "el-arbol-de-la-ciencia",
+    "la-realidad-y-el-deseo",
+    "la-casa-de-bernarda-alba",
+    "el-cuarto-de-atras"
+   ],
+   "enlazadoDesde": []
+  },
+  {
+   "id": "ideas-y-estructura",
+   "titulo": "Ideas, organización y estructura del texto",
+   "bloque": "Comunicación · Preguntas 1 a 3 (4 puntos)",
+   "orden": 1,
+   "descripcion": "Pregunta 1 (1,5 puntos): qué dice el texto, cómo lo ordena y qué tipo de estructura tiene.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Qué te piden (0,5 + 0,5 + 0,5)\n1. **Identificar las ideas:** la idea principal (tesis) y las secundarias, con tus palabras y sin copiar.\n2. **Exponer la organización:** cómo se reparten las ideas por párrafos o partes (introducción, desarrollo, conclusión).\n3. **Indicar razonadamente la estructura:** decir cuál es y **por qué**.\n\n## Tipos de estructura\n- **Analizante o deductiva:** la tesis va al principio y luego se argumenta.\n- **Sintetizante o inductiva:** se parte de ejemplos o datos y la tesis aparece al final.\n- **Encuadrada:** tesis al principio y repetida al final.\n- **Paralela:** varias ideas al mismo nivel, sin tesis única.\n\n## Un truco\nBusca la frase que resumiría el texto si solo pudieras quedarte con una: esa es la tesis. Fíjate en dónde aparece y tendrás la estructura.\n\n## Relacionado\n[[intencion-comunicativa]] · [[texto-argumentativo]] · [[cohesion-y-marcadores]].",
+   "enlaces": [
+    "intencion-comunicativa",
+    "texto-argumentativo",
+    "cohesion-y-marcadores"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "cohesion-y-marcadores",
+    "intencion-comunicativa",
+    "texto-argumentativo"
+   ]
+  },
+  {
+   "id": "intencion-comunicativa",
+   "titulo": "La intención comunicativa del autor",
+   "bloque": "Comunicación · Preguntas 1 a 3 (4 puntos)",
+   "orden": 2,
+   "descripcion": "Pregunta 2 (0,5 puntos): para qué ha escrito el autor el texto, y cómo lo sabes.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Qué te piden\nExplicar **qué pretende** el autor: informar, convencer, criticar, denunciar, reflexionar, emocionar, entretener… y **justificarlo** con rasgos del texto.\n\n## Cómo justificarlo\n- **Género:** artículo de opinión, columna, ensayo, editorial (suelen ser argumentativos).\n- **Funciones del lenguaje:** referencial (informar), apelativa (convencer), expresiva (opinión, emociones).\n- **Marcas de subjetividad:** primera persona, adjetivos valorativos, ironía, preguntas retóricas (ver [[objetividad-y-subjetividad]]).\n\n## Ejemplo\nEn el modelo oficial (*Las buenas maneras*, Manuel Vicent): la intención es **criticar** la pérdida de educación en la vida pública, apoyándose en el recuerdo de la escuela de posguerra, con ironía y preguntas retóricas.\n\n## Relacionado\n[[ideas-y-estructura]] · [[objetividad-y-subjetividad]].",
+   "enlaces": [
+    "objetividad-y-subjetividad",
+    "ideas-y-estructura"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "ideas-y-estructura",
+    "objetividad-y-subjetividad"
+   ]
+  },
+  {
+   "id": "texto-argumentativo",
+   "titulo": "El texto argumentativo de 200 a 250 palabras",
+   "bloque": "Comunicación · Preguntas 1 a 3 (4 puntos)",
+   "orden": 3,
+   "descripcion": "Pregunta 3 (2 puntos): defender tu opinión sobre una idea del texto con buena estructura, argumentos y marcadores.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Cómo te lo corrigen\n- **Estructura adecuada** (0,5).\n- **Argumentación y desarrollo** (1).\n- **Marcadores discursivos** bien usados (0,5).\n- −0,25 si no respetas la extensión de **200 a 250 palabras**. ¡Cuéntalas!\n\n## Esquema que funciona\n1. **Introducción** con tu tesis clara (1 párrafo).\n2. **Dos o tres argumentos**, cada uno en su párrafo: ejemplo, dato, autoridad, causa-consecuencia, comparación…\n3. **Un contraargumento** que rebates («Es cierto que…, sin embargo…»).\n4. **Conclusión** que retoma la tesis.\n\n## Marcadores útiles\n- Para ordenar: *en primer lugar, por otra parte, por último*.\n- Para añadir: *además, asimismo*.\n- Para oponer: *sin embargo, no obstante, por el contrario*.\n- Para concluir: *en definitiva, en conclusión*.\n- Para la consecuencia: *por tanto, por consiguiente*.\n\n## Errores típicos\nRepetir las ideas del texto en vez de argumentar, escribir sin párrafos y abusar de «y» o «pero».\n\n## Relacionado\n[[ideas-y-estructura]] · [[cohesion-y-marcadores]].",
+   "enlaces": [
+    "ideas-y-estructura",
+    "cohesion-y-marcadores"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "cohesion-y-marcadores",
+    "ideas-y-estructura"
+   ]
+  },
+  {
+   "id": "cohesion-y-marcadores",
+   "titulo": "Mecanismos de cohesión y marcadores",
+   "bloque": "Comunicación · Preguntas 1 a 3 (4 puntos)",
+   "orden": 4,
+   "descripcion": "Cómo se «pegan» las partes de un texto: repeticiones, sinónimos, pronombres, elipsis y conectores.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Qué te piden\n«Comente y ejemplifique **dos mecanismos de cohesión distintos** presentes en el texto.» Nombra el mecanismo, cita el ejemplo del texto y explica qué une.\n\n## Mecanismos\n- **Recurrencia o repetición** de una palabra o de una idea.\n- **Sustitución léxica:** sinónimos, hiperónimos (*perro → animal*), expresiones equivalentes.\n- **Referencia con pronombres y deícticos:** anáfora (remite a algo anterior), catáfora (a algo posterior).\n- **Elipsis:** se omite algo que ya se sabe.\n- **Campo semántico:** palabras del mismo tema.\n- **Marcadores o conectores:** aditivos, adversativos, causales, consecutivos, de orden.\n- **Correlación de tiempos verbales.**\n\n## Ejemplo (modelo oficial)\n«Aquel niño» se repite y se retoma después con «ese diputado», «ese verraco anónimo», «ese fanático»: recurrencia y sustitución que mantienen el tema.\n\n## Relacionado\n[[texto-argumentativo]] · [[ideas-y-estructura]].",
+   "enlaces": [
+    "texto-argumentativo",
+    "ideas-y-estructura"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "ideas-y-estructura",
+    "texto-argumentativo"
+   ]
+  },
+  {
+   "id": "objetividad-y-subjetividad",
+   "titulo": "Marcas de objetividad y subjetividad",
+   "bloque": "Comunicación · Preguntas 1 a 3 (4 puntos)",
+   "orden": 5,
+   "descripcion": "Las huellas del autor en el texto (opinión, emoción) frente a la información neutra.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Subjetividad\n- **1.ª persona** (*creo, nos enseñaban*) y apelaciones al lector.\n- **Adjetivos valorativos** (*albañal político*), diminutivos y aumentativos.\n- **Léxico connotativo o despectivo** (*verraco, rebuzna*).\n- **Modalidad oracional:** exclamativas, interrogativas retóricas.\n- **Ironía**, metáforas, hipérboles.\n- Verbos de opinión y adverbios de modalidad (*evidentemente, quizá*).\n\n## Objetividad\n3.ª persona, presente gnómico, léxico denotativo y técnico, datos, citas, oraciones enunciativas.\n\n## Cómo responder\nSeñala **dos marcas**, con un ejemplo del texto cada una, y di qué efecto producen.\n\n## Relacionado\n[[intencion-comunicativa]] · [[sentido-y-clase-de-palabras]].",
+   "enlaces": [
+    "intencion-comunicativa",
+    "sentido-y-clase-de-palabras"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "intencion-comunicativa",
+    "variedades-y-registros"
+   ]
+  },
+  {
+   "id": "oracion-compuesta",
+   "titulo": "Sintaxis: relaciones entre oraciones y análisis",
+   "bloque": "Reflexión sobre la lengua · Pregunta 4 (3 puntos)",
+   "orden": 11,
+   "descripcion": "Pregunta 4a (1,5 puntos): delimitar oraciones, nexos, funciones y relaciones de dependencia.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Opción 1: explicar las relaciones entre oraciones\nPara cada oración: **delimítala** (un verbo conjugado, una oración), di su **nexo**, su **tipo** y su **función**.\n- **Yuxtapuestas:** sin nexo, con signos de puntuación.\n- **Coordinadas:** al mismo nivel. Copulativas (*y, ni*), disyuntivas (*o*), adversativas (*pero, sino*).\n- **Subordinadas:**\n  - **sustantivas:** hacen de sujeto, CD, término de preposición… (*Me gustaría* **saber dónde ha quedado aquel niño**);\n  - **de relativo (adjetivas):** complementan a un sustantivo, el antecedente (*la persona* **que estaba hablando**);\n  - **adverbiales o construcciones:** de tiempo, lugar y modo, y causales, finales, condicionales (*si cometía alguna falta*), concesivas, consecutivas y comparativas.\n\n## Opción 2: analizar un fragmento\nIndica la función de **cada sintagma y oración**: sujeto, predicado, CD, CI, CRég, atributo, complemento predicativo, CC, complementos del nombre…\n\n## Un truco\nCuenta primero los verbos conjugados: tantos verbos, tantas oraciones. Luego busca los nexos.\n\n## Relacionado\n[[sentido-y-clase-de-palabras]] (incluye los valores de *se*).",
+   "enlaces": [
+    "sentido-y-clase-de-palabras"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "sentido-y-clase-de-palabras"
+   ]
+  },
+  {
+   "id": "formacion-de-palabras",
+   "titulo": "Formación de palabras",
+   "bloque": "Reflexión sobre la lengua · Pregunta 4 (3 puntos)",
+   "orden": 12,
+   "descripcion": "Analizar los formantes de una palabra (lexema y morfemas) y decir el procedimiento con el que se ha creado.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Formantes\n- **Lexema o raíz:** el significado léxico (*cant-*).\n- **Morfemas flexivos:** género, número, persona, tiempo (*cant-a-ba-n*).\n- **Morfemas derivativos:** prefijos (*re-*) y sufijos (*-ción*). Interfijos (*polv-ar-eda*).\n\n## Procedimientos\n- **Derivación:** lexema + afijos (*urbanidad* = *urban-* + *-idad*). **Parasíntesis:** prefijo y sufijo a la vez (*en-roj-ecer*).\n- **Composición:** dos lexemas (*sacapuntas*, *agridulce*). Compuestos sintagmáticos (*ojo de buey*).\n- **Acronimia** (*autobús*), **siglas** (*ONU*), **acortamiento** (*profe*), **préstamos** (*influencer*), **neologismos**.\n\n## Cómo responder\nPara cada una de las dos palabras: separa los formantes, di qué es cada uno y nombra el procedimiento.\n\n## Relacionado\n[[sentido-y-clase-de-palabras]].",
+   "enlaces": [
+    "sentido-y-clase-de-palabras"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "sentido-y-clase-de-palabras"
+   ]
+  },
+  {
+   "id": "sentido-y-clase-de-palabras",
+   "titulo": "Sentido, clase y función de las palabras",
+   "bloque": "Reflexión sobre la lengua · Pregunta 4 (3 puntos)",
+   "orden": 13,
+   "descripcion": "Explicar qué significa una palabra en el texto, decir su categoría y su función, y hacer transformaciones gramaticales.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## El sentido en el texto\nNo basta con dar la definición del diccionario: explica qué significa **ahí**. Ten en cuenta:\n- **Denotación** (significado objetivo) frente a **connotación** (valores añadidos).\n- **Sinonimia, antonimia, polisemia, homonimia**; campo semántico y campo asociativo.\n\nEjemplo del modelo: *famélicos* = muy delgados por el hambre; en el texto alude a la miseria de la posguerra.\n\n## Clase y función\n- **Clase (forma):** sustantivo, adjetivo, determinante, pronombre, verbo, adverbio, preposición, conjunción, interjección.\n- **Función:** sujeto, CD, CI, CC, atributo, complemento del nombre…\n\nLa misma palabra puede tener distinta clase según el contexto (*que* relativo o conjunción).\n\n## Los valores de «se»\nPronombre reflexivo o recíproco (CD o CI), variante de *le* (*se lo di*), marca de pasiva refleja (*se venden pisos*), de impersonal (*se vive bien*) y pronominal (*se arrepiente*).\n\n## Transformaciones\nActiva ↔ pasiva, estilo directo ↔ indirecto, una subordinada a otra estructura, etc.\n\n## Relacionado\n[[formacion-de-palabras]] · [[oracion-compuesta]].",
+   "enlaces": [
+    "formacion-de-palabras",
+    "oracion-compuesta"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "formacion-de-palabras",
+    "objetividad-y-subjetividad",
+    "oracion-compuesta"
+   ]
+  },
+  {
+   "id": "variedades-y-registros",
+   "titulo": "Variedades de la lengua: registros, sociolectos y jergas",
+   "bloque": "Las lenguas y sus hablantes · Pregunta 4 (3 puntos)",
+   "orden": 21,
+   "descripcion": "La lengua cambia según el lugar, el grupo social y la situación: dialectos, sociolectos, registros, tecnolectos y jergas.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Tipos de variedades\n- **Diatópicas (dialectos):** según el lugar (andaluz, canario, español de América).\n- **Diastráticas (sociolectos):** según el nivel sociocultural (culto, medio o estándar, vulgar).\n- **Diafásicas (registros):** según la situación: **formal** (cuidado, preciso, sin muletillas) o **coloquial** (espontáneo, expresivo, con elipsis y muletillas).\n- **Tecnolectos:** el lenguaje de una profesión o ciencia (*hipotenusa, apelación*).\n- **Jergas:** las de un grupo que quiere diferenciarse (juvenil, de un deporte, de internet).\n\n## Norma culta y estándar\nLa **norma** es el uso considerado correcto (la RAE y la ASALE la recogen). El **estándar** es la variedad común que entienden todos.\n\n## Pregunta típica (modelo oficial)\n«Explique la diferencia entre registro formal y coloquial a partir del Congreso y las redes sociales» o «sustituya dos expresiones de la jerga juvenil por otras adecuadas a otra situación».\n\n## Relacionado\n[[lenguas-de-espana-y-andaluz]] · [[objetividad-y-subjetividad]].",
+   "enlaces": [
+    "lenguas-de-espana-y-andaluz",
+    "objetividad-y-subjetividad"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "lenguas-de-espana-y-andaluz"
+   ]
+  },
+  {
+   "id": "lenguas-de-espana-y-andaluz",
+   "titulo": "Las lenguas de España y el andaluz",
+   "bloque": "Las lenguas y sus hablantes · Pregunta 4 (3 puntos)",
+   "orden": 22,
+   "descripcion": "España es plurilingüe; el español es una lengua con muchos dialectos, y el andaluz es uno de ellos, con rasgos propios.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Lenguas de España\n- **Castellano o español:** oficial en todo el Estado (artículo 3 de la Constitución).\n- **Cooficiales:** catalán (y valenciano), gallego y euskera en sus comunidades. Además, aranés, asturiano y aragonés, con distinta protección.\n- **Sefardí (judeoespañol):** el español de los judíos expulsados en 1492.\n- **Bilingüismo** (individual) y **diglosia** (una lengua con más prestigio que otra).\n\n## El andaluz\nEs una **modalidad** del español, no una lengua. No es uniforme: andaluz occidental y oriental.\n- **Fónicos:** seseo y ceceo; aspiración de la *-s* final (en el oriental, abre la vocal); aspiración de la *h* procedente de la *f-* latina; yeísmo; caída de la *-d-* intervocálica (*cansao*); confusión de *-r* y *-l* (*arma* por *alma*).\n- **Gramaticales:** *ustedes* por *vosotros* en parte de Andalucía occidental.\n- **Léxicos:** arabismos y voces propias (*búcaro, chanclas, bulla*).\n\n## Prejuicios lingüísticos\nNinguna variedad es «peor»: hablar andaluz no es hablar mal. La norma culta también se realiza en andaluz.\n\n## Relacionado\n[[variedades-y-registros]].",
+   "enlaces": [
+    "variedades-y-registros"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "variedades-y-registros"
+   ]
+  },
+  {
+   "id": "novela-1900-1939",
+   "titulo": "La novela desde principios del siglo XX hasta 1939",
+   "bloque": "Historia de la literatura · Pregunta 5a (1,5 puntos)",
+   "orden": 31,
+   "descripcion": "Del 98 a la novela social de los años 30, pasando por el novecentismo y la vanguardia.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Tendencias, autores y obras\n- **Generación del 98:** preocupación por España, pesimismo, angustia existencial; rompen con la novela realista.\n  - **Unamuno:** la *nivola*. *Niebla* (1914), *San Manuel Bueno, mártir* (1931).\n  - **Baroja:** novela abierta, estilo sencillo. [[el-arbol-de-la-ciencia]] (1911).\n  - **Azorín:** *La voluntad* (1902), estilo detallista.\n  - **Valle-Inclán:** de las modernistas *Sonatas* al esperpento de *Tirano Banderas* (1926).\n- **Novecentismo o generación del 14:** intelectual, cuidada, europeísta. Ramón Pérez de Ayala (*Belarmino y Apolonio*), Gabriel Miró.\n- **Vanguardia:** Ramón Gómez de la Serna (las greguerías) y la novela deshumanizada.\n- **Novela social de los años 30:** Ramón J. Sender (*Imán*, 1930).\n\n## Preguntas cortas típicas\n«Cite una *nivola* de Unamuno», «¿Qué rasgo del estilo de Baroja…?», «Cite una novela de Valle-Inclán».\n\n## Relacionado\n[[novela-1939-1975]] · [[poesia-modernismo-vanguardias]].",
+   "enlaces": [
+    "el-arbol-de-la-ciencia",
+    "novela-1939-1975",
+    "poesia-modernismo-vanguardias"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "el-arbol-de-la-ciencia",
+    "novela-1939-1975",
+    "poesia-modernismo-vanguardias"
+   ]
+  },
+  {
+   "id": "novela-1939-1975",
+   "titulo": "La novela desde 1939 hasta los años 70",
+   "bloque": "Historia de la literatura · Pregunta 5a (1,5 puntos)",
+   "orden": 32,
+   "descripcion": "De la novela existencial de posguerra al realismo social de los 50 y la experimentación de los 60.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Por décadas\n- **Años 40, existencial:** soledad, angustia, tremendismo.\n  - Camilo José Cela, *La familia de Pascual Duarte* (1942).\n  - Carmen Laforet, *Nada* (1945, Premio Nadal).\n  - Miguel Delibes, *La sombra del ciprés es alargada* (1948).\n- **Novela del exilio:** Ramón J. Sender (*Réquiem por un campesino español*), Max Aub, Francisco Ayala (granadino).\n- **Años 50, realismo social:** el protagonista colectivo, técnica objetivista y denuncia.\n  - Cela, *La colmena* (1951).\n  - Rafael Sánchez Ferlosio, *El Jarama* (1955).\n  - Carmen Martín Gaite, *Entre visillos* (1957).\n  - Ignacio Aldecoa y Juan Goytisolo.\n- **Años 60, experimental:** monólogo interior, perspectivismo, ruptura del tiempo.\n  - Luis Martín-Santos, *Tiempo de silencio* (1962).\n  - Delibes, *Cinco horas con Mario* (1966).\n  - Juan Marsé, *Últimas tardes con Teresa* (1966).\n  - Juan Goytisolo, *Señas de identidad* (1966).\n  - Influencia del **boom hispanoamericano** (García Márquez, Vargas Llosa).\n\n## Relacionado\n[[novela-1900-1939]] · [[novela-1975-actualidad]].",
+   "enlaces": [
+    "novela-1900-1939",
+    "novela-1975-actualidad"
+   ],
+   "enlazadoDesde": [
+    "el-cuarto-de-atras",
+    "novela-1900-1939",
+    "novela-1975-actualidad"
+   ]
+  },
+  {
+   "id": "novela-1975-actualidad",
+   "titulo": "La novela desde 1975 hasta nuestros días",
+   "bloque": "Historia de la literatura · Pregunta 5a (1,5 puntos)",
+   "orden": 33,
+   "descripcion": "Vuelve el gusto por contar historias: novela histórica, policiaca, intimista, metaliteraria y de la memoria.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Rasgos\nRecuperación de la **trama**, variedad de géneros y libertad total tras la censura.\n\n## Tendencias, autores y obras\n- **Recuperación de la trama:** Eduardo Mendoza, *La verdad sobre el caso Savolta* (1975).\n- **Novela policiaca:** Manuel Vázquez Montalbán (el detective Carvalho).\n- **Metanovela e intimismo:** Carmen Martín Gaite, [[el-cuarto-de-atras]] (1978); Rosa Montero.\n- **Novela histórica y de la memoria:** Antonio Muñoz Molina (de Úbeda): *El jinete polaco* (1991); Almudena Grandes, *Episodios de una guerra interminable*; Javier Cercas, *Soldados de Salamina* (2001); Arturo Pérez-Reverte.\n- **Otras voces:** Javier Marías, *Corazón tan blanco* (1992); Fernando Aramburu, *Patria* (2016).\n\n## Relacionado\n[[novela-1939-1975]].",
+   "enlaces": [
+    "el-cuarto-de-atras",
+    "novela-1939-1975"
+   ],
+   "enlazadoDesde": [
+    "el-cuarto-de-atras",
+    "novela-1939-1975"
+   ]
+  },
+  {
+   "id": "poesia-modernismo-vanguardias",
+   "titulo": "La poesía desde el Modernismo hasta las vanguardias",
+   "bloque": "Historia de la literatura · Pregunta 5a (1,5 puntos)",
+   "orden": 34,
+   "descripcion": "La belleza sensorial del Modernismo, la poesía de Machado y Juan Ramón Jiménez y la ruptura de las vanguardias.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Modernismo\nBelleza, musicalidad, sensorialidad, exotismo y evasión.\n- Rubén Darío: *Azul* (1888), *Prosas profanas* (1896).\n- En España: Manuel Machado y Francisco Villaespesa (almeriense).\n\n## Antonio Machado (Sevilla, 1875)\n- *Soledades, galerías y otros poemas* (1907): intimista.\n- *Campos de Castilla* (1912): el paisaje castellano y la preocupación por España, propia del 98.\n\n## Juan Ramón Jiménez (Moguer, Huelva, 1881)\nBusca la «poesía pura». Premio Nobel en 1956. Tres etapas:\n1. **Sensitiva**, influida por el Modernismo.\n2. **Intelectual:** *Diario de un poeta reciencasado* (1916), con verso libre.\n3. **Suficiente o verdadera**, en el exilio: *Animal de fondo*.\n\nEn prosa escribió *Platero y yo*.\n\n## Vanguardias (los ismos)\nRompen con la tradición: futurismo, cubismo, dadaísmo, surrealismo. En España, el **ultraísmo** y el **creacionismo** (Vicente Huidobro, Gerardo Diego) y las greguerías de Ramón Gómez de la Serna. Influyen en la [[generacion-del-27]].\n\n## Relacionado\n[[generacion-del-27]] · [[novela-1900-1939]].",
+   "enlaces": [
+    "generacion-del-27",
+    "novela-1900-1939"
+   ],
+   "enlazadoDesde": [
+    "generacion-del-27",
+    "novela-1900-1939"
+   ]
+  },
+  {
+   "id": "generacion-del-27",
+   "titulo": "La poesía del grupo del 27: etapas, autores y obras",
+   "bloque": "Historia de la literatura · Pregunta 5a (1,5 puntos)",
+   "orden": 35,
+   "descripcion": "Un grupo de amigos que une tradición y vanguardia y toma su nombre del homenaje a Góngora en Sevilla en 1927.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Por qué «del 27»\nTricentenario de la muerte de Góngora (1927); acto en el **Ateneo de Sevilla**. Amistad, la Residencia de Estudiantes, revistas.\n\n## Rasgos\nEquilibrio entre **tradición** (Góngora, Garcilaso, Bécquer, lírica popular) y **vanguardia**; la metáfora como centro; magisterio de Juan Ramón Jiménez.\n\n## Etapas\n1. **Hasta 1927:** poesía pura, neopopularismo y gongorismo.\n2. **1927-1936:** rehumanización y **surrealismo**: amor, angustia y compromiso.\n3. **Después de la guerra:** muerte de Lorca, **exilio** (Cernuda, Alberti, Salinas, Guillén) o permanencia en España (Aleixandre, Dámaso Alonso).\n\n## Autores y obras\n- **Federico García Lorca:** *Romancero gitano* (1928), *Poeta en Nueva York*.\n- **Rafael Alberti:** *Marinero en tierra* (1925), *Sobre los ángeles* (1929).\n- **Luis Cernuda:** [[la-realidad-y-el-deseo]].\n- **Pedro Salinas:** *La voz a ti debida* (1933).\n- **Jorge Guillén:** *Cántico*.\n- **Vicente Aleixandre** (Nobel en 1977): *La destrucción o el amor*.\n- **Gerardo Diego**, **Dámaso Alonso**, Emilio Prados y Manuel Altolaguirre (malagueños, de la revista *Litoral*).\n- **Las Sinsombrero:** Concha Méndez, Ernestina de Champourcín, María Teresa León, Rosa Chacel…\n\n## Relacionado\n[[poesia-modernismo-vanguardias]] · [[poesia-1939-1975]] · [[teatro-1900-1939]].",
+   "enlaces": [
+    "la-realidad-y-el-deseo",
+    "poesia-modernismo-vanguardias",
+    "poesia-1939-1975",
+    "teatro-1900-1939"
+   ],
+   "enlazadoDesde": [
+    "la-casa-de-bernarda-alba",
+    "la-realidad-y-el-deseo",
+    "poesia-1939-1975",
+    "poesia-modernismo-vanguardias",
+    "teatro-1900-1939"
+   ]
+  },
+  {
+   "id": "poesia-1939-1975",
+   "titulo": "La poesía desde 1939 hasta los años 70",
+   "bloque": "Historia de la literatura · Pregunta 5a (1,5 puntos)",
+   "orden": 36,
+   "descripcion": "Poesía arraigada y desarraigada, poesía social, la generación del 50 y los novísimos.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Años 40\n- **Poesía arraigada:** visión serena y religiosa (Luis Rosales, Leopoldo Panero).\n- **Poesía desarraigada:** angustia existencial. Dámaso Alonso, *Hijos de la ira* (1944).\n- **Miguel Hernández** muere en la cárcel (1942): *Cancionero y romancero de ausencias*.\n- **Postismo:** Carlos Edmundo de Ory (gaditano).\n\n## Años 50 · Poesía social\nLa poesía como instrumento para cambiar el mundo.\n- Blas de Otero, *Pido la paz y la palabra* (1955).\n- Gabriel Celaya, *Cantos íberos* («La poesía es un arma cargada de futuro»).\n- José Hierro.\n\n## Años 60 · Generación del 50 o poesía del conocimiento\nLo personal y cotidiano, con ironía. Ángel González, Jaime Gil de Biedma, José Ángel Valente, Claudio Rodríguez, Francisco Brines y Gloria Fuertes.\n\n## 1970 · Los novísimos\nAntología de Castellet *Nueve novísimos poetas españoles*: culturalismo, cultura de masas y experimentación. Pere Gimferrer, Guillermo Carnero, Ana María Moix, Vázquez Montalbán…\n\n## Relacionado\n[[generacion-del-27]] · [[poesia-1975-actualidad]].",
+   "enlaces": [
+    "generacion-del-27",
+    "poesia-1975-actualidad"
+   ],
+   "enlazadoDesde": [
+    "generacion-del-27",
+    "poesia-1975-actualidad"
+   ]
+  },
+  {
+   "id": "poesia-1975-actualidad",
+   "titulo": "La poesía desde los años 70 hasta nuestros días",
+   "bloque": "Historia de la literatura · Pregunta 5a (1,5 puntos)",
+   "orden": 37,
+   "descripcion": "Del culturalismo novísimo a la poesía de la experiencia, con muchas voces convivientes, también en redes.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Tendencias\n- **Culturalismo novísimo** (sigue en los 70): Pere Gimferrer, Guillermo Carnero.\n- **Poesía de la experiencia:** lo cotidiano y urbano, tono conversacional. Nace en Granada con *La otra sentimentalidad* (1983). **Luis García Montero** (*Habitaciones separadas*), Felipe Benítez Reyes (Rota).\n- **Poesía del silencio o metafísica:** depurada y conceptual (Andrés Sánchez Robayna, Olvido García Valdés).\n- **Neosurrealismo y poesía erótica:** Blanca Andreu, Ana Rossetti (gaditana).\n- **Poesía social y crítica** renovada, y voces jóvenes: Raquel Lanseros, Elena Medel (cordobesa), Benjamín Prado.\n- **Poesía en internet:** redes sociales y recitales (poetry slam).\n\n## Rasgo general\nPluralidad: conviven muchas tendencias y crece la presencia de las mujeres poetas.\n\n## Relacionado\n[[poesia-1939-1975]].",
+   "enlaces": [
+    "poesia-1939-1975"
+   ],
+   "enlazadoDesde": [
+    "poesia-1939-1975"
+   ]
+  },
+  {
+   "id": "teatro-1900-1939",
+   "titulo": "El teatro desde principios del siglo XX hasta 1939",
+   "bloque": "Historia de la literatura · Pregunta 5a (1,5 puntos)",
+   "orden": 38,
+   "descripcion": "Un teatro comercial de éxito frente a los renovadores: el esperpento de Valle-Inclán y el teatro de Lorca.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Teatro comercial o de éxito\n- **Comedia burguesa:** Jacinto Benavente, *Los intereses creados* (1907); Nobel en 1922.\n- **Teatro poético en verso:** Eduardo Marquina y Francisco Villaespesa.\n- **Teatro cómico:** los hermanos **Álvarez Quintero** (de Utrera, Sevilla), con su Andalucía amable; Carlos Arniches (sainete y tragedia grotesca); Pedro Muñoz Seca (astracán: *La venganza de don Mendo*, 1918).\n\n## Teatro renovador\n- **Valle-Inclán:** crea el **esperpento**, que deforma la realidad para criticar la sociedad española. Lo inicia **Luces de bohemia** (1920; versión definitiva de 1924). Antes, las *Comedias bárbaras*.\n- **Federico García Lorca:** teatro poético y simbólico; la mujer y su falta de libertad. *Mariana Pineda*, *Bodas de sangre* (1933), *Yerma* (1934), *Doña Rosita la soltera* y [[la-casa-de-bernarda-alba]] (1936). Grupo de teatro universitario La Barraca.\n- **Humor nuevo:** Enrique Jardiel Poncela y Miguel Mihura (*Tres sombreros de copa*, 1932).\n\n## Pregunta del modelo oficial\nGénero creado por Valle-Inclán y obra que lo inicia: el esperpento, *Luces de bohemia*. Dos obras de Lorca con protagonistas femeninas: *Yerma* y *Doña Rosita la soltera*.\n\n## Relacionado\n[[teatro-1939-actualidad]] · [[generacion-del-27]].",
+   "enlaces": [
+    "la-casa-de-bernarda-alba",
+    "teatro-1939-actualidad",
+    "generacion-del-27"
+   ],
+   "enlazadoDesde": [
+    "generacion-del-27",
+    "la-casa-de-bernarda-alba",
+    "teatro-1939-actualidad"
+   ]
+  },
+  {
+   "id": "teatro-1939-actualidad",
+   "titulo": "El teatro desde 1939 hasta nuestros días",
+   "bloque": "Historia de la literatura · Pregunta 5a (1,5 puntos)",
+   "orden": 39,
+   "descripcion": "De la comedia de evasión al teatro realista de Buero y Sastre, la experimentación y el teatro de la democracia.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Posguerra\n- **Comedia de evasión y alta comedia:** José López Rubio, Joaquín Calvo Sotelo.\n- **Humor:** Jardiel Poncela y Miguel Mihura.\n\n## Teatro realista (años 50-60)\n- **Antonio Buero Vallejo:** *Historia de una escalera* (1949), *En la ardiente oscuridad*, *El tragaluz* (1967), *La fundación* (1974).\n- **Alfonso Sastre:** *Escuadra hacia la muerte* (1953).\n- Polémica entre ambos (1960): **posibilismo** (Buero: criticar lo que la censura permite) frente a **imposibilismo** (Sastre).\n- Lauro Olmo (*La camisa*), José Martín Recuerda (granadino).\n\n## Teatro experimental\nFernando Arrabal (teatro pánico), Francisco Nieva. Grupos independientes: Els Joglars, Tábano y La Cuadra de Sevilla.\n\n## Desde 1975\n- José Sanchis Sinisterra, *¡Ay, Carmela!* (1986).\n- Fernando Fernán Gómez, *Las bicicletas son para el verano* (1982).\n- José Luis Alonso de Santos, *Bajarse al moro* (1985).\n- Antonio Gala (que vivió en Córdoba), Paloma Pedrero, **Juan Mayorga**.\n\n## Relacionado\n[[teatro-1900-1939]].",
+   "enlaces": [
+    "teatro-1900-1939"
+   ],
+   "enlazadoDesde": [
+    "teatro-1900-1939"
+   ]
+  },
+  {
+   "id": "el-arbol-de-la-ciencia",
+   "titulo": "Pío Baroja, «El árbol de la ciencia» (1911)",
+   "bloque": "Lecturas de la PAU · Pregunta 5b (1,5 puntos)",
+   "orden": 41,
+   "descripcion": "La vida de Andrés Hurtado, un estudiante de Medicina que busca sentido a la vida en una España atrasada, termina en fracaso.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Argumento\n**Andrés Hurtado** estudia Medicina en Madrid. Vive la muerte de su hermano pequeño **Luisito**, ejerce de médico rural en **Alcolea del Campo** (un pueblo que resume la España atrasada) y en Madrid. Se casa con **Lulú** y, cuando ella y el hijo mueren en el parto, se suicida.\n\n## Temas\n- **Pesimismo existencial** (influencia de Schopenhauer): la vida no tiene sentido.\n- **Crítica a España:** atraso, caciquismo, universidad anticuada, el «Desastre» de 1898.\n- **Conocimiento frente a vida:** el título remite al árbol de la ciencia (el conocer) frente al árbol de la vida. Lo discute Andrés con su tío **Iturrioz** en los diálogos filosóficos.\n\n## Forma\n- Siete partes con capítulos breves.\n- Estilo sencillo y directo: frases cortas, descripciones impresionistas y mucho diálogo.\n- Novela autobiográfica (Baroja fue médico) y representativa de la **generación del 98**.\n\n## Relacionado\n[[novela-1900-1939]].",
+   "enlaces": [
+    "novela-1900-1939"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "novela-1900-1939"
+   ]
+  },
+  {
+   "id": "la-realidad-y-el-deseo",
+   "titulo": "Luis Cernuda, «La realidad y el deseo»",
+   "bloque": "Lecturas de la PAU · Pregunta 5b (1,5 puntos)",
+   "orden": 42,
+   "descripcion": "El título que reúne toda la poesía de Cernuda resume su conflicto: el choque entre el deseo del poeta y una realidad que lo niega.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## La obra\nCernuda (Sevilla, 1902 – México, 1963) reunió **toda su poesía** bajo este título (1936, con ediciones ampliadas hasta 1964).\n\n## Etapas\n1. **Inicial, clasicista y de poesía pura:** *Perfil del aire* (1927), *Égloga, elegía, oda*.\n2. **Surrealista:** *Un río, un amor* (1929), **Los placeres prohibidos** (1931; reivindica el amor homosexual) y *Donde habite el olvido* (1932-33, en la estela de Bécquer).\n3. **Madurez y exilio:** *Invocaciones*, *Las nubes* (la guerra y España), *Como quien espera el alba*, *Desolación de la Quimera* (1962). Tono meditativo y verso libre.\n\n## Temas\n- El conflicto entre **realidad y deseo**.\n- El **amor** (casi siempre frustrado) y el deseo como pregunta sin respuesta.\n- La **soledad** y la **marginación** del poeta.\n- El paraíso perdido: la infancia en Sevilla (también en la prosa de *Ocnos*).\n- El tiempo, la naturaleza y el exilio.\n\n## Estilo\nLenguaje sobrio y cercano a la prosa, verso libre, **desdoblamiento** del yo (se habla a sí mismo de «tú») y monólogo dramático.\n\n## Relacionado\n[[generacion-del-27]].",
+   "enlaces": [
+    "generacion-del-27"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "generacion-del-27"
+   ]
+  },
+  {
+   "id": "la-casa-de-bernarda-alba",
+   "titulo": "Federico García Lorca, «La casa de Bernarda Alba» (1936)",
+   "bloque": "Lecturas de la PAU · Pregunta 5b (1,5 puntos)",
+   "orden": 43,
+   "descripcion": "«Drama de mujeres en los pueblos de España»: una madre autoritaria encierra a sus hijas en un luto de ocho años.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Argumento\nAl morir su segundo marido, **Bernarda** impone a sus cinco hijas un **luto de ocho años**. **Angustias**, la mayor y heredera, va a casarse con **Pepe el Romano**, que en secreto ve a **Adela**, la pequeña. **Martirio**, enamorada también de él, lo descubre. Bernarda dispara a Pepe, que huye; Adela cree que lo ha matado y **se suicida**. Bernarda ordena: «¡Silencio!».\n\n## Personajes\nBernarda; sus hijas Angustias, Magdalena, Amelia, Martirio y Adela; **Poncia**, la criada (voz del pueblo); **María Josefa**, la abuela loca (dice verdades y sueña con la libertad).\n\n## Temas\n- **Autoridad frente a libertad.**\n- La **honra** y las apariencias, el «qué dirán».\n- La **represión** de la mujer y del deseo; el odio, la envidia y la muerte.\n\n## Símbolos\n- El **bastón** de Bernarda: el poder.\n- **Blanco y negro**: la casa encerrada y el luto.\n- El **abanico verde** y el vestido verde de Adela: la rebeldía.\n- El **caballo garañón**: la pasión. Calor, agua y luna.\n\n## Forma\nTres actos, en prosa con canciones; el autor quiso que fuese un «documental fotográfico». Escrita en 1936; estrenada en 1945 en Buenos Aires.\n\n## Relacionado\n[[teatro-1900-1939]] · [[generacion-del-27]].",
+   "enlaces": [
+    "teatro-1900-1939",
+    "generacion-del-27"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "teatro-1900-1939"
+   ]
+  },
+  {
+   "id": "el-cuarto-de-atras",
+   "titulo": "Carmen Martín Gaite, «El cuarto de atrás» (1978)",
+   "bloque": "Lecturas de la PAU · Pregunta 5b (1,5 puntos)",
+   "orden": 44,
+   "descripcion": "Una noche de insomnio, una escritora recibe a un misterioso hombre de negro y, conversando con él, recupera su infancia en la posguerra.",
+   "fuente": "Orientaciones PAU 2026-2027 de Lengua Castellana y Literatura II (Junta de Andalucía)",
+   "cuerpo": "## Argumento\nUna noche de tormenta, la narradora, **C.** (trasunto de la autora), no puede dormir en su piso de Madrid. Llega un **hombre vestido de negro** que dice venir a entrevistarla. A lo largo de la conversación ella recuerda su infancia y juventud en **Salamanca** durante la guerra y la **posguerra**. Al final, encima de la mesa hay un montón de folios escritos: la propia novela.\n\n## Temas\n- La **memoria** y la infancia: el «cuarto de atrás» es el lugar de juego y libertad de la niña y, a la vez, el rincón de la memoria.\n- La **posguerra** vista desde lo cotidiano: la educación de las mujeres (la Sección Femenina), las canciones y la novela rosa.\n- La **escritura**: es una novela sobre cómo se escribe una novela (**metaliteratura**).\n- Lo **fantástico**: no sabemos si el hombre de negro es real.\n\n## Forma\nPrimera persona, mucho diálogo, digresiones y saltos en el tiempo, y mezcla de géneros: memorias, novela fantástica y ensayo. Premio Nacional de Literatura (1978).\n\n## Relacionado\n[[novela-1975-actualidad]] · [[novela-1939-1975]] (*Entre visillos*).",
+   "enlaces": [
+    "novela-1975-actualidad",
+    "novela-1939-1975"
+   ],
+   "enlazadoDesde": [
+    "00-como-es-el-examen",
+    "novela-1975-actualidad"
+   ]
+  }
+ ]
+}

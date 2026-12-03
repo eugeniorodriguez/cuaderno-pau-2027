@@ -13,6 +13,7 @@ Hecho con Claude Desktop (de pago). El código y el contenido de este repositori
 ## Cómo está hecho
 - `scripts/scraping-examenes.mjs`: lee la tabla oficial de la Junta y descarga los exámenes (despacio, con reintentos y una copia local de la tabla).
 - `scripts/conceptos-matesenaccion.mjs`: trae los conceptos de Matemáticas de matesenaccion.com.
+- `wiki/`: la wiki del resto de asignaturas, una página Markdown por concepto, redactada con Claude a partir de las orientaciones oficiales (patrón *LLM Wiki* de Andrej Karpathy). `scripts/compilar-wiki.mjs` la compila para la app.
 - `public/`: la app (HTML + JavaScript sin compilación) sobre Firebase Hosting y Firestore.
 
 ---

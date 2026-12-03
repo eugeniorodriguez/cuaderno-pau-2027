@@ -4,10 +4,13 @@
 import { db, collection, addDoc, query, where, onSnapshot, serverTimestamp } from "./firebase.js";
 import { esc } from "./estado.js";
 
-const [catalogo, conceptos] = await Promise.all([
-  fetch("datos/asignaturas.json").then((r) => (r.ok ? r.json() : { itinerarios: [] })).catch(() => ({ itinerarios: [] })),
-  fetch("datos/conceptos.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+const json = (url, vacio) => fetch(url).then((r) => (r.ok ? r.json() : vacio)).catch(() => vacio);
+const [catalogo, conceptos, wiki] = await Promise.all([
+  json("datos/asignaturas.json", { itinerarios: [] }),
+  json("datos/conceptos.json", {}), // Matemáticas, desde matesenaccion.com
+  json("datos/wiki.json", {}),      // El resto: la wiki compilada (scripts/compilar-wiki.mjs)
 ]);
+for (const [asig, lista] of Object.entries(wiki)) conceptos[asig] = [...(conceptos[asig] ?? []), ...lista];
 
 const asignaturas = new Map(catalogo.itinerarios.flatMap((i) => i.asignaturas.map((a) => [a.id, { ...a, itinerario: i.id }])));
 const ITINERARIOS_ALUMNO = { ciencias: "Ciencias y Tecnología", ccss: "Humanidades y Ciencias Sociales" };
@@ -74,9 +77,11 @@ function pintarAsignatura(a) {
   const lista = conceptos[a.id] ?? [];
   let html = `<a href="#/" class="volver">← Asignaturas</a><h2 class="titulo-pagina">${esc(a.nombre)}</h2>`;
   html += `<div class="tarjeta"><div class="etiqueta">Conceptos</div>`;
-  html += lista.length
-    ? `<div class="lista">${lista.map((c) => `<a href="#/a/${a.id}/c/${c.id}">${esc(c.titulo)}${c.videos?.length ? ` <span class="suave">▶ ${c.videos.length}</span>` : ""}</a>`).join("")}</div>`
-    : `<p class="suave">La wiki de esta asignatura se está construyendo con Claude. Mientras tanto, practica con los exámenes.</p>`;
+  const enlace = (c) => `<a href="#/a/${a.id}/c/${c.id}">${esc(c.titulo)}${c.videos?.length ? ` <span class="suave">▶ ${c.videos.length}</span>` : ""}</a>`;
+  const bloques = [...new Set(lista.map((c) => c.bloque ?? ""))];
+  html += !lista.length
+    ? `<p class="suave">La wiki de esta asignatura se está construyendo con Claude. Mientras tanto, practica con los exámenes.</p>`
+    : bloques.map((b) => `${b ? `<div class="subbloque">${esc(b)}</div>` : ""}<div class="lista">${lista.filter((c) => (c.bloque ?? "") === b).map(enlace).join("")}</div>`).join("");
   html += `</div><div class="tarjeta"><div class="etiqueta">Exámenes PAU para practicar</div>`;
   if (a.orientaciones) html += `<p><a href="${a.orientaciones}" target="_blank" rel="noopener">📄 Orientaciones 2026-2027 (qué entra)</a></p>`;
   for (const e of [...a.examenes].reverse()) {
@@ -104,7 +109,10 @@ function pintarConcepto(a, id) {
   conceptoActual = { a, c };
   const horizontales = (c.videos ?? []).filter((v) => !v.includes("/shorts/"));
   let html = `<a href="#/a/${a.id}" class="volver">← ${esc(a.nombre)}</a><h2 class="titulo-pagina">${esc(c.titulo)}</h2>
-    <div class="tarjeta"><p>${esc(c.descripcion ?? "")}</p>
+    <div class="tarjeta">${c.bloque ? `<div class="etiqueta">${esc(c.bloque)}</div>` : ""}<p class="entradilla">${esc(c.descripcion ?? "")}</p>
+    ${c.cuerpo ? `<div class="wiki">${markdown(c.cuerpo, a.id)}</div>` : ""}
+    ${c.enlazadoDesde?.length ? `<p class="suave enlazado">Enlazado desde: ${c.enlazadoDesde.map((id) => tituloDe(a.id, id)).join(" · ")}</p>` : ""}
+    ${c.fuente ? `<p class="suave fuente">Fuente: ${esc(c.fuente)}. Explicación redactada con Claude a partir de ella: si ves un error, dínoslo.</p>` : ""}
     ${c.apartados?.length ? `<ol class="apartados">${c.apartados.filter((x) => !x.startsWith("¿")).map((x) => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
     ${c.url ? `<a class="boton" href="${esc(c.url)}" target="_blank" rel="noopener">Explicación completa con animaciones ↗</a>` : ""}</div>`;
   if (horizontales.length) html += `<div class="tarjeta"><div class="etiqueta">Animación</div>${incrustar(horizontales[0])}</div>`;
@@ -142,6 +150,42 @@ function pintarPreguntas() {
   const mias = misPreguntas.filter((p) => p.concepto === conceptoActual.c.titulo);
   cont.innerHTML = mias.map((p) => `<div class="qa"><p class="q">${esc(p.texto)}</p>
     ${p.estado === "respondida" ? `<div class="a">${formato(p.respuesta)}</div>` : `<p class="suave">Claude está pensando… ⏳</p>`}</div>`).join("");
+}
+
+// ---------- Markdown de la wiki ----------
+// Mínimo y seguro: se escapa TODO primero y luego se aplican títulos, listas, negritas y [[enlaces]].
+function tituloDe(asig, id) {
+  const c = (conceptos[asig] ?? []).find((x) => x.id === id);
+  return `<a href="#/a/${asig}/c/${id}">${esc(c?.titulo ?? id)}</a>`;
+}
+function enLinea(t, asig) {
+  return t.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\*(.+?)\*/g, "<em>$1</em>")
+    .replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, (_, id, txt) => {
+      const c = (conceptos[asig] ?? []).find((x) => x.id === id);
+      return `<a href="#/a/${asig}/c/${id}">${txt ?? esc(c?.titulo ?? id)}</a>`;
+    });
+}
+function markdown(md, asig) {
+  let html = "", lista = null;
+  const cerrar = () => { if (lista) { html += lista.items.map((i) => `<li>${i.t}${i.sub.length ? `<ul>${i.sub.map((x) => `<li>${x}</li>`).join("")}</ul>` : ""}</li>`).join("") + `</${lista.tipo}>`; lista = null; } };
+  for (const crudo of esc(md).split("\n")) {
+    const l = crudo.trimEnd();
+    let m;
+    if (!l.trim()) { cerrar(); continue; }
+    if ((m = l.match(/^#{2,3} (.+)/))) { cerrar(); html += `<h3>${enLinea(m[1], asig)}</h3>`; continue; }
+    if ((m = l.match(/^ {2,}- (.+)/)) && lista) { lista.items.at(-1).sub.push(enLinea(m[1], asig)); continue; }
+    if ((m = l.match(/^(- |\d+\. )(.+)/))) {
+      const tipo = m[1] === "- " ? "ul" : "ol";
+      if (lista?.tipo !== tipo) { cerrar(); lista = { tipo, items: [] }; html += `<${tipo}>`; }
+      lista.items.push({ t: enLinea(m[2], asig), sub: [] });
+      continue;
+    }
+    cerrar();
+    html += `<p>${enLinea(l, asig)}</p>`;
+  }
+  cerrar();
+  return html;
 }
 
 // Formato mínimo y seguro para las respuestas: escapamos y luego **negrita** y saltos de línea.
