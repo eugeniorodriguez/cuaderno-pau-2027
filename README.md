@@ -31,16 +31,15 @@ La presentación ES la app: el proyector, los móviles de los alumnos y tu panel
 ## Ensayar en local
 ```bash
 export JAVA_HOME=$(brew --prefix openjdk@21)/libexec/openjdk.jdk/Contents/Home
-firebase emulators:start
+firebase emulators:start --project demo   # el proyecto de prueba, nunca el real
 ```
 Abre http://127.0.0.1:5050/admin (entrar con Google del emulador), http://127.0.0.1:5050/presentar y, como "alumno", http://localhost:5050 (otro origen = otro usuario).
 Para hacerte admin en el emulador: en http://127.0.0.1:4000/firestore crea `admins/<tu uid>` (el uid sale en /admin).
 
-## Publicar de verdad (una vez)
-1. Crear el proyecto en Firebase y activar **Firestore** y **Authentication → Anónimo + Google**.
-2. `firebase use --add` y elegir el proyecto.
-3. `firebase deploy`
-4. Entrar en `/admin` con tu cuenta de Google y crear en Firestore el documento `admins/<tu uid>`.
+## Publicar
+El proyecto real es `cuaderno-pau-2027` (https://cuaderno-pau-2027.web.app), con Firestore y Authentication (Anónimo + Google) ya activados.
+- `firebase deploy` publica la app y las reglas.
+- Para ser admin: entra en `/admin` con tu cuenta de Google y crea en la consola de Firestore el documento `admins/<tu uid>` (el uid sale en /admin).
 
 ## Juego del prompt corrector
 - El prompt corrector y la tarea están en `public/js/slides.js` (`PROMPT_CORRECTOR`, `TAREA_JUEGO`).

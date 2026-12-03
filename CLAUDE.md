@@ -37,4 +37,4 @@ Estilos: usa las clases que ya existen en `css/estilo.css` (`tarjeta`, `opciones
 - Compila con `node scripts/compilar-wiki.mjs` (comprueba los enlaces y genera `public/datos/wiki.json`). La app lo muestra sola.
 
 ## Probar en local
-`firebase emulators:start` (necesita Java) y abrir http://127.0.0.1:5050.
+`firebase emulators:start --project demo` (necesita Java) y abrir http://127.0.0.1:5050.
