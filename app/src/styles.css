@@ -112,3 +112,48 @@ button { font: inherit; cursor: pointer; }
 .lista-examenes { display: grid; gap: 6px; }
 .fila-examen { display: grid; grid-template-columns: 1fr auto auto; gap: 14px; align-items: center; background: var(--superficie); border: 1px solid var(--borde); border-radius: 10px; padding: 10px 14px; }
 .fila-examen a { font-weight: 600; text-decoration: none; }
+
+/* ---------- Sesión ---------- */
+.entrar { background: var(--acento); color: white; border: 0; border-radius: 99px; padding: 6px 14px; font-weight: 700; }
+.cuenta { width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--acento); background: var(--superficie); color: var(--texto); padding: 0; overflow: hidden; font-weight: 800; }
+.cuenta img { width: 100%; height: 100%; object-fit: cover; }
+.aviso-version { position: fixed; left: 50%; transform: translateX(-50%); bottom: 84px; z-index: 20; display: flex; gap: 10px; align-items: center; background: var(--texto); color: var(--fondo); padding: 10px 14px; border-radius: 14px; box-shadow: 0 6px 24px #0004; }
+.aviso-version button { border: 0; border-radius: 10px; padding: 6px 12px; font-weight: 700; background: var(--acento); color: white; }
+.aviso-version button.secundario { background: transparent; color: var(--fondo); border: 1px solid; }
+@media (min-width: 760px) { .aviso-version { bottom: 20px; } }
+
+/* ---------- Progreso ---------- */
+.nivel { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 4px; }
+.nivel button { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--borde); background: var(--superficie); color: var(--suave); border-radius: 99px; padding: 5px 10px; font-size: .82rem; }
+.nivel button.activo { color: var(--texto); border-color: var(--texto); font-weight: 700; }
+.punto { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--borde); flex: none; }
+.punto[data-nivel="1"] { background: #f2c94c; }
+.punto[data-nivel="2"] { background: #f2994a; }
+.punto[data-nivel="3"] { background: #56ccf2; }
+.punto[data-nivel="4"] { background: #27ae60; }
+.progreso-asig { border-top: 0; padding: 14px 16px; }
+.progreso-asig summary { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; align-items: center; cursor: pointer; }
+.progreso-asig .barra { grid-column: 1; height: 8px; background: var(--fondo); border-radius: 99px; overflow: hidden; }
+.progreso-asig .barra span { display: block; height: 100%; }
+.lista-temas { padding-left: 1.3em; margin: 12px 0 0; font-size: .9rem; }
+.lista-temas li { margin: 6px 0; }
+.lista-temas li a { margin-right: 8px; }
+
+/* ---------- Agenda ---------- */
+.form-agenda { display: grid; gap: 8px; grid-template-columns: 1fr; margin-bottom: 14px; }
+@media (min-width: 760px) { .form-agenda { grid-template-columns: 150px 1fr 1.5fr auto; } }
+.form-agenda input, .form-agenda select { font: inherit; padding: 9px 10px; border-radius: 10px; border: 1px solid var(--borde); background: var(--fondo); color: var(--texto); }
+.form-agenda button { border: 0; border-radius: 10px; padding: 9px 16px; font-weight: 700; background: var(--acento); color: white; }
+.calendario .fila-cal { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; text-transform: capitalize; }
+.calendario .fila-cal button { border: 1px solid var(--borde); background: var(--fondo); color: var(--texto); border-radius: 8px; width: 34px; height: 30px; }
+.dias { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; font-size: .85rem; }
+.dias .cab { color: var(--suave); font-size: .75rem; font-weight: 700; }
+.dia { min-height: 40px; border-radius: 8px; background: var(--fondo); padding: 4px 0; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.dia.hoy { outline: 2px solid var(--acento); }
+.marcas { display: flex; gap: 2px; }
+.marcas i { width: 7px; height: 7px; border-radius: 50%; }
+.lista-agenda { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.lista-agenda li { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; background: var(--superficie); border: 1px solid var(--borde); border-left: 5px solid; border-radius: 10px; padding: 10px 12px; }
+.lista-agenda.corta li { grid-template-columns: auto 1fr; padding: 6px 10px; font-size: .9rem; }
+.lista-agenda .fecha { font-weight: 700; font-size: .85rem; text-transform: capitalize; white-space: nowrap; }
+.quitar { border: 0; background: none; color: var(--suave); font-size: 1.3rem; cursor: pointer; }

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { itinerarios } from "../domain/datos.js";
 import { paginas, temasDe, secciones, aHtml, enlazadoDesde, rutaDe } from "../domain/wiki.js";
 import Vacio from "../componentes/Vacio.jsx";
+import Nivel from "../componentes/Nivel.jsx";
 
 export default function Temario({ ruta }) {
   const [asig, tema, punto] = ruta;
@@ -76,6 +77,7 @@ function Tema({ nombre, punto }) {
     <div className="tema-pagina">
       <a href={`#/temario/${p.asignatura}`} className="volver">← {asignatura?.titulo ?? "Temario"}</a>
       <div className="wiki" dangerouslySetInnerHTML={{ __html: aHtml(cabecera.md) }} />
+      <Nivel tema={nombre} />
       <div className="pestanas" role="tablist">
         {PESTANAS.map(([id, texto]) => (
           <button key={id} role="tab" aria-selected={pestana === id} className={pestana === id ? "activa" : ""} onClick={() => setPestana(id)}>{texto}</button>

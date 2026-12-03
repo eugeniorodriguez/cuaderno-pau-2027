@@ -1,7 +1,9 @@
 // Estructura de la app: cabecera, navegación (abajo en el móvil, arriba en escritorio) y la sección activa.
 import { useEffect, useState } from "react";
 import { useRuta } from "./domain/ruta.js";
-import { MODO_LOCAL } from "./domain/datos.js";
+import { CON_FIREBASE, entrar, salir } from "./domain/firebase.js";
+import { useCuaderno } from "./domain/contexto.jsx";
+import AvisoVersion from "./componentes/AvisoVersion.jsx";
 import Portada from "./secciones/Portada.jsx";
 import Temario from "./secciones/Temario.jsx";
 import Examenes from "./secciones/Examenes.jsx";
@@ -31,6 +33,7 @@ function useTema() {
 export default function App() {
   const [seccion = "", ...resto] = useRuta();
   const [tema, cambiarTema] = useTema();
+  const { usuario } = useCuaderno();
   const actual = SECCIONES.find((s) => s.id === seccion) ?? SECCIONES[0];
   const { Componente } = actual;
   return (
@@ -45,11 +48,18 @@ export default function App() {
             </a>
           ))}
         </nav>
+        {CON_FIREBASE && usuario !== undefined && (usuario
+          ? <button className="cuenta" onClick={() => confirm("¿Cerrar sesión?") && salir()} title={`Sesión iniciada. Pulsa para salir.`}>
+              {usuario.photoURL ? <img src={usuario.photoURL} alt="" referrerPolicy="no-referrer" /> : (usuario.displayName ?? "?")[0]}
+            </button>
+          : <button className="entrar" onClick={() => entrar().catch((e) => alert(`No se ha podido entrar: ${e.code ?? e.message}`))}>Entrar</button>)}
         <button className="tema" onClick={cambiarTema} title="Cambiar entre claro, oscuro y automático">
           {{ auto: "◐", claro: "☀", oscuro: "☾" }[tema]}
         </button>
       </header>
-      {MODO_LOCAL && <p className="aviso-local">Modo local: sin Firebase, los datos viven en memoria.</p>}
+      {!CON_FIREBASE && <p className="aviso-local">Modo local: sin Firebase, tus datos se guardan solo en este navegador.</p>}
+      {CON_FIREBASE && usuario === null && <p className="aviso-local">Entra con Google para guardar tu progreso y tu agenda en todos tus dispositivos.</p>}
+      <AvisoVersion />
       <main className="contenido"><Componente ruta={resto} /></main>
     </div>
   );

@@ -1,11 +1,15 @@
 // Portada: cuenta atrás a la PAU, próximos exámenes y lo último añadido.
-import { FECHA_PAU, agenda } from "../domain/datos.js";
+import { FECHA_PAU, asignaturas } from "../domain/datos.js";
+import { useCuaderno } from "../domain/contexto.jsx";
+import { colorDe } from "../domain/colores.js";
+import { fechaBonita } from "./Agenda.jsx";
 import { paginas } from "../domain/wiki.js";
 
 const nTemas = Object.values(paginas).filter((p) => p.tipo === "tema").length;
-import Vacio from "../componentes/Vacio.jsx";
 
 export default function Portada() {
+  const { agenda } = useCuaderno();
+  const proximos = agenda.filter((e) => e.fecha >= new Date().toISOString().slice(0, 10)).slice(0, 3);
   const dias = FECHA_PAU ? Math.ceil((new Date(FECHA_PAU) - new Date()) / 864e5) : null;
   return (
     <>
@@ -20,7 +24,10 @@ export default function Portada() {
         </section>
         <section className="tarjeta">
           <div className="etiqueta">Próximos exámenes</div>
-          {agenda.length ? null : <Vacio titulo="Sin exámenes apuntados" fase={3}>Los apuntarás en la Agenda.</Vacio>}
+          {proximos.length
+            ? <ul className="lista-agenda corta">{proximos.map((e) => <li key={e.id} style={{ borderLeftColor: colorDe(e.asignatura) }}>
+                <span className="fecha">{fechaBonita(e.fecha)}</span><span>{asignaturas.find((a) => a.id === e.asignatura)?.nombre} · {e.titulo}</span></li>)}</ul>
+            : <p className="suave">Nada apuntado. <a href="#/agenda">Abre la agenda →</a></p>}
         </section>
         <section className="tarjeta">
           <div className="etiqueta">Temario</div>

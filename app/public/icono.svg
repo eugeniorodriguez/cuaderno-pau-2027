@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#d6453b"/>
+  <rect x="120" y="96" width="272" height="320" rx="24" fill="#fff"/>
+  <rect x="120" y="96" width="40" height="320" rx="12" fill="#f6d5d2"/>
+  <path d="M196 176h148M196 224h148M196 272h104" stroke="#d6453b" stroke-width="22" stroke-linecap="round"/>
+  <text x="270" y="380" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#1d1c19" text-anchor="middle">PAU</text>
+</svg>

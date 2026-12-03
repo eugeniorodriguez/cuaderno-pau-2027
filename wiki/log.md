@@ -24,3 +24,6 @@ fecha_actualizacion: 2026-12-03
 - Creadas 16 páginas de asignatura y 138 temas esqueleto, repartidos entre 4 subagentes que leyeron cada documento entero.
 - Creadas 73 páginas de fuente (orientaciones y exámenes por año), con las erratas encontradas.
 - Lint: 286 páginas, 2623 enlaces, 0 errores, 143 avisos.
+
+## 2026-12-03 · Fase 3 (app, sin cambios en la wiki)
+- Entrada con Google, progreso por tema y agenda en Firestore (o en el navegador sin sesión), reglas estrictas y PWA instalable con aviso de versión nueva.

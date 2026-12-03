@@ -28,7 +28,9 @@ wiki/                la base de conocimiento (se puede abrir con Obsidian)
   index.md · hot.md · log.md
   fuentes/ asignaturas/ temario/<asig>/ ejercicios/<asig>/ examenes/<asig>/ conceptos/<asig>/<bloque>/
 scripts/             scraping de la web oficial y de matesenaccion.com
-app/                 la web: React 18 + Vite (más adelante Firebase, PWA y el bot en app/bot/)
+app/                 la web: React 18 + Vite + Firebase (Auth con Google y Firestore) + PWA (más adelante, el bot en app/bot/)
+  src/domain/firebase.js, usuario.js, contexto.jsx   sesión y tus datos (progreso y agenda)
+firestore.rules      cada usuario solo lee y escribe usuarios/{uid}; todo lo demás, cerrado
   src/domain/        datos, rutas y la lectura de la wiki (wiki.js)
   src/secciones/     Portada, Temario, Exámenes, Wiki, Agenda, Progreso
   src/styles.css     todos los estilos (variables, claro/oscuro, móvil primero)
@@ -45,7 +47,9 @@ app/                 la web: React 18 + Vite (más adelante Firebase, PWA y el b
 - La app lee `wiki/**/*.md` directamente con `import.meta.glob` (`app/src/domain/wiki.js`): no hay que compilar nada aparte.
 
 ## Cómo se trabaja
-- Desarrollo: `npm --prefix app run dev` → http://localhost:5174 (sin `.env` arranca en **modo local**, con los datos en memoria).
+- Desarrollo: `npm --prefix app run dev` → http://localhost:5174. Sin `app/.env` arranca en **modo local** (tus datos en localStorage); con él, conecta con Firebase (copia `app/.env.example`).
+- Probar la PWA (service worker): `npm --prefix app run build && npm --prefix app run preview -- --port 4174`.
+- Iconos de la PWA: se generan desde `app/public/icono.svg` con `npm --prefix app run iconos`.
 - Compilar: `npm --prefix app run build` (tiene que acabar sin errores antes de dar algo por terminado).
 - Lint de la wiki: `python3 .claude/skills/ingesta-wiki/lint.py` (0 errores antes de dar algo por terminado; informa de las cifras).
 - Descargar fuentes oficiales: `node scripts/scraping-examenes.mjs` (despacio, con reintentos y copia local; reintenta solo lo que falta).
@@ -53,8 +57,8 @@ app/                 la web: React 18 + Vite (más adelante Firebase, PWA y el b
 
 ## Fases (PROMPT.md §8)
 1. Esqueleto ✔
-2. Fuentes oficiales y una página por asignatura ← **aquí** (18 asignaturas, 190 temas; pendiente de validar)
-3. Firebase + Auth + reglas + PWA
+2. Fuentes oficiales y una página por asignatura ✔ (18 asignaturas, 190 temas)
+3. Firebase + Auth + reglas + PWA ← **aquí**
 4. Bot con NVIDIA (middleware local + Cloudflare Worker)
 5. Primer tema real
 6. Publicar
