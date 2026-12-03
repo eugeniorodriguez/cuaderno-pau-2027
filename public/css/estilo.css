@@ -94,3 +94,34 @@ textarea { min-height: 9em; resize: vertical; }
 .admin table { width: 100%; border-collapse: collapse; font-size: .95rem; }
 .admin td, .admin th { padding: 8px; border-bottom: 1px solid var(--borde); vertical-align: top; text-align: left; }
 .admin .mono { font-family: ui-monospace, Menlo, monospace; }
+
+/* ---------- Cuaderno ---------- */
+a { color: var(--acento-2); }
+.sin-enlace { color: inherit; text-decoration: none; }
+.pestanas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 14px; }
+.pestanas button { background: var(--tarjeta); border: 1px solid var(--borde); color: var(--suave); font-weight: 600; }
+.pestanas button.activa { background: var(--acento); border-color: var(--acento); color: white; }
+.opciones.dos { grid-template-columns: 1fr 1fr; }
+.opciones.dos button { text-align: center; }
+.etiqueta.grupo { margin: 18px 0 8px; }
+.rejilla { display: grid; gap: 10px; }
+.tarjeta.asignatura { display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: var(--texto); margin: 0; }
+.tarjeta.asignatura .suave { font-size: .85rem; }
+.volver { display: inline-block; margin-bottom: 8px; text-decoration: none; font-size: .9rem; }
+.titulo-pagina { font-size: 1.4rem; margin: 0 0 12px; }
+.lista { display: grid; }
+.lista a { padding: 10px 0; border-bottom: 1px solid var(--borde); text-decoration: none; color: var(--texto); }
+.lista a:last-child { border-bottom: 0; }
+details { border-top: 1px solid var(--borde); padding: 8px 0; }
+details summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
+.apartados { padding-left: 1.2em; color: var(--suave); margin: 8px 0 14px; }
+.boton { display: inline-block; background: var(--acento); color: white; text-decoration: none; font-weight: 600; padding: .8em 1.1em; border-radius: 12px; }
+.video { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #000; }
+.video.vertical { aspect-ratio: 9 / 16; max-width: 320px; margin: 0 auto; }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.qa { border-top: 1px solid var(--borde); padding-top: 10px; margin-top: 10px; }
+.qa .q { font-weight: 600; margin: 0 0 6px; }
+.qa .a { line-height: 1.5; }
+.fuente { font-size: .8rem; margin-top: 16px; }
+
+[hidden] { display: none !important; }

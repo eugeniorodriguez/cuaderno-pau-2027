@@ -1,0 +1,1599 @@
+{
+  "matematicas-ii": [
+    {
+      "id": "matrices-tipos",
+      "titulo": "Qué es una matriz y sus tipos",
+      "descripcion": "Qué es una matriz, su dimensión y sus tipos: cuadrada, identidad, diagonal, triangular, simétrica y antisimétrica, con ejemplos y ejercicios resueltos.",
+      "apartados": [
+        "Qué es una matriz",
+        "Tipos de matrices",
+        "¿Qué es la matriz identidad?",
+        "¿Qué dimensión tienen una matriz fila y una matriz columna?",
+        "¿En qué se diferencian la matriz identidad y la matriz nula?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/KkSSfzNOqc8",
+        "https://youtube.com/shorts/gcrpT4cxAM8"
+      ],
+      "url": "https://matesenaccion.com/2bach/matrices-tipos/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "operaciones-matrices",
+      "titulo": "Suma y producto de matrices",
+      "descripcion": "Cómo sumar y multiplicar matrices fila por columna, cuándo se pueden multiplicar y por qué AB ≠ BA, con ejemplos y ejercicios resueltos de 2º Bachillerato.",
+      "apartados": [
+        "Suma y producto por un número",
+        "Producto de matrices",
+        "Lo que el producto no cumple",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/nj7U-bwtNoI",
+        "https://youtube.com/shorts/iqnaVP_WyYk",
+        "https://youtu.be/bnYm_kQJ88w",
+        "https://youtube.com/shorts/_wdvpATGB2o",
+        "https://youtu.be/YSmx6Qv42Nk",
+        "https://youtube.com/shorts/m7oIwUqSFHk",
+        "https://youtu.be/YdTdZPn7Rns",
+        "https://youtube.com/shorts/b9hcUU7g8xU"
+      ],
+      "url": "https://matesenaccion.com/2bach/operaciones-matrices/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "potencias-traspuesta-matriz",
+      "titulo": "Potencias y traspuesta de una matriz",
+      "descripcion": "Cómo calcular Aⁿ buscando el patrón de A², A³…, y la matriz traspuesta (o transpuesta) con sus propiedades, como (AB)ᵗ = BᵗAᵗ. Con ejercicios resueltos.",
+      "apartados": [
+        "Potencias",
+        "La traspuesta",
+        "¿Cuánto vale (Aᵗ)ᵗ?",
+        "¿La traspuesta cambia el determinante?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/vgTcG7Amna8",
+        "https://youtube.com/shorts/8qYcRj3akFw",
+        "https://youtu.be/yalh64_GOtI",
+        "https://youtube.com/shorts/9-yz1OMs5vM"
+      ],
+      "url": "https://matesenaccion.com/2bach/potencias-traspuesta-matriz/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "rango-matriz",
+      "titulo": "Rango de una matriz por Gauss",
+      "descripcion": "Cómo calcular el rango de una matriz por Gauss paso a paso, también con parámetro, y qué operaciones no lo cambian. Con ejemplos y ejercicios resueltos.",
+      "apartados": [
+        "Qué mide el rango",
+        "¿Qué es el rango de una matriz?",
+        "¿Cómo saber el rango de una matriz?",
+        "¿Se puede multiplicar una fila por 0?",
+        "¿Cuándo se puede eliminar una fila?",
+        "¿Da igual trabajar por filas o por columnas?",
+        "¿Qué relación hay entre el rango de A y el de la ampliada en un sistema?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/8oaDsL2dG8A",
+        "https://youtube.com/shorts/1YQYN7i8h7g",
+        "https://youtu.be/e26YD97ldss",
+        "https://youtube.com/shorts/9G1CSvXJy2Y"
+      ],
+      "url": "https://matesenaccion.com/2bach/rango-matriz/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "matriz-inversa",
+      "titulo": "La inversa de una matriz",
+      "descripcion": "Cómo calcular la inversa de una matriz 3×3 por Gauss-Jordan o por la matriz adjunta, con ejemplos y ejercicios resueltos paso a paso.",
+      "apartados": [
+        "¿Cómo se calcula la inversa de una matriz?",
+        "¿Cuándo tiene inversa una matriz?",
+        "Qué es y cuándo existe",
+        "Cómo se calcula (Gauss-Jordan)",
+        "Propiedades",
+        "¿Qué es la inversa de una matriz?",
+        "¿Qué operaciones con filas están permitidas en Gauss-Jordan?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/0I417Ww1I1o",
+        "https://youtube.com/shorts/6XctCZUBYkA",
+        "https://youtu.be/Vcb4IX_u7tQ",
+        "https://youtube.com/shorts/nqD2-BqYxJU",
+        "https://youtu.be/sKZ-r8d9Las",
+        "https://youtube.com/shorts/u9-yQo86N5g",
+        "https://youtu.be/cLG0u9aYqYo",
+        "https://youtube.com/shorts/-pziPasHRjg"
+      ],
+      "url": "https://matesenaccion.com/2bach/matriz-inversa/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "ecuaciones-matriciales",
+      "titulo": "Ecuaciones matriciales",
+      "descripcion": "Cómo despejar X en AX = B, XA = B o AX + B = C multiplicando por la inversa por el lado correcto, con ejemplos y ejercicios resueltos de 2º Bachillerato.",
+      "apartados": [
+        "Despejar sin dividir",
+        "¿Cómo evito que un error en A⁻¹ estropee todo el ejercicio?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/AzXoS6dqDBM",
+        "https://youtube.com/shorts/FXQHrxps4Qg",
+        "https://youtu.be/3Tesha3dtoc",
+        "https://youtube.com/shorts/W1xSfIWlRGg"
+      ],
+      "url": "https://matesenaccion.com/2bach/ecuaciones-matriciales/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "determinante-orden-2-3",
+      "titulo": "Determinantes de orden 2 y 3",
+      "descripcion": "Cómo calcular el determinante de una matriz 2×2 (ad − bc) y de una 3×3 con la regla de Sarrus, qué significa que valga 0 y ejercicios resueltos.",
+      "apartados": [
+        "Orden 2 y su significado",
+        "Regla de Sarrus (orden 3)",
+        "Regla de Sarrus paso a paso",
+        "¿Qué es el determinante de una matriz?",
+        "¿Cuál es la diagonal principal y cuál la secundaria?",
+        "¿Qué columnas se copian al aplicar Sarrus?",
+        "¿Sirve la regla de Sarrus para determinantes de orden 4?",
+        "¿Se puede calcular un determinante 3×3 desarrollando por una fila en lugar de con Sarrus?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/zMahARXpZNo",
+        "https://youtube.com/shorts/d2S-7JSrLXE",
+        "https://youtu.be/lMxSTmlgPM8",
+        "https://youtube.com/shorts/L_lnGXk8gEg"
+      ],
+      "url": "https://matesenaccion.com/2bach/determinante-orden-2-3/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "menores-adjuntos-desarrollo",
+      "titulo": "Menores, adjuntos y desarrollo",
+      "descripcion": "Qué son el menor complementario y el adjunto, el damero de signos y cómo desarrollar un determinante por una fila o columna, con ejercicios resueltos.",
+      "apartados": [
+        "Menor y adjunto",
+        "Desarrollo por una fila o columna",
+        "¿Qué es la matriz adjunta?",
+        "¿El adjunto de un elemento y la matriz adjunta son lo mismo?",
+        "¿Cómo se hacen ceros antes de desarrollar?",
+        "¿Cuántos sumandos salen al desarrollar un determinante de orden 4?",
+        "¿Cómo se comprueba que el desarrollo está bien?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/K4fcrth8w1M",
+        "https://youtube.com/shorts/wG6oCnzJqgA",
+        "https://youtu.be/os1VVW5fTHU",
+        "https://youtube.com/shorts/ulaAKc4_eR0",
+        "https://youtu.be/sSGiAZpmH2E",
+        "https://youtube.com/shorts/MzrrRpnN3j4"
+      ],
+      "url": "https://matesenaccion.com/2bach/menores-adjuntos-desarrollo/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "propiedades-determinantes",
+      "titulo": "Propiedades de los determinantes",
+      "descripcion": "Las propiedades de los determinantes de 2º Bachillerato con ejemplos: intercambiar filas, sacar factor, hacer ceros, |kA| = kⁿ|A| y |AB| = |A|·|B|.",
+      "apartados": [
+        "Las propiedades",
+        "Orden 4: hacer ceros",
+        "¿Puedo sacar factor común si solo lo tienen algunos elementos de la fila?",
+        "Si saco un factor de dos filas distintas, ¿cómo queda el determinante?",
+        "¿Es |A + B| igual a |A| + |B|?",
+        "¿Cómo se calcula el determinante de una matriz triangular?",
+        "¿Puedo separar un determinante en dos si una fila tiene sumas?",
+        "¿Puedo hacer dos operaciones de filas a la vez?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/V_wKcrygD5s",
+        "https://youtube.com/shorts/uw-28VO7Mvw"
+      ],
+      "url": "https://matesenaccion.com/2bach/propiedades-determinantes/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "rango-por-determinantes",
+      "titulo": "Rango por determinantes",
+      "descripcion": "Cómo calcular el rango de una matriz con determinantes: se parte de un menor no nulo y se orla hasta que todos los orlados valgan 0. Con ejercicios resueltos.",
+      "apartados": [
+        "Orlar menores",
+        "¿Una matriz 3×4 puede tener rango 4?",
+        "¿Una matriz no cuadrada tiene determinante para calcular su rango?",
+        "Si |A| = 0 en una 3×3, ¿el rango es siempre 2?",
+        "¿Qué filas o columnas puedo quitar sin cambiar el rango?",
+        "¿Se puede escribir «=» al transformar la matriz para calcular el rango?",
+        "¿Cuál es el rango de la matriz nula?",
+        "¿El rango se cuenta por filas o por columnas?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/WHbOll9HPlA",
+        "https://youtube.com/shorts/LiZwRIdecQo"
+      ],
+      "url": "https://matesenaccion.com/2bach/rango-por-determinantes/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "inversa-por-adjuntos",
+      "titulo": "Inversa de una matriz por adjuntos",
+      "descripcion": "Calcula la inversa de una matriz 3×3 con la matriz adjunta y el determinante: fórmula A⁻¹ = (1/|A|)(Adj A)ᵗ, ejemplos y ejercicios resueltos.",
+      "apartados": [
+        "La fórmula",
+        "Los adjuntos de la primera fila",
+        "Los adjuntos de la segunda fila",
+        "La matriz de adjuntos",
+        "La traspuesta y la inversa",
+        "Comprobar la inversa",
+        "Ecuaciones matriciales",
+        "Cómo calcular la inversa por adjuntos",
+        "¿Qué pasa si el determinante es cero?",
+        "¿Menor y adjunto son lo mismo al calcular la inversa?",
+        "¿En AX = B, la solución es A⁻¹B o BA⁻¹?",
+        "¿Se puede «pasar dividiendo» una matriz?",
+        "¿Cómo se saca factor común en AX + BX = C?",
+        "¿Es A²X lo mismo que AX²?",
+        "¿Qué pasa si |A| depende de un parámetro?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/PPSjLPX2xx0",
+        "https://youtube.com/shorts/bAxKKkl5u80",
+        "https://youtu.be/RELFfhAkM20",
+        "https://youtube.com/shorts/KcUgdZ-a_HY",
+        "https://youtu.be/lNHmVB3FmcQ",
+        "https://youtube.com/shorts/66Zxq80g2RU",
+        "https://youtu.be/bwlR-ACrTNM",
+        "https://youtube.com/shorts/a-X8BPy6gCU",
+        "https://youtu.be/w6Mv5WYunHY",
+        "https://youtube.com/shorts/olMLeHJKCuo",
+        "https://youtu.be/tEARY30-bWQ",
+        "https://youtube.com/shorts/3uXNB_s04uI",
+        "https://youtu.be/_WjkLr59mA8",
+        "https://youtube.com/shorts/zjDz3qyta2s"
+      ],
+      "url": "https://matesenaccion.com/2bach/inversa-por-adjuntos/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "determinantes-areas",
+      "titulo": "Determinantes y áreas",
+      "descripcion": "Cómo calcular el área de un triángulo con un determinante a partir de sus vértices y qué mide el determinante en una transformación del plano. Con ejercicios.",
+      "apartados": [
+        "Transformaciones del plano",
+        "Área de un triángulo",
+        "¿Se usan las coordenadas de los puntos o los vectores?",
+        "¿Cómo se calcula el área del paralelogramo formado por dos vectores?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/B7pJxZpc2eg",
+        "https://youtube.com/shorts/mSNNFr1LtKg",
+        "https://youtu.be/YZ78F7e92l8",
+        "https://youtube.com/shorts/Or0P5ySLTbY"
+      ],
+      "url": "https://matesenaccion.com/2bach/determinantes-areas/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "sistemas-lineales-gauss",
+      "titulo": "Sistemas lineales y método de Gauss",
+      "descripcion": "Qué es un sistema lineal, cómo se escribe AX = B y cómo se resuelve por Gauss: compatible, incompatible, determinado e indeterminado, con ejercicios resueltos.",
+      "apartados": [
+        "Qué es un sistema lineal",
+        "Forma matricial: AX = B",
+        "Compatible, incompatible, determinado",
+        "Método de Gauss",
+        "Resolver un sistema indeterminado",
+        "Cómo resolver un sistema por Gauss",
+        "¿Qué errores se cometen al plantear un sistema desde un enunciado?",
+        "¿Por qué hay que decir qué representa cada incógnita?",
+        "¿Se pueden cambiar dos filas a la vez en Gauss?",
+        "¿Por qué se pierde una ecuación al operar dos filas a la vez?",
+        "¿Puedo intercambiar columnas en Gauss?",
+        "¿Más ecuaciones que incógnitas implica que sea incompatible?",
+        "¿Más incógnitas que ecuaciones implica infinitas soluciones?",
+        "¿Se puede dividir por una expresión con parámetro al escalonar?",
+        "¿Cómo compruebo que la solución es correcta?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/3RS3-K8QrfA",
+        "https://youtube.com/shorts/YwbqpZ52zyg"
+      ],
+      "url": "https://matesenaccion.com/2bach/sistemas-lineales-gauss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "teorema-rouche-frobenius",
+      "titulo": "Teorema de Rouché-Frobenius",
+      "descripcion": "Teorema de Rouché-Frobenius: compara rango(A) y rango(A*) para saber si un sistema es compatible o incompatible, con ejemplos, planos y discusión con k.",
+      "apartados": [
+        "Matriz de coeficientes y matriz ampliada",
+        "El teorema",
+        "Clasificar sin resolver",
+        "Lo que significa con planos",
+        "Discutir un sistema según k",
+        "¿Determinante cero significa que no hay solución?",
+        "¿El rango se compara con el número de ecuaciones o de incógnitas?",
+        "¿Tres ecuaciones garantizan rango tres?",
+        "Si un menor de orden 2 vale cero, ¿el rango es 1?",
+        "Si un menor de orden 2 es distinto de cero, ¿el rango es exactamente 2?",
+        "Si el determinante de una matriz 3×3 es cero, ¿el rango es 2?",
+        "¿Por qué no se puede calcular el determinante de la matriz ampliada 3×4?",
+        "¿Qué pasa si divido por (a − 1) sin separar casos?",
+        "¿Cómo distingo en Gauss una fila de ceros de una contradicción?",
+        "¿Puede un sistema homogéneo ser incompatible?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/7lKJqygtyT0",
+        "https://youtube.com/shorts/sK5aW-YCX78"
+      ],
+      "url": "https://matesenaccion.com/2bach/teorema-rouche-frobenius/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "regla-cramer",
+      "titulo": "Regla de Cramer y sistemas homogéneos",
+      "descripcion": "Cuándo se puede aplicar la regla de Cramer y cómo resolver un sistema 3×3 paso a paso con determinantes, con sistemas indeterminados y homogéneos.",
+      "apartados": [
+        "Sistemas de Cramer",
+        "La regla de Cramer",
+        "Un sistema 3×3, paso a paso",
+        "Cramer con parámetros en un sistema indeterminado",
+        "Sistemas homogéneos",
+        "Cómo resolver un sistema por Cramer",
+        "¿Qué errores se cometen al sustituir la columna de términos independientes?",
+        "¿Importa el orden de las incógnitas en todas las ecuaciones?",
+        "¿Hay que escribir el 0 cuando falta una incógnita?",
+        "En un homogéneo cuadrado con |A| = 0, ¿qué significa el 0/0 de Cramer?",
+        "¿Homogéneo significa que las incógnitas valen cero?",
+        "Si encuentro la solución nula, ¿ya está resuelto?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/gjlKp7tG_7Q",
+        "https://youtube.com/shorts/-Op6VTP_Rk4"
+      ],
+      "url": "https://matesenaccion.com/2bach/regla-cramer/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "sistemas-con-parametro",
+      "titulo": "Discutir sistemas con un parámetro",
+      "descripcion": "Cómo discutir un sistema con un parámetro paso a paso: valores críticos, estudio de cada caso con rangos, solución con λ y su significado con planos.",
+      "apartados": [
+        "Buscar los valores críticos",
+        "Estudiar cada caso",
+        "Resolver en el caso pedido",
+        "Plantear el sistema desde un enunciado",
+        "¿Discutir un sistema es lo mismo que resolverlo?",
+        "¿Qué diferencia hay entre el parámetro del enunciado y el parámetro libre de la solución?",
+        "¿Por qué hay que usar la matriz ampliada en los casos singulares?",
+        "¿Cómo se cierra la discusión con una tabla de casos?",
+        "¿Cuándo puedo dividir por una expresión con el parámetro al hacer Gauss?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/gePhxhZoREY",
+        "https://youtube.com/shorts/cJ95o-20n6w"
+      ],
+      "url": "https://matesenaccion.com/2bach/sistemas-con-parametro/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "vectores-espacio",
+      "titulo": "Vectores en el espacio",
+      "descripcion": "Vectores del espacio con tres coordenadas: módulo, suma, producto por un número, combinación lineal, dependencia, bases y coordenadas, con ejercicios resueltos.",
+      "apartados": [
+        "Coordenadas, módulo y operaciones",
+        "Vectores fijos y libres",
+        "Suma y producto por un número",
+        "Combinación lineal y dependencia",
+        "Bases y coordenadas",
+        "¿Un punto y un vector con tres coordenadas son lo mismo?",
+        "¿Cómo se obtiene el vector entre dos puntos?",
+        "¿Dos vectores paralelos son iguales?",
+        "¿Qué diferencia hay entre dirección, sentido y módulo?",
+        "¿Coplanarios es lo mismo que paralelos?",
+        "¿Qué producto uso: escalar, vectorial o mixto?",
+        "¿Cómo se distinguen las condiciones de perpendicular y de paralelo?",
+        "¿Cuándo se usa valor absoluto al calcular el ángulo?",
+        "¿Cómo se distingue el área del volumen en cada producto?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/RmqYttV69LI",
+        "https://youtube.com/shorts/D0MWvla6gE4"
+      ],
+      "url": "https://matesenaccion.com/2bach/vectores-espacio/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "producto-escalar",
+      "titulo": "Producto escalar",
+      "descripcion": "Producto escalar de dos vectores: definición con el ángulo, cálculo con coordenadas, módulo, ángulo, perpendicularidad y proyección, con ejercicios.",
+      "apartados": [
+        "Definición",
+        "Cálculo con coordenadas",
+        "Módulo y ángulo entre vectores",
+        "Vectores perpendiculares",
+        "Proyección de un vector sobre otro",
+        "¿Cómo se conecta la fórmula con coordenadas y la del coseno?",
+        "¿Qué errores de signo son habituales al multiplicar las componentes?",
+        "¿Qué se olvida al calcular el módulo?",
+        "Si el producto escalar es cero, ¿alguno de los vectores es nulo?",
+        "¿Por qué no sale el ángulo con arccos(u·v) sin dividir por los módulos?",
+        "¿Debo poner la calculadora en grados o en radianes?",
+        "¿Se puede escribir (u·v)·w?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/3h3saTt7bGs",
+        "https://youtube.com/shorts/IO6z75lPzQE"
+      ],
+      "url": "https://matesenaccion.com/2bach/producto-escalar/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "producto-vectorial",
+      "titulo": "Producto vectorial",
+      "descripcion": "Producto vectorial de dos vectores: dirección, sentido y módulo, cálculo con un determinante, propiedades y área de paralelogramos y triángulos, con ejercicios.",
+      "apartados": [
+        "Dirección, sentido y módulo",
+        "Cálculo con un determinante",
+        "Propiedades",
+        "Área de un paralelogramo y de un triángulo",
+        "Comprobación, módulo y propiedades",
+        "¿La componente j lleva siempre un signo menos?",
+        "¿Por qué el área no cambia al intercambiar el orden?",
+        "Si es perpendicular a los dos, ¿por qué puede apuntar hacia dos lados?",
+        "¿Cómo se fija el sentido con la regla de la mano derecha?",
+        "¿Cualquier vector perpendicular a los dos es el producto vectorial?",
+        "¿Cómo compruebo el resultado con el producto escalar?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/t1yJHm0oT8U",
+        "https://youtube.com/shorts/yy1gbzHYn24",
+        "https://youtu.be/nLDank0P1nU",
+        "https://youtube.com/shorts/kxHbwHUdK8A"
+      ],
+      "url": "https://matesenaccion.com/2bach/producto-vectorial/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "producto-mixto",
+      "titulo": "Producto mixto",
+      "descripcion": "Producto mixto de tres vectores: definición como determinante, volumen del paralelepípedo y del tetraedro, y cómo saber si tres vectores son coplanarios.",
+      "apartados": [
+        "Definición y cálculo",
+        "Volumen del paralelepípedo y del tetraedro",
+        "Vectores coplanarios",
+        "¿Cómo evito errores de signo al desarrollar el determinante?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/fcEXl5c-SnI",
+        "https://youtube.com/shorts/aFZfA9xTsC4"
+      ],
+      "url": "https://matesenaccion.com/2bach/producto-mixto/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "puntos-espacio",
+      "titulo": "Puntos en el espacio",
+      "descripcion": "Puntos del espacio: coordenadas, vector entre dos puntos, punto medio, simétrico y cómo saber si hay puntos alineados o coplanarios, con ejercicios.",
+      "apartados": [
+        "Sistema de referencia",
+        "Vector entre dos puntos",
+        "Punto medio y punto simétrico",
+        "Puntos alineados y coplanarios",
+        "¿Cómo evito cambiar el orden o el signo de las coordenadas al operar?",
+        "¿Qué fallo típico se comete con la fórmula de la distancia?",
+        "¿Sumar un vector a un punto da un punto o un vector?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/VJULPWsZF1k",
+        "https://youtube.com/shorts/nKUpNEsHHTM"
+      ],
+      "url": "https://matesenaccion.com/2bach/puntos-espacio/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "rectas-en-el-espacio",
+      "titulo": "Ecuaciones de la recta en el espacio",
+      "descripcion": "Ecuaciones de la recta en el espacio: vectorial, paramétricas, continua e implícitas, y cómo pasar de una forma a otra a partir de dos puntos, con ejercicios.",
+      "apartados": [
+        "La recta en el espacio: todas sus ecuaciones",
+        "Punto y vector director",
+        "Vectorial y paramétricas",
+        "Continua",
+        "Implícitas: dos planos que se cortan",
+        "Pasar de una forma a otra",
+        "¿Qué vector director tiene una recta perpendicular a un plano?",
+        "¿Qué vector director tiene una recta paralela a un plano?",
+        "¿Por qué hay que usar parámetros distintos al buscar la intersección de dos rectas?",
+        "¿Cómo traduzco «recta contenida en un plano» a condiciones?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/sw6L-qJLkGQ",
+        "https://youtube.com/shorts/mkZ1w2dv6kA"
+      ],
+      "url": "https://matesenaccion.com/2bach/rectas-en-el-espacio/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "ecuaciones-plano",
+      "titulo": "Ecuaciones del plano",
+      "descripcion": "Ecuaciones del plano: paramétricas, general con determinante, vector normal y plano por tres puntos, con ejemplos y ejercicios resueltos.",
+      "apartados": [
+        "Punto y dos vectores directores",
+        "Ecuación general",
+        "El vector normal",
+        "Plano que pasa por tres puntos",
+        "¿Por qué los dos vectores directores del plano no pueden ser paralelos?",
+        "¿Por qué hay que escribir la ecuación general igualada a cero?",
+        "¿Cómo se forman bien los vectores a partir de dos puntos?",
+        "¿Cómo se halla un plano paralelo a otro que pasa por un punto?",
+        "¿Cómo sé si dos planos son paralelos o perpendiculares?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/u_SFLuSCAzA",
+        "https://youtube.com/shorts/8ulk9kn_Fjg"
+      ],
+      "url": "https://matesenaccion.com/2bach/ecuaciones-plano/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "posiciones-relativas-rectas-planos",
+      "titulo": "Posiciones relativas de rectas y planos",
+      "descripcion": "Posición relativa de planos y rectas en el espacio con rangos y con parámetro: dos planos, tres planos, recta y plano, dos rectas y haces de planos.",
+      "apartados": [
+        "Dos planos",
+        "Tres planos",
+        "Recta y plano",
+        "Recta y plano: cómo se cortan",
+        "Recta y plano: paralela o contenida",
+        "Dos rectas",
+        "Haces de planos",
+        "¿Dos rectas perpendiculares son una posición relativa?",
+        "¿Cómo distingo recta paralela al plano de recta contenida en él?",
+        "¿Vectores directores proporcionales significan rectas paralelas o coincidentes?",
+        "¿Un sistema incompatible entre dos rectas significa que son paralelas?",
+        "¿Cómo se sustituye la recta en el plano sin equivocarse con el parámetro?",
+        "¿Cuándo uso el vector normal y cuándo el director?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/dj5F4bGlHX0",
+        "https://youtube.com/shorts/w_zHOpBFfso",
+        "https://youtu.be/GqC3aWGZpW4",
+        "https://youtube.com/shorts/AT97u5xd7SU"
+      ],
+      "url": "https://matesenaccion.com/2bach/posiciones-relativas-rectas-planos/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "angulos-rectas-planos",
+      "titulo": "Ángulos entre rectas y planos",
+      "descripcion": "Ángulo entre dos rectas, entre recta y plano y entre dos planos con vectores directores y normales; paralelismo y perpendicularidad, con ejercicios.",
+      "apartados": [
+        "¿Cómo se calcula el ángulo entre dos rectas?",
+        "Ángulos en el espacio: rectas, planos y recta con plano",
+        "Ángulo entre dos rectas",
+        "Ángulo entre recta y plano",
+        "¿Cómo se calcula el ángulo entre dos planos?",
+        "Paralelismo y perpendicularidad",
+        "¿Qué vectores se usan en cada tipo de ángulo?",
+        "¿Entre qué valores puede estar el ángulo entre rectas o planos?",
+        "¿Cuándo son perpendiculares dos planos?",
+        "¿Cuándo son perpendiculares dos rectas en el espacio?",
+        "¿Qué hago si el seno me sale mayor que 1?",
+        "¿Cuál es la diferencia entre el ángulo entre vectores y el ángulo entre objetos?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/eoGmEdthqGk",
+        "https://youtube.com/shorts/mPaJ9v6HgR8"
+      ],
+      "url": "https://matesenaccion.com/2bach/angulos-rectas-planos/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "distancias-espacio",
+      "titulo": "Distancias en el espacio",
+      "descripcion": "Distancia entre puntos, de un punto a un plano o a una recta, entre planos paralelos y entre rectas que se cruzan: fórmulas con ejemplos y ejercicios.",
+      "apartados": [
+        "Distancias en el espacio: cinco casos con ejemplos",
+        "Entre dos puntos",
+        "De un punto a un plano",
+        "De un punto a una recta",
+        "Entre planos paralelos y entre recta y plano",
+        "Entre dos rectas que se cruzan",
+        "¿Por qué hay que estudiar la posición relativa antes de calcular la distancia?",
+        "¿Qué vector uso en la distancia a un plano y cuál en la distancia a una recta?",
+        "¿Por qué lleva valor absoluto la distancia de punto a plano?",
+        "¿Por qué no basta restar los términos independientes si los planos no tienen los mismos coeficientes?",
+        "¿Qué se pide en un examen de EBAU o PAU para justificar el cálculo?",
+        "¿Cómo se calcula la distancia entre rectas paralelas?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/0gWLiL3uR7g",
+        "https://youtube.com/shorts/GUB4_JC2S3E"
+      ],
+      "url": "https://matesenaccion.com/2bach/distancias-espacio/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "proyecciones-simetricos",
+      "titulo": "Proyecciones y simétricos en el espacio",
+      "descripcion": "Proyección de un punto sobre un plano o una recta, punto simétrico respecto de un punto, recta o plano y perpendicular común, con ejemplos y ejercicios.",
+      "apartados": [
+        "Proyección de un punto sobre un plano",
+        "Proyección de un punto sobre una recta",
+        "Simétrico respecto de un punto, una recta o un plano",
+        "Proyecciones y simétricos: un ejemplo completo",
+        "Perpendicular común a dos rectas",
+        "Perpendicular común: un ejemplo completo",
+        "¿Cómo se proyecta una recta sobre un plano?",
+        "¿Qué pasa si la recta está contenida en el plano o es paralela?",
+        "¿Por qué no hay que olvidarse de duplicar el vector al hallar el simétrico?",
+        "¿Qué diferencia hay entre proyección y simétrico?",
+        "¿Cómo compruebo que el simétrico está bien calculado?",
+        "¿Cuál es la relación entre la distancia a un plano y la proyección?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/XX2fGswB4LU",
+        "https://youtube.com/shorts/ONUp3x6PaTI",
+        "https://youtu.be/z7uDtHA6sHM",
+        "https://youtube.com/shorts/t4j9ESW4KY4"
+      ],
+      "url": "https://matesenaccion.com/2bach/proyecciones-simetricos/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "areas-volumenes-espacio",
+      "titulo": "Áreas y volúmenes en el espacio",
+      "descripcion": "Área de un triángulo o paralelogramo con el producto vectorial, volumen de un tetraedro con el mixto, problemas con parámetro y lugares geométricos.",
+      "apartados": [
+        "Área de un triángulo",
+        "Volumen de un tetraedro",
+        "Problemas con un parámetro",
+        "Lugares geométricos",
+        "Áreas y volúmenes: triángulo, tetraedro y lugar geométrico",
+        "¿Todos los vectores deben partir del mismo vértice?",
+        "¿Se puede simplificar un vector director antes de calcular un área o un volumen?",
+        "¿El producto mixto es un vector o un número?",
+        "¿Cómo cambian el área y el volumen si las longitudes se multiplican por k?",
+        "¿Cómo se pasa de cm³ a litros?",
+        "¿Cuál es la fórmula del volumen de una pirámide y de un prisma?",
+        "¿Qué es la altura real frente a una arista lateral?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/q3Tbgl3ufI4",
+        "https://youtube.com/shorts/q0FxpgpOTiA"
+      ],
+      "url": "https://matesenaccion.com/2bach/areas-volumenes-espacio/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "limite-funcion",
+      "titulo": "Límite de una función",
+      "descripcion": "Qué es el límite de una función en un punto y en el infinito: límites laterales, límites infinitos y asíntotas, con tablas, gráficas y ejercicios resueltos.",
+      "apartados": [
+        "La idea de límite",
+        "Límites laterales",
+        "Límites infinitos",
+        "Límites en el infinito",
+        "Límite de una función: cuatro casos con ejemplos",
+        "¿Por qué 0/0 no vale 0?",
+        "¿Es ∞ − ∞ igual a 0?",
+        "¿Se puede sustituir directamente al calcular un límite?",
+        "¿Es lo mismo +∞ que −∞ al escribir el resultado?",
+        "¿Si el denominador es cero, el límite siempre es infinito?",
+        "¿Se puede cancelar (x − a) al simplificar en un límite?",
+        "¿Qué hay que justificar en el examen al factorizar o racionalizar?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/Hz7QbyNI1Ss",
+        "https://youtube.com/shorts/UGZjBcdGIw0"
+      ],
+      "url": "https://matesenaccion.com/2bach/limite-funcion/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "calculo-limites",
+      "titulo": "Cálculo de límites e indeterminaciones",
+      "descripcion": "Cómo resolver límites: operaciones y las indeterminaciones ∞/∞, ∞ − ∞, 0/0 y 1^∞ con el número e, con ejemplos y ejercicios resueltos.",
+      "apartados": [
+        "Operar con límites",
+        "Indeterminación ∞/∞",
+        "Indeterminación ∞ − ∞",
+        "Indeterminación 0/0",
+        "La regla de Ruffini",
+        "0/0 con Ruffini",
+        "0/0 con raíces: el conjugado",
+        "Indeterminación 1^∞ y el número e",
+        "Cálculo de límites: sustituir y 0/0",
+        "Cálculo de límites: con raíces",
+        "Cálculo de límites: en el infinito",
+        "¿Hay que sustituir siempre antes de factorizar?",
+        "¿Es k/0 una indeterminación?",
+        "¿Es 0/número una indeterminación?",
+        "¿Es a^∞ indeterminado si a no es 1?",
+        "¿Cómo se resuelve 0·∞?",
+        "¿Cómo se resuelven 0⁰ e ∞⁰?",
+        "¿Cómo se decide el signo de un infinito?",
+        "¿Qué hacer si tras factorizar sigue saliendo 0/0?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/eT1vncFMANE",
+        "https://youtube.com/shorts/Lw9FbJXvO1M",
+        "https://youtu.be/zzDo-nRRukQ",
+        "https://youtube.com/shorts/bmCfTQjisKs",
+        "https://youtu.be/iB0zuz-ZRrw",
+        "https://youtube.com/shorts/q8y_sm9nJEY",
+        "https://youtu.be/Td7iGrlPtw0",
+        "https://youtube.com/shorts/6WGsdHhbvks",
+        "https://youtu.be/BsZBGVZ9u1A",
+        "https://youtube.com/shorts/GAPbm_9k6ic",
+        "https://youtu.be/VC6hsWc-7Is",
+        "https://youtube.com/shorts/DL4llnVWrQs",
+        "https://youtu.be/k8QwMTvWmg8",
+        "https://youtube.com/shorts/SASWUEr5uEA",
+        "https://youtu.be/hlt60O_obpo",
+        "https://youtube.com/shorts/v4n4jiQb60g",
+        "https://youtu.be/ePzTe71hrjw",
+        "https://youtube.com/shorts/pnsHM-tytYo"
+      ],
+      "url": "https://matesenaccion.com/2bach/calculo-limites/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "asintotas",
+      "titulo": "Asíntotas de una función",
+      "descripcion": "Cómo hallar las asíntotas verticales, horizontales y oblicuas de una función con límites, y la posición de la gráfica respecto de ellas, con ejercicios.",
+      "apartados": [
+        "Asíntotas verticales",
+        "Asíntotas horizontales",
+        "Asíntotas oblicuas",
+        "Posición de la gráfica respecto de la asíntota",
+        "Asíntotas: vertical, horizontal y oblicua con ejemplos",
+        "¿Hay que calcular los dos límites laterales para la vertical?",
+        "¿Puede una función tener varias asíntotas verticales?",
+        "¿Puede haber dos asíntotas horizontales distintas?",
+        "¿Cómo se decide la horizontal según los grados de numerador y denominador?",
+        "¿Qué pasa si el numerador supera en dos grados al denominador?",
+        "¿Un polinomio tiene asíntotas?",
+        "¿Basta con mirar la gráfica para justificar una asíntota?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/jkcXeeaLL8o",
+        "https://youtube.com/shorts/0ArGHstorIg"
+      ],
+      "url": "https://matesenaccion.com/2bach/asintotas/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "continuidad",
+      "titulo": "Continuidad de una función",
+      "descripcion": "Cuándo una función es continua en un punto, tipos de discontinuidad (evitable, de salto e infinita), funciones a trozos y parámetros, con ejercicios.",
+      "apartados": [
+        "Continuidad en un punto",
+        "¿Qué tipos de discontinuidad hay?",
+        "Funciones definidas a trozos",
+        "Calcular parámetros para que sea continua",
+        "Continuidad: cuatro casos y un parámetro",
+        "¿Qué diferencia hay entre continuidad y discontinuidad?",
+        "¿Una función continua es siempre derivable?",
+        "¿Basta con que la gráfica parezca continua?",
+        "¿Por qué hay que calcular primero el dominio?",
+        "¿Qué expresión se usa en cada límite lateral de una función a trozos?",
+        "¿Hay que estudiar la continuidad también dentro de cada tramo?",
+        "¿Cómo se clasifica la discontinuidad si sale 0/0?",
+        "¿Qué tipo de discontinuidad hay si un límite lateral es infinito?",
+        "¿Cómo se redacta dónde es continua una función?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/z6HQPVLeIyY",
+        "https://youtube.com/shorts/a2jFRhwYTWU"
+      ],
+      "url": "https://matesenaccion.com/2bach/continuidad/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "teoremas-bolzano-weierstrass",
+      "titulo": "Teoremas de Bolzano y Weierstrass",
+      "descripcion": "Teorema de Bolzano, de los valores intermedios y de Weierstrass: qué garantizan y cómo demostrar que una ecuación tiene solución, con ejercicios.",
+      "apartados": [
+        "Bolzano y Weierstrass: dos teoremas con ejemplos",
+        "Teorema de Bolzano",
+        "Demostrar que una ecuación tiene solución",
+        "Teorema de los valores intermedios",
+        "Teorema de Weierstrass",
+        "¿Dónde está la raíz garantizada, en [a, b] o en (a, b)?",
+        "¿Cómo se aplica Bolzano a una ecuación g(x) = h(x)?",
+        "¿Bolzano exige que la función sea derivable?",
+        "¿Qué diferencia hay entre extremos absolutos y relativos?",
+        "¿Los extremos absolutos están siempre en puntos críticos?",
+        "¿Cómo se redacta bien la conclusión de Bolzano?",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/aAL4XFUkcPQ",
+        "https://youtube.com/shorts/cDpM32kx3qc"
+      ],
+      "url": "https://matesenaccion.com/2bach/teoremas-bolzano-weierstrass/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "derivada-definicion",
+      "titulo": "La derivada: definición y significado",
+      "descripcion": "Qué es la derivada de una función en un punto: tasa de variación media, definición con límites, pendiente de la tangente, derivadas laterales y derivabilidad.",
+      "apartados": [
+        "Tasa de variación media",
+        "Derivada en un punto",
+        "La pendiente de la tangente",
+        "La derivada de x² en 1: de la secante a la tangente",
+        "Derivadas laterales",
+        "Derivable implica continua",
+        "Derivabilidad: laterales y continuidad con ejemplos",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/3D4ou7TSp3s",
+        "https://youtube.com/shorts/ha0-OvANSYA",
+        "https://youtu.be/oN1gdDNhNak",
+        "https://youtube.com/shorts/bDWw4T4paAo"
+      ],
+      "url": "https://matesenaccion.com/2bach/derivada-definicion/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "reglas-derivacion",
+      "titulo": "Reglas de derivación",
+      "descripcion": "Tabla de derivadas de las funciones elementales y reglas de la suma, el producto, el cociente y la cadena, con derivación logarítmica y derivadas sucesivas.",
+      "apartados": [
+        "Tabla de derivadas",
+        "Derivadas de las funciones elementales",
+        "Suma, producto y cociente",
+        "Regla de la cadena",
+        "Derivación logarítmica",
+        "Derivadas sucesivas",
+        "Reglas de derivación: potencia y suma",
+        "Reglas de derivación: producto y cadena",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/UZzMQxOokrQ",
+        "https://youtube.com/shorts/HxpWhccOWeo",
+        "https://youtu.be/0w115RVkU7Y",
+        "https://youtube.com/shorts/-xynpN4q4aM"
+      ],
+      "url": "https://matesenaccion.com/2bach/reglas-derivacion/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "recta-tangente-normal",
+      "titulo": "Recta tangente y recta normal",
+      "descripcion": "Ecuación de la recta tangente y de la normal a una curva en un punto, tangentes con una pendiente dada y derivabilidad de funciones a trozos, con ejercicios.",
+      "apartados": [
+        "¿Cuál es la fórmula de la recta tangente?",
+        "Ecuación de la recta tangente",
+        "Recta normal",
+        "Tangente con una pendiente dada",
+        "Derivabilidad de funciones a trozos",
+        "Recta tangente y normal a una parábola en un punto",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/IGviiGJa5iE",
+        "https://youtube.com/shorts/HFeu-8haN2I"
+      ],
+      "url": "https://matesenaccion.com/2bach/recta-tangente-normal/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "monotonia-extremos",
+      "titulo": "Crecimiento y extremos relativos",
+      "descripcion": "El signo de la derivada indica dónde crece o decrece una función y dónde tiene máximos y mínimos relativos; criterio de la segunda derivada y parámetros.",
+      "apartados": [
+        "Crecimiento y decrecimiento",
+        "Máximos y mínimos relativos",
+        "Criterio de la segunda derivada",
+        "Calcular parámetros a partir de extremos",
+        "Monotonía: dónde crece y decrece",
+        "Extremos relativos: derivada cero no basta",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/mnEEJ7BRKRo",
+        "https://youtube.com/shorts/xWa91nsiWYc",
+        "https://youtu.be/xrCedG0QVUo",
+        "https://youtube.com/shorts/rmcBTY4KjSE"
+      ],
+      "url": "https://matesenaccion.com/2bach/monotonia-extremos/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "curvatura-inflexion",
+      "titulo": "Curvatura y puntos de inflexión",
+      "descripcion": "La segunda derivada indica hacia dónde se curva una función: puntos de inflexión, criterio de la tercera derivada y parámetros, con ejemplos y ejercicios.",
+      "apartados": [
+        "Cóncava y convexa",
+        "¿Qué es un punto de inflexión?",
+        "Criterio de la tercera derivada",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/kn6Wxc8Ww0k",
+        "https://youtube.com/shorts/IDOGcKbyopU"
+      ],
+      "url": "https://matesenaccion.com/2bach/curvatura-inflexion/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "teoremas-rolle-valor-medio",
+      "titulo": "Teoremas de Rolle y del valor medio",
+      "descripcion": "Teorema de Rolle y teorema del valor medio de Lagrange: enunciado, hipótesis, cómo hallar el punto c y cómo contar raíces de una ecuación, con ejercicios.",
+      "apartados": [
+        "Teorema de Rolle",
+        "Teorema del valor medio",
+        "Comprobar las hipótesis",
+        "Contar raíces de una ecuación",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/02QsFYijOdg",
+        "https://youtube.com/shorts/i8mlE_CN19U"
+      ],
+      "url": "https://matesenaccion.com/2bach/teoremas-rolle-valor-medio/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "regla-lhopital",
+      "titulo": "Regla de L'Hôpital",
+      "descripcion": "Regla de L'Hôpital para resolver límites 0/0 e ∞/∞ derivando numerador y denominador, y cómo reducir 0·∞, ∞ − ∞ y potencias indeterminadas, con ejercicios.",
+      "apartados": [
+        "La regla",
+        "Indeterminaciones 0/0 e ∞/∞",
+        "Reducir 0·∞ e ∞ − ∞",
+        "Potencias indeterminadas",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/sEJz-rt-neU",
+        "https://youtube.com/shorts/ury6mLOPCII"
+      ],
+      "url": "https://matesenaccion.com/2bach/regla-lhopital/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "optimizacion",
+      "titulo": "Problemas de optimización",
+      "descripcion": "Cómo resolver problemas de máximos y mínimos con derivadas: método en cuatro pasos, problemas geométricos, de costes y beneficios y extremos en los bordes.",
+      "apartados": [
+        "El método en cuatro pasos",
+        "Problemas geométricos",
+        "Problemas de costes y beneficios",
+        "Extremos en los bordes del dominio",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/SPKqjpO1mic",
+        "https://youtube.com/shorts/suruUEo40YQ"
+      ],
+      "url": "https://matesenaccion.com/2bach/optimizacion/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "representacion-funciones",
+      "titulo": "Representación gráfica de funciones",
+      "descripcion": "Cómo dibujar la gráfica de una función paso a paso: dominio, cortes, simetrías, asíntotas, crecimiento, extremos, curvatura e inflexión, con ejercicios.",
+      "apartados": [
+        "Dominio, cortes y simetrías",
+        "Asíntotas y ramas",
+        "Crecimiento y extremos",
+        "Curvatura e inflexión",
+        "Dibujar la gráfica",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/GSVIJ4YtGng",
+        "https://youtube.com/shorts/g7oP136P-A4"
+      ],
+      "url": "https://matesenaccion.com/2bach/representacion-funciones/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "primitivas-inmediatas",
+      "titulo": "Primitivas e integrales inmediatas",
+      "descripcion": "Qué es una primitiva y la integral indefinida: constante de integración, propiedades, tabla de inmediatas y regla de la cadena, con ejercicios resueltos.",
+      "apartados": [
+        "¿Qué es una primitiva de una función?",
+        "Propiedades de la integral indefinida",
+        "La regla de las potencias",
+        "Tabla de integrales inmediatas",
+        "Inmediatas con la regla de la cadena",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/S5WX1gGm3sA",
+        "https://youtube.com/shorts/UrjhQQ_27Nw",
+        "https://youtu.be/OpHpVtGE8Zk",
+        "https://youtube.com/shorts/TSJSttlUSiQ",
+        "https://youtu.be/3k1lGPIyhwE",
+        "https://youtube.com/shorts/qG5HdMbH13k",
+        "https://youtu.be/UM2x-IcwZ7k",
+        "https://youtube.com/shorts/kzqw4z8jlCw"
+      ],
+      "url": "https://matesenaccion.com/2bach/primitivas-inmediatas/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "metodos-integracion",
+      "titulo": "Métodos de integración",
+      "descripcion": "Cambio de variable, integración por partes y funciones racionales con raíces simples o múltiples, y cómo elegir el método, con ejemplos y ejercicios resueltos.",
+      "apartados": [
+        "Cambio de variable",
+        "Integración por partes",
+        "Racionales con raíces reales simples",
+        "Racionales con raíces múltiples",
+        "Elegir el método",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/JadS2NwQOLo",
+        "https://youtube.com/shorts/v8tRRRaioy8",
+        "https://youtu.be/K0e0gV4F2FE",
+        "https://youtube.com/shorts/AEF3Y1xMQaA",
+        "https://youtu.be/92g2WyCZGR0",
+        "https://youtube.com/shorts/rz8Qg7HxhM4",
+        "https://youtu.be/awMXgwY2YDU",
+        "https://youtube.com/shorts/qSILJFyybog"
+      ],
+      "url": "https://matesenaccion.com/2bach/metodos-integracion/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "integral-definida",
+      "titulo": "Integral definida y regla de Barrow",
+      "descripcion": "La integral definida como área bajo una curva, sus propiedades, el teorema fundamental, la regla de Barrow y el valor medio, con ejercicios resueltos.",
+      "apartados": [
+        "Área bajo una curva",
+        "Propiedades de la integral definida",
+        "Teorema fundamental del cálculo",
+        "¿Qué es la regla de Barrow?",
+        "Integral y área con cambio de signo",
+        "Teorema del valor medio para integrales",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/_wWw8_jY5Sk",
+        "https://youtube.com/shorts/5uus4wtfuFg",
+        "https://youtu.be/kLQRpESoT0E",
+        "https://youtube.com/shorts/g5ryOIJLmKw",
+        "https://youtu.be/E03ifpwnXjg",
+        "https://youtube.com/shorts/a_gm2CZXQYo"
+      ],
+      "url": "https://matesenaccion.com/2bach/integral-definida/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "area-recintos",
+      "titulo": "Áreas de recintos planos",
+      "descripcion": "Cómo calcular el área entre una curva y el eje X o entre dos curvas con integrales definidas, separando trozos y hallando parámetros, con ejercicios resueltos.",
+      "apartados": [
+        "Área entre una curva y el eje X",
+        "Área con el eje cuando la función cambia de signo",
+        "Área entre dos curvas",
+        "Recintos con varios trozos",
+        "Calcular un parámetro a partir de un área",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/laUxOObYm14",
+        "https://youtube.com/shorts/wASe9XakYco",
+        "https://youtu.be/c9xNI7ruXbY",
+        "https://youtube.com/shorts/K1Znfl32cPs",
+        "https://youtu.be/9oensyjGELg",
+        "https://youtube.com/shorts/BiAOqwGh-m0",
+        "https://youtu.be/U4u5Wi3DEBY",
+        "https://youtube.com/shorts/NDxvyoRK4jM",
+        "https://youtu.be/il_GZcep0Bk",
+        "https://youtube.com/shorts/lduzd_Kx5UA"
+      ],
+      "url": "https://matesenaccion.com/2bach/area-recintos/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "probabilidad-condicionada",
+      "titulo": "Probabilidad condicionada",
+      "descripcion": "Sucesos y sus operaciones, regla de Laplace, probabilidad condicionada, sucesos independientes y tablas de contingencia, con ejemplos y ejercicios resueltos.",
+      "apartados": [
+        "Sucesos y sus operaciones",
+        "Regla de Laplace y propiedades",
+        "Probabilidad condicionada",
+        "Regla del producto",
+        "Sucesos independientes",
+        "Tablas de contingencia",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2bach/probabilidad-condicionada/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "teorema-bayes",
+      "titulo": "Probabilidad total y teorema de Bayes",
+      "descripcion": "Diagramas de árbol, teorema de la probabilidad total, teorema de Bayes y pruebas diagnósticas con falsos positivos, con ejemplos y ejercicios resueltos.",
+      "apartados": [
+        "Diagramas de árbol",
+        "Teorema de la probabilidad total",
+        "Teorema de Bayes",
+        "Comprobar el resultado de Bayes",
+        "Pruebas diagnósticas: falsos positivos",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2bach/teorema-bayes/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "distribucion-binomial",
+      "titulo": "Distribución binomial",
+      "descripcion": "Variable aleatoria discreta y distribución binomial B(n, p): cuándo se aplica, probabilidad de k éxitos, media y desviación típica, con ejemplos y ejercicios.",
+      "apartados": [
+        "Variable aleatoria discreta",
+        "Cuándo una situación es binomial",
+        "Probabilidad de k éxitos",
+        "Al menos un éxito",
+        "Media y desviación típica",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2bach/distribucion-binomial/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "distribucion-normal",
+      "titulo": "Distribución normal",
+      "descripcion": "La campana de Gauss: variable continua, distribución normal N(μ, σ), tipificar con la tabla N(0, 1), problemas y aproximación de la binomial, con ejercicios.",
+      "apartados": [
+        "Variable aleatoria continua",
+        "La normal N(μ, σ)",
+        "Tipificar y usar la tabla",
+        "Leer la tabla y la simetría",
+        "Probabilidad de un intervalo",
+        "Problemas con la normal",
+        "Aproximar la binomial por la normal",
+        "Corrección de continuidad",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2bach/distribucion-normal/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "integral-aplicaciones-volumenes",
+      "titulo": "Volúmenes de revolución",
+      "descripcion": "El volumen del cuerpo que se genera al girar y = f(x) entre a y b alrededor del eje X es V = π ∫ₐᵇ [f(x)]² dx.",
+      "apartados": [
+        "Cuerpos de revolución",
+        "Fórmula del volumen",
+        "Ejemplos con curvas sencillas",
+        "Volumen con el seno",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [
+        "https://youtu.be/bHjAQ4pTr28",
+        "https://youtube.com/shorts/PpT70FPaOSE",
+        "https://youtu.be/CCrbyYedrnQ",
+        "https://youtube.com/shorts/NkMbEsxoRBA",
+        "https://youtu.be/IaK1nWKzuaI",
+        "https://youtube.com/shorts/XlE19Rhogfw"
+      ],
+      "url": "https://matesenaccion.com/2bach/integral-aplicaciones-volumenes/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "problemas-matrices",
+      "titulo": "Problemas resueltos de matrices",
+      "descripcion": "Ocho problemas de matrices al estilo PAU, con apartados y solución paso a paso: potencias, ecuaciones matriciales, rango con parámetro y más.",
+      "apartados": [
+        "Potencias de una matriz",
+        "Matrices que conmutan",
+        "Ecuación matricial por los dos lados",
+        "Una matriz idempotente",
+        "Rango según un parámetro",
+        "Una matriz que se repite",
+        "Un sistema de ecuaciones con matrices",
+        "Parte simétrica y parte antisimétrica"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2bach/problemas-matrices/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "problemas-determinantes",
+      "titulo": "Problemas resueltos de determinantes",
+      "descripcion": "Ocho problemas de determinantes al estilo PAU, con apartados y solución paso a paso: propiedades, ecuaciones, inversa con parámetro, rango y áreas.",
+      "apartados": [
+        "Sarrus y desarrollo por una columna",
+        "Propiedades con matrices de orden 3",
+        "Filas que se combinan",
+        "Un determinante de Vandermonde",
+        "Una ecuación de determinantes",
+        "Inversa con un parámetro",
+        "Rango por menores con parámetro",
+        "Área del triángulo y puntos alineados"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2bach/problemas-determinantes/",
+      "fuente": "matesenaccion"
+    }
+  ],
+  "matematicas-aplicadas-a-las-cc-sociales-ii": [
+    {
+      "id": "matrices-operaciones-2ccss",
+      "titulo": "Matrices y sus operaciones",
+      "descripcion": "Qué es una matriz y cómo se suman, se multiplican por un número y entre sí, con ejemplos de ventas y precios y errores típicos de 2º de Bachillerato CCSS.",
+      "apartados": [
+        "Qué es una matriz",
+        "Suma y producto por un número",
+        "Producto de matrices",
+        "Matrices en problemas",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/matrices-operaciones-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "matriz-inversa-ecuaciones-2ccss",
+      "titulo": "Matriz inversa y ecuaciones matriciales",
+      "descripcion": "Cuándo una matriz tiene inversa, cómo hallarla en el caso 2×2 y cómo despejar X en AX = B, con ejemplos de precios y errores habituales de 2º CCSS.",
+      "apartados": [
+        "La matriz inversa",
+        "Ecuaciones matriciales",
+        "Aplicaciones",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/matriz-inversa-ecuaciones-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "sistemas-gauss-2ccss",
+      "titulo": "Sistemas lineales y método de Gauss",
+      "descripcion": "Resuelve sistemas de tres ecuaciones por el método de Gauss y plantea problemas de precios y mezclas, con ejemplos paso a paso de 2º Bachillerato CCSS.",
+      "apartados": [
+        "Sistemas de tres ecuaciones",
+        "Método de Gauss",
+        "Problemas con sistemas",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/sistemas-gauss-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "sistemas-parametro-2ccss",
+      "titulo": "Sistemas con un parámetro",
+      "descripcion": "Discute cuántas soluciones tiene un sistema según el valor de un parámetro: determinado, indeterminado o incompatible, con ejemplos resueltos de 2º CCSS.",
+      "apartados": [
+        "Compatible o incompatible",
+        "Discutir con un parámetro",
+        "Resolver con infinitas soluciones",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/sistemas-parametro-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "programacion-lineal-2ccss",
+      "titulo": "Programación lineal",
+      "descripcion": "Optimiza una función con restricciones: región factible, vértices y problemas de producción resueltos paso a paso en 2º de Bachillerato CCSS.",
+      "apartados": [
+        "Restricciones y región factible",
+        "Función objetivo",
+        "Resolver un problema completo",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/programacion-lineal-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "limites-2ccss",
+      "titulo": "Límites de funciones",
+      "descripcion": "Calcula límites en un punto y en el infinito y resuelve las indeterminaciones más habituales, con ejemplos de costes y tarifas de 2º Bachillerato CCSS.",
+      "apartados": [
+        "Límite en un punto",
+        "Límites en el infinito",
+        "Indeterminaciones",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/limites-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "continuidad-asintotas-2ccss",
+      "titulo": "Continuidad y asíntotas",
+      "descripcion": "Estudia la continuidad de una función, sus tipos de discontinuidad y sus asíntotas verticales, horizontales y oblicuas, con ejemplos resueltos de 2º CCSS.",
+      "apartados": [
+        "Continuidad en un punto",
+        "Tipos de discontinuidad",
+        "Asíntotas",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/continuidad-asintotas-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "derivadas-2ccss",
+      "titulo": "Derivadas y recta tangente",
+      "descripcion": "Aprende qué es la derivada, las reglas para derivar y cómo hallar la recta tangente, con ejemplos de ingresos y velocidades de 2º Bachillerato CCSS.",
+      "apartados": [
+        "Qué es la derivada",
+        "Reglas de derivación",
+        "Recta tangente",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/derivadas-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "optimizacion-derivadas-2ccss",
+      "titulo": "Crecimiento, extremos y optimización",
+      "descripcion": "Halla máximos y mínimos con la derivada: crecimiento, puntos críticos y problemas de beneficio y coste mínimo, con ejemplos resueltos de 2º CCSS.",
+      "apartados": [
+        "Crecimiento y decrecimiento",
+        "Máximos y mínimos relativos",
+        "Problemas de optimización",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/optimizacion-derivadas-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "concavidad-representacion-2ccss",
+      "titulo": "Concavidad y representación de funciones",
+      "descripcion": "Estudia la concavidad y los puntos de inflexión con la segunda derivada y sigue los pasos para representar una función completa en 2º Bach. CCSS.",
+      "apartados": [
+        "Concavidad y convexidad",
+        "Puntos de inflexión",
+        "Representar una función completa",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/concavidad-representacion-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "integrales-2ccss",
+      "titulo": "Integral indefinida",
+      "descripcion": "Calcula primitivas con la integral indefinida: qué es una primitiva, las integrales inmediatas y la constante de integración, con ejemplos de 2º CCSS.",
+      "apartados": [
+        "Primitiva de una función",
+        "Integrales inmediatas",
+        "Constante de integración",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/integrales-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "integracion-metodos-2ccss",
+      "titulo": "Cambio de variable e integración por partes",
+      "descripcion": "Integra cuando no es inmediata: cambio de variable e integración por partes, con una pauta para elegir el método y ejemplos resueltos de 2º Bach. CCSS.",
+      "apartados": [
+        "Integración por cambio de variable",
+        "Integración por partes",
+        "Elegir el método",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/integracion-metodos-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "integral-definida-area-2ccss",
+      "titulo": "Integral definida y área",
+      "descripcion": "Calcula la integral definida con la regla de Barrow y el área bajo una curva o entre dos curvas, con ejemplos resueltos de 2º Bachillerato CCSS.",
+      "apartados": [
+        "Integral definida",
+        "Regla de Barrow",
+        "Área entre curvas",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/integral-definida-area-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "probabilidad-total-bayes-2ccss",
+      "titulo": "Probabilidad total y Bayes",
+      "descripcion": "Resuelve problemas con diagramas de árbol, probabilidad total y teorema de Bayes, con ejemplos de fábricas y pruebas médicas de 2º Bachillerato CCSS.",
+      "apartados": [
+        "Diagrama de árbol",
+        "Probabilidad total",
+        "Teorema de Bayes",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/probabilidad-total-bayes-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "distribucion-binomial-2ccss",
+      "titulo": "Distribución binomial",
+      "descripcion": "Calcula la probabilidad de un número de éxitos con la distribución binomial: experimento de Bernoulli, fórmula, media y desviación, con ejemplos de 2º CCSS.",
+      "apartados": [
+        "Experimento de Bernoulli",
+        "La binomial",
+        "Calcular probabilidades",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/distribucion-binomial-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "distribucion-normal-2ccss",
+      "titulo": "Distribución normal",
+      "descripcion": "Calcula probabilidades con la normal: campana de Gauss, tipificación y tabla, además de la aproximación de la binomial, con ejemplos de 2º CCSS.",
+      "apartados": [
+        "La campana de Gauss",
+        "Tipificar",
+        "Usar la tabla",
+        "Aproximar la binomial",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/distribucion-normal-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "muestreo-teorema-central-2ccss",
+      "titulo": "Muestreo y teorema central del límite",
+      "descripcion": "Distingue población y muestra, los tipos de muestreo y cómo se distribuyen la media y la proporción muestrales según el teorema central del límite.",
+      "apartados": [
+        "Población y muestra",
+        "Tipos de muestreo",
+        "Teorema central del límite",
+        "Distribución de la media y de la proporción",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/muestreo-teorema-central-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "intervalos-confianza-2ccss",
+      "titulo": "Intervalos de confianza",
+      "descripcion": "Estima una media o una proporción con un intervalo de confianza, el margen de error y el tamaño de muestra necesario, con ejemplos de 2º Bachillerato CCSS.",
+      "apartados": [
+        "Muestreo y estimación",
+        "Intervalo para la media",
+        "Intervalo para una proporción",
+        "Tamaño de la muestra",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/intervalos-confianza-2ccss/",
+      "fuente": "matesenaccion"
+    },
+    {
+      "id": "contraste-hipotesis-2ccss",
+      "titulo": "Contraste de hipótesis",
+      "descripcion": "Decide si rechazar una hipótesis con datos: hipótesis nula y alternativa, nivel de significación, región crítica y errores, con ejemplos de 2º CCSS.",
+      "apartados": [
+        "Hipótesis nula y alternativa",
+        "Región crítica",
+        "Conclusión y errores",
+        "Errores habituales",
+        "Para recordar"
+      ],
+      "videos": [],
+      "url": "https://matesenaccion.com/2ccss/contraste-hipotesis-2ccss/",
+      "fuente": "matesenaccion"
+    }
+  ]
+}

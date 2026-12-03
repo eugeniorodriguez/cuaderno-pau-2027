@@ -8,7 +8,7 @@ export function escucharEstado(cb) {
   return onSnapshot(refEstado, (s) => {
     const d = s.data() || {};
     const slide = Math.min(Math.max(d.slide ?? 0, 0), SLIDES.length - 1);
-    cb({ slide, paso: d.paso ?? 0, recargar: d.recargar ?? 0 });
+    cb({ slide, paso: d.paso ?? 0, recargar: d.recargar ?? 0, enDirecto: d.enDirecto ?? false, claude: d.claude ?? false });
   });
 }
 
@@ -27,6 +27,11 @@ export function siguiente({ slide, paso }, dir) {
 
 export function irA(nuevo) {
   return setDoc(refEstado, { slide: nuevo.slide, paso: nuevo.paso, t: serverTimestamp() }, { merge: true });
+}
+
+/** Interruptores de la charla: enDirecto (muestra la pestaña "Charla") y claude (activa "Pregúntale a Claude"). */
+export function cambiar(campo, valor) {
+  return setDoc(refEstado, { [campo]: valor }, { merge: true });
 }
 
 export function recargarMoviles() {

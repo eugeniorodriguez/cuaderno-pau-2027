@@ -4,8 +4,8 @@ import {
   usuarioActual, entrarComoAdmin, salir, codigoDe,
 } from "./firebase.js";
 import { SLIDES } from "./slides.js";
-import { escucharEstado, siguiente, irA, recargarMoviles, soyAdmin, quitarHtml, esc } from "./estado.js";
-import { corregir } from "./corrector.js";
+import { escucharEstado, siguiente, irA, recargarMoviles, cambiar, soyAdmin, quitarHtml, esc } from "./estado.js";
+import { corregir, responderPregunta } from "./corrector.js";
 import { MODULOS } from "./modulos/index.js";
 
 const $ = (id) => document.getElementById(id);
@@ -43,7 +43,48 @@ function iniciarPanel() {
     $("saltar").value = e.slide;
     $("titulo").textContent = `${e.slide + 1}. ${quitarHtml(s.titulo)}${s.pasos ? ` · paso ${e.paso}/${s.pasos}` : ""}`;
     $("notas").innerHTML = s.nota ? esc(s.nota) : `<span class="suave">Sin notas.</span>`;
+    $("enDirecto").checked = e.enDirecto;
+    $("claude").checked = e.claude;
   });
+  $("enDirecto").onchange = () => cambiar("enDirecto", $("enDirecto").checked);
+  $("claude").onchange = () => {
+    if ($("claude").checked && !$("clave").value.trim()) { alert("Pega antes la clave de la API de Claude (más abajo)."); $("claude").checked = false; return; }
+    cambiar("claude", $("claude").checked);
+    $("autoPreg").checked = $("claude").checked;
+  };
+
+  // ---------- Pregúntale a Claude ----------
+  let preguntasPend = [];
+  const respondiendo = new Set();
+  onSnapshot(collection(db, "preguntas"), (snap) => {
+    const lista = snap.docs.map((d) => ({ id: d.id, ...d.data() }))
+      .sort((a, b) => (b.creada?.seconds ?? 9e9) - (a.creada?.seconds ?? 9e9));
+    preguntasPend = lista.filter((p) => p.estado === "pendiente");
+    $("estadoPreg").textContent = `${lista.length} preguntas · ${preguntasPend.length} pendientes`;
+    $("preguntas").innerHTML = lista.slice(0, 50).map((p) => `<tr><td>${esc(p.concepto)}<br><span class="suave">${esc(p.asignatura)}</span></td>
+      <td>${esc(p.texto)}</td><td>${p.estado === "respondida" ? esc(p.respuesta).slice(0, 300) : respondiendo.has(p.id) ? "⏳" : "—"}</td></tr>`).join("");
+    if ($("autoPreg").checked) responderPendientes();
+  });
+  async function responderPendientes() {
+    const clave = $("clave").value.trim();
+    if (!clave) return;
+    const tanda = preguntasPend.filter((p) => !respondiendo.has(p.id));
+    for (let i = 0; i < tanda.length; i += 5) {
+      await Promise.all(tanda.slice(i, i + 5).map(async (p) => {
+        respondiendo.add(p.id);
+        try {
+          const respuesta = await responderPregunta(clave, p);
+          await updateDoc(doc(db, "preguntas", p.id), { respuesta, estado: "respondida" });
+        } catch (e) {
+          console.error(e);
+          $("estadoPreg").textContent = `Error al responder: ${e.message}`;
+        } finally { respondiendo.delete(p.id); }
+      }));
+    }
+  }
+  $("autoPreg").onchange = () => { if ($("autoPreg").checked) responderPendientes(); };
+  // Al cerrar el panel, se cierra también «Pregúntale a Claude» (nadie respondería).
+  addEventListener("pagehide", () => { if ($("claude").checked) cambiar("claude", false); });
 
   // ---------- Juego del prompt corrector ----------
   $("clave").value = sessionStorage.getItem("claveClaude") ?? "";
@@ -103,6 +144,7 @@ function iniciarPanel() {
       (await getDocs(collection(db, "encuestas", s.encuesta.id, "votos"))).forEach((d) => refs.push(d.ref));
     }
     (await getDocs(collection(db, "prompts"))).forEach((d) => refs.push(d.ref));
+    (await getDocs(collection(db, "preguntas"))).forEach((d) => refs.push(d.ref));
     for (let i = 0; i < refs.length; i += 400) {
       const b = writeBatch(db);
       refs.slice(i, i + 400).forEach((r) => b.delete(r));

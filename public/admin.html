@@ -24,9 +24,22 @@
       </div>
 
       <div class="tarjeta">
+        <h2>Interruptores</h2>
+        <input id="clave" type="password" placeholder="Clave de la API de Claude (sácala de 1Password; solo vive en esta pestaña)" style="margin-bottom:10px">
+        <label class="fila"><input type="checkbox" id="enDirecto" style="width:auto"> Charla en directo (los móviles ven la pestaña «Charla»)</label>
+        <label class="fila" style="margin-top:8px"><input type="checkbox" id="claude" style="width:auto"> «Pregúntale a Claude» abierto (gasta tu API mientras este panel esté abierto)</label>
+      </div>
+
+      <div class="tarjeta">
+        <h2>Pregúntale a Claude</h2>
+        <label class="fila"><input type="checkbox" id="autoPreg" style="width:auto"> Responder automáticamente</label>
+        <p class="suave" id="estadoPreg"></p>
+        <table><thead><tr><th>Concepto</th><th>Pregunta</th><th>Respuesta</th></tr></thead><tbody id="preguntas"></tbody></table>
+      </div>
+
+      <div class="tarjeta">
         <h2>Juego del prompt corrector</h2>
         <div class="fila">
-          <input id="clave" type="password" placeholder="Clave de la API de Claude (solo se guarda en esta pestaña)">
           <label class="fila" style="white-space:nowrap"><input type="checkbox" id="auto" style="width:auto"> Corregir automáticamente</label>
           <button id="corregir">Corregir pendientes</button>
         </div>
@@ -38,7 +51,7 @@
 
       <div class="tarjeta">
         <h2>Ensayo</h2>
-        <p class="suave">Borra los votos de las encuestas y los prompts del juego, para empezar la charla de cero.</p>
+        <p class="suave">Borra los votos de las encuestas, los prompts del juego y las preguntas a Claude, para empezar la charla de cero.</p>
         <button class="secundario" id="borrar">Borrar datos del ensayo</button>
       </div>
     </div>

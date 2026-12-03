@@ -3,6 +3,7 @@ import { db, doc, setDoc, onSnapshot, serverTimestamp, usuarioAnonimo, codigoDe 
 import { SLIDES, TAREA_JUEGO } from "./slides.js";
 import { escucharEstado, vigilarRecarga, quitarHtml, esc } from "./estado.js";
 import { MODULOS } from "./modulos/index.js";
+import { iniciarCuaderno, setClaudeActivo } from "./cuaderno.js";
 
 const $ = (id) => document.getElementById(id);
 const user = await usuarioAnonimo();
@@ -11,9 +12,23 @@ $("codigo").innerHTML = `Tu código: <strong>${ctx.codigo}</strong>`;
 
 vigilarRecarga();
 
+// ---------- Pestañas: "Charla en directo" (solo mientras dura) y "Cuaderno" ----------
+function verPestana(p) {
+  $("charla").hidden = p !== "charla";
+  $("cuaderno").hidden = p !== "cuaderno";
+  document.querySelectorAll("#pestanas button").forEach((b) => b.classList.toggle("activa", b.dataset.p === p));
+}
+$("pestanas").onclick = (e) => { const b = e.target.closest("button"); if (b) verPestana(b.dataset.p); };
+addEventListener("hashchange", () => verPestana("cuaderno"));
+iniciarCuaderno($("cuaderno"), ctx);
+let directoAnterior = null;
+
 // ---------- Lo que está en pantalla + encuesta activa ----------
 let pararVoto = null;
-escucharEstado(({ slide }) => {
+escucharEstado(({ slide, enDirecto, claude }) => {
+  setClaudeActivo(claude);
+  $("pestanas").hidden = !enDirecto;
+  if (enDirecto !== directoAnterior) { verPestana(enDirecto && !location.hash.startsWith("#/a/") ? "charla" : "cuaderno"); directoAnterior = enDirecto; }
   const s = SLIDES[slide];
   pararVoto?.(); pararVoto = null;
   let html = `<div class="tarjeta"><div class="etiqueta">En pantalla</div><h2>${esc(quitarHtml(s.titulo))}</h2>`;

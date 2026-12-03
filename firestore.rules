@@ -49,6 +49,20 @@ service cloud.firestore {
       allow write: if esAdmin();
     }
 
+    // "Pregúntale a Claude": cada alumno ve solo sus preguntas; responde el admin (Claude desde /admin).
+    match /preguntas/{id} {
+      allow read: if dentro() && (resource.data.uid == request.auth.uid || esAdmin());
+      allow create: if dentro() && request.resource.data.uid == request.auth.uid
+        && soloCampos(['uid', 'asignatura', 'concepto', 'texto', 'estado', 'creada'])
+        && request.resource.data.estado == 'pendiente'
+        && request.resource.data.texto is string
+        && request.resource.data.texto.size() > 0 && request.resource.data.texto.size() <= 500
+        && request.resource.data.asignatura is string && request.resource.data.asignatura.size() <= 100
+        && request.resource.data.concepto is string && request.resource.data.concepto.size() <= 150
+        && get(/databases/$(db)/documents/estado/actual).data.get('claude', false) == true;
+      allow update, delete: if esAdmin();
+    }
+
     // ↓↓↓ Aquí se añaden las reglas de los módulos que construimos en directo ↓↓↓
   }
 }
