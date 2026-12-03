@@ -54,7 +54,7 @@ function aplicarPaso(paso) {
 function pintar(s) {
   const d = $("diapo");
   d.className = "diapo";
-  const qrMini = s.tipo !== "portada" ? `<div class="qr-mini">${qrSvg(URL_APP)}</div>` : "";
+  const qrMini = !["portada", "corrector"].includes(s.tipo) ? `<div class="qr-mini">${qrSvg(URL_APP)}</div>` : "";
   switch (s.tipo) {
     case "portada":
       d.innerHTML = `<div class="portada"><div><h1>${s.titulo}</h1><h2>${s.subtitulo ?? ""}</h2>
