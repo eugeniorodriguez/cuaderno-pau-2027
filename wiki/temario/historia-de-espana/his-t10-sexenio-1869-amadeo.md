@@ -24,10 +24,10 @@ Guerra de los Diez Años en Cuba (1868-1878), Tercera Guerra Carlista (1872-1876
 La Gloriosa echa a Isabel II, llega la constitución más democrática del siglo y se busca un rey nuevo.
 
 ## Cómo cae en la PAU
-Pendiente de verificar con los exámenes de 2024-2026 (aún no descargados).
+Pendiente de verificar con los exámenes de [[his-pau-2024]], [[his-pau-2025]] y [[his-pau-2026]].
 
 ## Ejercicios
-Pendientes: llegarán con los exámenes PAU de 2024, 2025 y 2026.
+Pendientes: llegarán con los exámenes de [[his-pau-2024]], [[his-pau-2025]] y [[his-pau-2026]].
 
 ## Dudas abiertas
 - Explicación redactada con Claude a partir de las orientaciones oficiales: falta que la revise alguien que sepa de la materia.

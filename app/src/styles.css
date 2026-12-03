@@ -107,3 +107,8 @@ button { font: inherit; cursor: pointer; }
 .anterior-siguiente { display: flex; justify-content: space-between; gap: 12px; margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--borde); font-size: .9rem; }
 .anterior-siguiente a { text-decoration: none; max-width: 48%; }
 .anterior-siguiente a:last-child { text-align: right; }
+
+/* ---------- Exámenes ---------- */
+.lista-examenes { display: grid; gap: 6px; }
+.fila-examen { display: grid; grid-template-columns: 1fr auto auto; gap: 14px; align-items: center; background: var(--superficie); border: 1px solid var(--borde); border-radius: 10px; padding: 10px 14px; }
+.fila-examen a { font-weight: 600; text-decoration: none; }

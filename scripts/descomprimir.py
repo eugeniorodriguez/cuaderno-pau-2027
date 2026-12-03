@@ -13,7 +13,10 @@ with zipfile.ZipFile(zip_path) as z:
     for info in z.infolist():
         nombre = info.filename
         if not (info.flag_bits & 0x800):  # sin la marca UTF-8 → cp437 por defecto; en realidad es cp850
-            nombre = nombre.encode("cp437").decode("cp850")
+            try:
+                nombre = nombre.encode("cp437").decode("cp850")
+            except UnicodeError:
+                pass  # Python ya lo decodificó bien (pasa en versiones recientes): se deja como está
         if info.is_dir() or "__MACOSX" in nombre or not nombre.lower().endswith(".pdf"):
             continue
         partes = [limpio(p) for p in nombre.split("/") if p]

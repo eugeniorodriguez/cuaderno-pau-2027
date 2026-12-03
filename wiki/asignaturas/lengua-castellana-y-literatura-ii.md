@@ -66,4 +66,9 @@ En las cuestiones con dos opciones, responde **solo una**: si respondes más, so
 22. [[len-t22-la-casa-de-bernarda-alba]]
 23. [[len-t23-el-cuarto-de-atras]]
 
+## Exámenes
+- PAU 2024: [[len-pau-2024]]
+- PAU 2025: [[len-pau-2025]]
+- PAU 2026: [[len-pau-2026]]
+
 Volver al [[index]].

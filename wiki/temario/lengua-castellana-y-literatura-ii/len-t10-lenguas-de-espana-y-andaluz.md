@@ -30,10 +30,10 @@ Ninguna variedad es «peor»: hablar andaluz no es hablar mal. La norma culta ta
 España es plurilingüe; el español es una lengua con muchos dialectos, y el andaluz es uno de ellos, con rasgos propios.
 
 ## Cómo cae en la PAU
-Pendiente de verificar con los exámenes de 2024-2026 (aún no descargados).
+Pendiente de verificar con los exámenes de [[len-pau-2024]], [[len-pau-2025]] y [[len-pau-2026]].
 
 ## Ejercicios
-Pendientes: llegarán con los exámenes PAU de 2024, 2025 y 2026.
+Pendientes: llegarán con los exámenes de [[len-pau-2024]], [[len-pau-2025]] y [[len-pau-2026]].
 
 ## Dudas abiertas
 - Explicación redactada con Claude a partir de las orientaciones oficiales: falta que la revise alguien que sepa de la materia.

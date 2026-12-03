@@ -84,4 +84,9 @@ Las dos primeras faltas no cuentan; desde la tercera, −0,10 cada una. Por reda
 28. [[his-t28-etapa-socialista]]
 29. [[his-t29-alternancia-1996-2012]]
 
+## Exámenes
+- PAU 2024: [[his-pau-2024]]
+- PAU 2025: [[his-pau-2025]]
+- PAU 2026: [[his-pau-2026]]
+
 Volver al [[index]].

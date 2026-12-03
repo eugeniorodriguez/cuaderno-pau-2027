@@ -28,10 +28,10 @@ Para cada una de las dos palabras: separa los formantes, di qué es cada uno y n
 Analizar los formantes de una palabra (lexema y morfemas) y decir el procedimiento con el que se ha creado.
 
 ## Cómo cae en la PAU
-Pendiente de verificar con los exámenes de 2024-2026 (aún no descargados).
+Pendiente de verificar con los exámenes de [[len-pau-2024]], [[len-pau-2025]] y [[len-pau-2026]].
 
 ## Ejercicios
-Pendientes: llegarán con los exámenes PAU de 2024, 2025 y 2026.
+Pendientes: llegarán con los exámenes de [[len-pau-2024]], [[len-pau-2025]] y [[len-pau-2026]].
 
 ## Dudas abiertas
 - Explicación redactada con Claude a partir de las orientaciones oficiales: falta que la revise alguien que sepa de la materia.

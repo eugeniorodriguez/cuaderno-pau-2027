@@ -31,10 +31,10 @@ Autoabastecimiento e intervención del Estado (INI, 1941). **Racionamiento** (ha
 Una dictadura personal que sobrevive a la caída del fascismo europeo y a los años del hambre gracias a la Guerra Fría.
 
 ## Cómo cae en la PAU
-Pendiente de verificar con los exámenes de 2024-2026 (aún no descargados).
+Pendiente de verificar con los exámenes de [[his-pau-2024]], [[his-pau-2025]] y [[his-pau-2026]].
 
 ## Ejercicios
-Pendientes: llegarán con los exámenes PAU de 2024, 2025 y 2026.
+Pendientes: llegarán con los exámenes de [[his-pau-2024]], [[his-pau-2025]] y [[his-pau-2026]].
 
 ## Dudas abiertas
 - Explicación redactada con Claude a partir de las orientaciones oficiales: falta que la revise alguien que sepa de la materia.

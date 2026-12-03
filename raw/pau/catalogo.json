@@ -15,31 +15,819 @@
           "id": "lengua-castellana-y-literatura-ii",
           "nombre": "Lengua Castellana y Literatura II",
           "orientaciones": "raw/pau/lengua-castellana-y-literatura-ii/orientaciones-2026-2027.pdf",
-          "examenes": []
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2024/Criterios_Reserva-A_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2024/Criterios_Reserva-B_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2024/Criterios_Suplente-B_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2024/Criterios_Titular-A_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2024/Criterios_Titular-B_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2024/Examen_Reserva-A_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2024/Examen_Reserva-B_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2024/Examen_Suplente-B_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2024/Examen_Titular-A_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2024/Examen_Titular-B_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_Lengua-castellana-y-literatura-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Criterios_Suplente1-A_Lengua-castellana-y-literatura-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_Lengua-castellana-y-literatura-II-1-",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Criterios_Suplente1-B_Lengua-castellana-y-literatura-II-1-.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_Lengua-castellana-y-literatura-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Criterios_Suplente2-A_Lengua-castellana-y-literatura-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Lengua-castellana-y-literatura-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Criterios_Suplente2-B_Lengua-castellana-y-literatura-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Criterios_Titular-A_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Lengua-castellana-y-literatura-II-1-",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Criterios_Titular-B_Lengua-castellana-y-literatura-II-1-.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_Lengua-castellana-y-literatura-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Examen_Suplente1-A_Lengua-castellana-y-literatura-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_Lengua-castellana-y-literatura-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Examen_Suplente1-B_Lengua-castellana-y-literatura-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_Lengua-castellana-y-literatura-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Examen_Suplente2-A_Lengua-castellana-y-literatura-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Lengua-castellana-y-literatura-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Examen_Suplente2-B_Lengua-castellana-y-literatura-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_LENGUA-CASTELLANA-Y-LITERATURA-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Examen_Titular-A_LENGUA-CASTELLANA-Y-LITERATURA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Lengua-castellana-y-literatura-II",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2025/Examen_Titular-B_Lengua-castellana-y-literatura-II.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-2_Lengua-Castellana-y-Literatura",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2026/Criterios-Suplente-2_Lengua-Castellana-y-Literatura.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular_Lengua-Castellana-y-Literatura",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2026/Criterios-Titular_Lengua-Castellana-y-Literatura.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular_Lengua-Castellana-y-Literatura_Ex",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2026/Criterios-Titular_Lengua-Castellana-y-Literatura_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2_-Lengua-Castellana-y-Literatura_Ex",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2026/Examen-Suplente-2_-Lengua-Castellana-y-Literatura_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2_Lengua-Castellana-y-Literatura",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2026/Examen-Suplente-2_Lengua-Castellana-y-Literatura.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular_Lengua-Castellana-y-Literatura",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2026/Examen-Titular_Lengua-Castellana-y-Literatura.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular_Lengua-Castellana-y-Literatura_Ex",
+                  "ruta": "raw/pau/lengua-castellana-y-literatura-ii/2026/Examen-Titular_Lengua-Castellana-y-Literatura_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "historia-de-espana",
           "nombre": "Historia de España",
           "orientaciones": "raw/pau/historia-de-espana/orientaciones-2026-2027.pdf",
-          "examenes": []
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Criterios_Reserva-A_HISTORIA-DE-ESPANA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Criterios_Reserva-B_HISTORIA-DE-ESPANA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Criterios_Suplente-A_HISTORIA-DE-ESPANA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Criterios_Suplente-B_HISTORIA-DE-ESPANA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Criterios_Titular-A_HISTORIA-DE-ESPANA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Criterios_Titular-B_HISTORIA-DE-ESPANA.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-A_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Examen-Titular-A_HISTORIA-DE-ESPANA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Examen_Reserva-A_HISTORIA-DE-ESPANA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Examen_Reserva-B_HISTORIA-DE-ESPANA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Examen_Suplente-A_HISTORIA-DE-ESPANA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Examen_Suplente-B_HISTORIA-DE-ESPANA.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_HISTORIA-DE-ESPANA",
+                  "ruta": "raw/pau/historia-de-espana/2024/Examen_Titular-B_HISTORIA-DE-ESPANA.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Criterios_Suplente1-A_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Criterios_Suplente1-B_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Criterios_Suplente2-A_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Criterios_Suplente2-B_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Criterios_Titular-A_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Criterios_Titular-B_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Examen_Suplente1-A_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Examen_Suplente1-B_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Examen_Suplente2-B_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2_A_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Examen_Suplente2_A_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Examen_Titular-A_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2025/Examen_Titular-B_Historia-de-Espana.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-2_-Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2026/Criterios-Suplente-2_-Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2026/Criterios-Titular_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular_Historia-de-Espana_Ex",
+                  "ruta": "raw/pau/historia-de-espana/2026/Criterios-Titular_Historia-de-Espana_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2_-Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2026/Examen-Suplente-2_-Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2_Historia-de-Espana_Ex",
+                  "ruta": "raw/pau/historia-de-espana/2026/Examen-Suplente-2_Historia-de-Espana_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular_Historia-de-Espana",
+                  "ruta": "raw/pau/historia-de-espana/2026/Examen-Titular_Historia-de-Espana.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular_Historia-de-Espana_Ex",
+                  "ruta": "raw/pau/historia-de-espana/2026/Examen-Titular_Historia-de-Espana_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "historia-de-la-filosofia",
           "nombre": "Historia de la Filosofía",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/historia-de-la-filosofia/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Criterios_Reserva-A_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Criterios_Reserva-B_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Criterios_Suplente-A_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Criterios_Suplente-B_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Criterios_Titular-A_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Criterios_Titular-B_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Examen_Reserva-A_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Examen_Reserva-B_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Examen_Suplente-A_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Examen_Suplente-B_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Examen_Titular-A_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2024/Examen_Titular-B_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Criterios_Suplente1-A_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Criterios_Suplente1-B_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Criterios_Suplente2-A_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Criterios_Suplente2-B_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Criterios_Titular-A_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_HISTORIA-DE-LA-FILOSOFIA",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Criterios_Titular-B_HISTORIA-DE-LA-FILOSOFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Examen_Suplente1-A_Historia-de-la-Filosofia.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Examen_Suplente1-B_Historia-de-la-Filosofia.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Examen_Suplente2-A_Historia-de-la-Filosofia.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Examen_Suplente2-B_Historia-de-la-Filosofia.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Examen_Titular-A_Historia-de-la-Filosofia.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2025/Examen_Titular-B_Historia-de-la-Filosofia.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1_Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2026/Criterios-Suplente-1_Historia-de-la-Filosofia.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-1_Historia-de-la-Filosofia_Ex",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2026/Criterios-Suplente-1_Historia-de-la-Filosofia_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2_-Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2026/Criterios-Suplente-2_-Historia-de-la-Filosofia.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular_Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2026/Criterios-Titular_Historia-de-la-Filosofia.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular_Historia-de-la-Filosofia_Ex",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2026/Criterios-Titular_Historia-de-la-Filosofia_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1_Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2026/Examen-Suplente-1_Historia-de-la-Filosofia.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1_Historia-de-la-Filosofia_Ex",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2026/Examen-Suplente-1_Historia-de-la-Filosofia_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2_-Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2026/Examen-Suplente-2_-Historia-de-la-Filosofia.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2_Historia-de-la-Filosofia_Ex",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2026/Examen-Suplente-2_Historia-de-la-Filosofia_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular_Historia-de-la-Filosofia",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2026/Examen-Titular_Historia-de-la-Filosofia.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular_Historia-de-la-Filosofia_Ex",
+                  "ruta": "raw/pau/historia-de-la-filosofia/2026/Examen-Titular_Historia-de-la-Filosofia_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "lengua-extranjera-ingles-ii",
           "nombre": "Lengua Extranjera: Inglés II",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/lengua-extranjera-ingles-ii/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_INGLES",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Criterios_Reserva-A_INGLES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_INGLES",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Criterios_Reserva-B_INGLES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_INGLES",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Criterios_Suplente-B_INGLES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_INGLES-ACCESO",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Criterios_Titular-A_INGLES-ACCESO.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_INGLES-ADMISION",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Criterios_Titular-A_INGLES-ADMISION.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_INGLES-ACCESO",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Criterios_Titular-B_INGLES-ACCESO.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_INGLES-ADMISION",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Criterios_Titular-B_INGLES-ADMISION.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_INGLES",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Examen_Reserva-A_INGLES.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_INGLES",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Examen_Reserva-B_INGLES.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_INGLES",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Examen_Suplente-B_INGLES.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_INGLES-ACCESO",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Examen_Titular-A_INGLES-ACCESO.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_INGLES-ADMISION",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Examen_Titular-A_INGLES-ADMISION.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_INGLES-ACCESO",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Examen_Titular-B_INGLES-ACCESO.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_INGLES-ADMISION",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2024/Examen_Titular-B_INGLES-ADMISION.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_Lengua-extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Criterios_Suplente1-A_Lengua-extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_Lengua-extranjera_-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Criterios_Suplente1-B_Lengua-extranjera_-Ingles.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_Lengua-extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Criterios_Suplente2-A_Lengua-extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Lengua-extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Criterios_Suplente2-B_Lengua-extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_Lengua-Extranjera-Ingles_Admision",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Criterios_Titular-A_Lengua-Extranjera-Ingles_Admision.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_Lengua-extranjera-Ingles_Acceso",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Criterios_Titular-A_Lengua-extranjera-Ingles_Acceso.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Lengua-extranjera-ingles_Acceso",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Criterios_Titular-B_Lengua-extranjera-ingles_Acceso.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Lengua-extranjera-ingles_Admision",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Criterios_Titular-B_Lengua-extranjera-ingles_Admision.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_Lengua-extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Examen_Suplente1-A_Lengua-extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_Lengua-extranjera_-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Examen_Suplente1-B_Lengua-extranjera_-Ingles.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_Lengua-extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Examen_Suplente2-A_Lengua-extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Lengua-extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Examen_Suplente2-B_Lengua-extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_Lengua-Extranjera-Ingles_Admision",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Examen_Titular-A_Lengua-Extranjera-Ingles_Admision.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_Lengua-extranjera-Ingles_Acceso",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Examen_Titular-A_Lengua-extranjera-Ingles_Acceso.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Lengua-extranjera-ingles_Acceso",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Examen_Titular-B_Lengua-extranjera-ingles_Acceso.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Lengua-extranjera-ingles_Admision",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2025/Examen_Titular-B_Lengua-extranjera-ingles_Admision.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-2-Lengua-Extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2026/Criterios-Suplente-2-Lengua-Extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Acceso-Lengua-Extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2026/Criterios-Titular-Acceso-Lengua-Extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Acceso-Lengua-Extranjera-Ingles_Ex",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2026/Criterios-Titular-Acceso-Lengua-Extranjera-Ingles_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Admision-Lengua-Extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2026/Criterios-Titular-Admision-Lengua-Extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Admision-Lengua-Extranjera-Ingles_Ex",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2026/Criterios-Titular-Admision-Lengua-Extranjera-Ingles_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Lengua-Extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2026/Examen-Suplente-2-Lengua-Extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Lengua-Extranjera-Ingles_Ex",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2026/Examen-Suplente-2-Lengua-Extranjera-Ingles_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Acceso-Lengua-Extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2026/Examen-Titular-Acceso-Lengua-Extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Acceso-Lengua-Extranjera-Ingles_Ex",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2026/Examen-Titular-Acceso-Lengua-Extranjera-Ingles_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Admision-Lengua-Extranjera-Ingles",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2026/Examen-Titular-Admision-Lengua-Extranjera-Ingles.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Admision-Lengua-Extranjera-Ingles_Ex",
+                  "ruta": "raw/pau/lengua-extranjera-ingles-ii/2026/Examen-Titular-Admision-Lengua-Extranjera-Ingles_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "lengua-extranjera-frances-ii",
           "nombre": "Lengua Extranjera: Francés II",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/lengua-extranjera-frances-ii/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_FRANCES",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Criterios_Reserva-A_FRANCES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_FRANCES",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Criterios_Reserva-B_FRANCES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_FRANCES",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Criterios_Suplente-B_FRANCES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_FRANCES-ACCESO",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Criterios_Titular-A_FRANCES-ACCESO.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_FRANCES-ADMISION",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Criterios_Titular-A_FRANCES-ADMISION.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_FRANCES-ACCESO",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Criterios_Titular-B_FRANCES-ACCESO.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_FRANCES-ADMISION",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Criterios_Titular-B_FRANCES-ADMISION.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_FRANCES",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Examen_Reserva-A_FRANCES.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_FRANCES",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Examen_Reserva-B_FRANCES.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_FRANCES",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Examen_Suplente-B_FRANCES.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A-FRANCES-ADMISION",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Examen_Titular-A-FRANCES-ADMISION.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_FRANCES-ACCESO",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Examen_Titular-A_FRANCES-ACCESO.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_FRANCES-ACCESO",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Examen_Titular-B_FRANCES-ACCESO.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_FRANCES-ADMISION",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2024/Examen_Titular-B_FRANCES-ADMISION.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_LENGUA-EXTRANJERA-FRANCES",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Criterios_Suplente1-A_LENGUA-EXTRANJERA-FRANCES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_LENGUA-EXTRANJERA-Frances",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Criterios_Suplente1-B_LENGUA-EXTRANJERA-Frances.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_LENGUA-EXTRANJERA_FRANCES",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Criterios_Suplente2-A_LENGUA-EXTRANJERA_FRANCES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_LENGUA-EXTRANJERA_Frances",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Criterios_Suplente2-B_LENGUA-EXTRANJERA_Frances.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_LENGUA-EXTRANJERA-FRANCES_Acceso",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Criterios_Titular-A_LENGUA-EXTRANJERA-FRANCES_Acceso.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_LENGUA-EXTRANJERA-FRANCES_Admision",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Criterios_Titular-A_LENGUA-EXTRANJERA-FRANCES_Admision.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_LENGUA-EXTRANJERA_Frances_Acceso",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Criterios_Titular-B_LENGUA-EXTRANJERA_Frances_Acceso.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_LENGUA-EXTRANJERA_Frances_Admision",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Criterios_Titular-B_LENGUA-EXTRANJERA_Frances_Admision.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_LENGUA-EXTRANJERA-FRANCES",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Examen_Suplente1-A_LENGUA-EXTRANJERA-FRANCES.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_LENGUA-EXTRANJERA-Frances",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Examen_Suplente1-B_LENGUA-EXTRANJERA-Frances.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_LENGUA-EXTRANJERA_FRANCES",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Examen_Suplente2-A_LENGUA-EXTRANJERA_FRANCES.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_LENGUA-EXTRANJERA_Frances",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Examen_Suplente2-B_LENGUA-EXTRANJERA_Frances.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_LENGUA-EXTRANJERA-FRANCES_Acceso",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Examen_Titular-A_LENGUA-EXTRANJERA-FRANCES_Acceso.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_LENGUA-EXTRANJERA-FRANCES_Admision",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Examen_Titular-A_LENGUA-EXTRANJERA-FRANCES_Admision.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_LENGUA-EXTRANJERA_Frances_Acceso",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Examen_Titular-B_LENGUA-EXTRANJERA_Frances_Acceso.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_LENGUA-EXTRANJERA_Frances_Admision",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2025/Examen_Titular-B_LENGUA-EXTRANJERA_Frances_Admision.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-2-Lengua-Extranjera-Frances-II",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2026/Criterios-Suplente-2-Lengua-Extranjera-Frances-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Acceso-Lengua-Extranjera-Frances-II",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2026/Criterios-Titular-Acceso-Lengua-Extranjera-Frances-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Acceso-Lengua-Extranjera-Frances_Ex",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2026/Criterios-Titular-Acceso-Lengua-Extranjera-Frances_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Admision-Lengua-Extranjera-Frances-II",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2026/Criterios-Titular-Admision-Lengua-Extranjera-Frances-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Admision-Lengua-Extranjera-Frances_Ex",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2026/Criterios-Titular-Admision-Lengua-Extranjera-Frances_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Lengua-Extranjera-Frances-II",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2026/Examen-Suplente-2-Lengua-Extranjera-Frances-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Lengua-Extranjera-Frances-II_Ex",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2026/Examen-Suplente-2-Lengua-Extranjera-Frances-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Acceso-Lengua-Extranjera-Frances-II",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2026/Examen-Titular-Acceso-Lengua-Extranjera-Frances-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Acceso-Lengua-Extranjera-Frances_Ex",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2026/Examen-Titular-Acceso-Lengua-Extranjera-Frances_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Admision-Lengua-Extranjera-Frances-II",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2026/Examen-Titular-Admision-Lengua-Extranjera-Frances-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Admision-Lengua-Extranjera-Frances_Ex",
+                  "ruta": "raw/pau/lengua-extranjera-frances-ii/2026/Examen-Titular-Admision-Lengua-Extranjera-Frances_Ex.pdf"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -50,44 +838,1084 @@
         {
           "id": "matematicas-ii",
           "nombre": "Matemáticas II",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/matematicas-ii/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Criterios_Reserva-A_MATEMATICAS-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Criterios_Reserva-B_MATEMATICAS-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Criterios_Suplente-A_MATEMATICAS-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Criterios_Suplente-B_MATEMATICAS-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Criterios_Titular-A_MATEMATICAS-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Criterios_Titular-B_MATEMATICAS-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Examen_Reserva-A_MATEMATICAS-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Examen_Reserva-B_MATEMATICAS-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Examen_Suplente-A_MATEMATICAS-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Examen_Suplente-B_MATEMATICAS-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Examen_Titular-A_MATEMATICAS-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_MATEMATICAS-II",
+                  "ruta": "raw/pau/matematicas-ii/2024/Examen_Titular-B_MATEMATICAS-II.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2025/Criterios_Suplente1-A_Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2025/Criterios_Suplente1-B_Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2025/Criterios_Suplente2-A_Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2025/Criterios_Suplente2-B_Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2025/Criterios_Titular-A_Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2025/Criterios_Titular-B_Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2025/Examen_Suplente1-A_Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2025/Examen_Suplente1-B_Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2025/Examen_Suplente2-A_Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2025/Examen_Suplente2-B_Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_Matematicas-II_Tabla",
+                  "ruta": "raw/pau/matematicas-ii/2025/Examen_Titular-A_Matematicas-II_Tabla.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_MatematicasII",
+                  "ruta": "raw/pau/matematicas-ii/2025/Examen_Titular-B_MatematicasII.pdf"
+                },
+                {
+                  "nombre": "Tabla_Normal_Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2025/Tabla_Normal_Matematicas-II.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1-Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2026/Criterios-Suplente-1-Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-1-Matematicas-II_Ex",
+                  "ruta": "raw/pau/matematicas-ii/2026/Criterios-Suplente-1-Matematicas-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2-Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2026/Criterios-Suplente-2-Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2026/Criterios-Titular-Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Matematicas-II_Ex",
+                  "ruta": "raw/pau/matematicas-ii/2026/Criterios-Titular-Matematicas-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2026/Examen-Suplente-1-Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Matematicas-II_Ex",
+                  "ruta": "raw/pau/matematicas-ii/2026/Examen-Suplente-1-Matematicas-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2026/Examen-Suplente-2-Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Matematicas-II_Ex",
+                  "ruta": "raw/pau/matematicas-ii/2026/Examen-Suplente-2-Matematicas-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Matematicas-II",
+                  "ruta": "raw/pau/matematicas-ii/2026/Examen-Titular-Matematicas-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Matematicas-II_Ex",
+                  "ruta": "raw/pau/matematicas-ii/2026/Examen-Titular-Matematicas-II_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "fisica",
           "nombre": "Física",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/fisica/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Criterios_Reserva-A_FISICA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Criterios_Reserva-B_FISICA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Criterios_Suplente-A_FISICA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Criterios_Suplente-B_FISICA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Criterios_Titular-A_FISICA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Criterios_Titular-B_FISICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Examen_Reserva-A_FISICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Examen_Reserva-B_FISICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Examen_Suplente-A_FISICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Examen_Suplente-B_FISICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Examen_Titular-A_FISICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_FISICA",
+                  "ruta": "raw/pau/fisica/2024/Examen_Titular-B_FISICA.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "CriteriosFisica_Suplete2",
+                  "ruta": "raw/pau/fisica/2025/CriteriosFisica_Suplete2.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-A_FISICA",
+                  "ruta": "raw/pau/fisica/2025/Criterios_Suplente1-A_FISICA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_Fisica",
+                  "ruta": "raw/pau/fisica/2025/Criterios_Suplente1-B_Fisica.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Fisica",
+                  "ruta": "raw/pau/fisica/2025/Criterios_Suplente2-B_Fisica.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_Fisica",
+                  "ruta": "raw/pau/fisica/2025/Criterios_Titular-A_Fisica.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Fisica",
+                  "ruta": "raw/pau/fisica/2025/Criterios_Titular-B_Fisica.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_FISICA",
+                  "ruta": "raw/pau/fisica/2025/Examen_Suplente1-A_FISICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_FISICA",
+                  "ruta": "raw/pau/fisica/2025/Examen_Suplente1-B_FISICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_FISICA",
+                  "ruta": "raw/pau/fisica/2025/Examen_Suplente2-A_FISICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Fisica",
+                  "ruta": "raw/pau/fisica/2025/Examen_Suplente2-B_Fisica.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_Fisica",
+                  "ruta": "raw/pau/fisica/2025/Examen_Titular-A_Fisica.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Fisica",
+                  "ruta": "raw/pau/fisica/2025/Examen_Titular-B_Fisica.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-2_Fisica",
+                  "ruta": "raw/pau/fisica/2026/Criterios-Suplente-2_Fisica.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Fisica",
+                  "ruta": "raw/pau/fisica/2026/Criterios-Titular-Fisica.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Fisica_Ex",
+                  "ruta": "raw/pau/fisica/2026/Criterios-Titular-Fisica_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2_Fisica",
+                  "ruta": "raw/pau/fisica/2026/Examen-Suplente-2_Fisica.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Fisica",
+                  "ruta": "raw/pau/fisica/2026/Examen-Titular-Fisica.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Fisica_Ex",
+                  "ruta": "raw/pau/fisica/2026/Examen-Titular-Fisica_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "quimica",
           "nombre": "Química",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/quimica/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente-A_QUIMICA",
+                  "ruta": "raw/pau/quimica/2024/Criterios_Suplente-A_QUIMICA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_QUIMICA",
+                  "ruta": "raw/pau/quimica/2024/Criterios_Titular-A_QUIMICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_QUIMICA",
+                  "ruta": "raw/pau/quimica/2024/Examen_Reserva-A_QUIMICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_QUIMICA",
+                  "ruta": "raw/pau/quimica/2024/Examen_Reserva-B_QUIMICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_QUIMICA",
+                  "ruta": "raw/pau/quimica/2024/Examen_Suplente-A_QUIMICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_QUIMICA",
+                  "ruta": "raw/pau/quimica/2024/Examen_Suplente-B_QUIMICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_QUIMICA",
+                  "ruta": "raw/pau/quimica/2024/Examen_Titular-A_QUIMICA.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_QUIMICA",
+                  "ruta": "raw/pau/quimica/2024/Examen_Titular-B_QUIMICA.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Criterios_Suplente1-A_Quimica.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Criterios_Suplente1-B_Quimica.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Criterios_Suplente2-A_Quimica.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Criterios_Suplente2-B_Quimica.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Criterios_Titular-A_Quimica.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Criterios_Titular-B_Quimica.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Examen_Suplente1-A_Quimica.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Examen_Suplente1-B_Quimica.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Examen_Suplente2-A_Quimica.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Examen_Suplente2-B_Quimica.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Examen_Titular-A_Quimica.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Quimica",
+                  "ruta": "raw/pau/quimica/2025/Examen_Titular-B_Quimica.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1-Quimica",
+                  "ruta": "raw/pau/quimica/2026/Criterios-Suplente-1-Quimica.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-1-Quimica_Ex",
+                  "ruta": "raw/pau/quimica/2026/Criterios-Suplente-1-Quimica_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2-Quimica",
+                  "ruta": "raw/pau/quimica/2026/Criterios-Suplente-2-Quimica.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Quimica_Ex",
+                  "ruta": "raw/pau/quimica/2026/Criterios-Titular-Quimica_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Quinica",
+                  "ruta": "raw/pau/quimica/2026/Criterios-Titular-Quinica.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Quimica",
+                  "ruta": "raw/pau/quimica/2026/Examen-Suplente-1-Quimica.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Quimica_Ex",
+                  "ruta": "raw/pau/quimica/2026/Examen-Suplente-1-Quimica_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Quimica",
+                  "ruta": "raw/pau/quimica/2026/Examen-Suplente-2-Quimica.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Quimica_Ex",
+                  "ruta": "raw/pau/quimica/2026/Examen-Suplente-2-Quimica_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Quimica_Ex",
+                  "ruta": "raw/pau/quimica/2026/Examen-Titular-Quimica_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Quinica",
+                  "ruta": "raw/pau/quimica/2026/Examen-Titular-Quinica.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "biologia",
           "nombre": "Biología",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/biologia/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Criterios_Reserva-A_BIOLOGIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Criterios_Reserva-B_BIOLOGIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Criterios_Suplente-A_BIOLOGIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Criterios_Suplente-B_BIOLOGIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Criterios_Titular-A_BIOLOGIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Criterios_Titular-B_BIOLOGIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Examen_Reserva-A_BIOLOGIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Examen_Reserva-B_BIOLOGIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Examen_Suplente-A_BIOLOGIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Examen_Suplente-B_BIOLOGIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Examen_Titular-A_BIOLOGIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_BIOLOGIA",
+                  "ruta": "raw/pau/biologia/2024/Examen_Titular-B_BIOLOGIA.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Criterios_Suplente1-A_Biologia.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Criterios_Suplente1-B_Biologia.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Criterios_Suplente2-B_Biologia.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Criterios_Titular-A_Biologia.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Criterios_Titular-B_Biologia.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular2-A_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Criterios_Titular2-A_Biologia.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Examen_Suplente1-A_Biologia.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Examen_Suplente1-B_Biologia.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Examen_Suplente2-B_Biologia.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Examen_Titular-A_Biologia.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Examen_Titular-B_Biologia.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular2-A_Biologia",
+                  "ruta": "raw/pau/biologia/2025/Examen_Titular2-A_Biologia.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1-Biologia",
+                  "ruta": "raw/pau/biologia/2026/Criterios-Suplente-1-Biologia.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-1-Biologia_Ex",
+                  "ruta": "raw/pau/biologia/2026/Criterios-Suplente-1-Biologia_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2-Biologia",
+                  "ruta": "raw/pau/biologia/2026/Criterios-Suplente-2-Biologia.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2-Biologia_Ex",
+                  "ruta": "raw/pau/biologia/2026/Criterios-Suplente-2-Biologia_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Biologia",
+                  "ruta": "raw/pau/biologia/2026/Criterios-Titular-Biologia.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Biologia_Ex",
+                  "ruta": "raw/pau/biologia/2026/Criterios-Titular-Biologia_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Biologia",
+                  "ruta": "raw/pau/biologia/2026/Examen-Suplente-1-Biologia.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Biologia_Ex",
+                  "ruta": "raw/pau/biologia/2026/Examen-Suplente-1-Biologia_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Biologia",
+                  "ruta": "raw/pau/biologia/2026/Examen-Suplente-2-Biologia.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Biologia_Ex",
+                  "ruta": "raw/pau/biologia/2026/Examen-Suplente-2-Biologia_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Biologia",
+                  "ruta": "raw/pau/biologia/2026/Examen-Titular-Biologia.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Biologia_Ex",
+                  "ruta": "raw/pau/biologia/2026/Examen-Titular-Biologia_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "dibujo-tecnico-ii",
           "nombre": "Dibujo Técnico II",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/dibujo-tecnico-ii/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Criterios_Reserva-A_DIBUJO-TECNICO-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Criterios_Reserva-B_DIBUJO-TECNICO-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Criterios_Suplente-A_DIBUJO-TECNICO-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Criterios_Suplente-B_DIBUJO-TECNICO-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Criterios_Titular-A_DIBUJO-TECNICO-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Criterios_Titular-B_DIBUJO-TECNICO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Examen_Reserva-A_DIBUJO-TECNICO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Examen_Reserva-B_DIBUJO-TECNICO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Examen_Suplente-A_DIBUJO-TECNICO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Examen_Suplente-B_DIBUJO-TECNICO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Examen_Titular-A_DIBUJO-TECNICO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_DIBUJO-TECNICO-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2024/Examen_Titular-B_DIBUJO-TECNICO-II.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Criterios_Suplente1-A_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Criterios_Suplente1-B_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Criterios_Suplente2-A_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Criterios_Suplente2-B_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Criterios_Titular-A_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Criterios_Titular-B_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente1-A_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Examen-Suplente1-A_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-A_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Examen-Titular-A_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Examen_Suplente1-B_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Examen_Suplente2-A_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Examen_Suplente2-B_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Dibujo_Tecnico_II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/Examen_Titular-B_Dibujo_Tecnico_II.pdf"
+                },
+                {
+                  "nombre": "IMPRESION-DE-LAS-PRUEBAS-DE-DIBUJO-TECNICO-II-DESDE-PDF",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2025/IMPRESION-DE-LAS-PRUEBAS-DE-DIBUJO-TECNICO-II-DESDE-PDF.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1-Dibujo-Tecnico-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2026/Criterios-Suplente-1-Dibujo-Tecnico-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-1-Dibujo-Tecnico-II_Ex",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2026/Criterios-Suplente-1-Dibujo-Tecnico-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2-Dibujo-Tecnico-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2026/Criterios-Suplente-2-Dibujo-Tecnico-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Dibujo-Tecnico-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2026/Criterios-Titular-Dibujo-Tecnico-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Dibujo-Tecnico-II_Ex",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2026/Criterios-Titular-Dibujo-Tecnico-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Dibujo-Tecnico-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2026/Examen-Suplente-1-Dibujo-Tecnico-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Dibujo-Tecnico-II_Ex",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2026/Examen-Suplente-1-Dibujo-Tecnico-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Dibujo-Tecnico-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2026/Examen-Suplente-2-Dibujo-Tecnico-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Dibujo-Tecnico-II_Ex",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2026/Examen-Suplente-2-Dibujo-Tecnico-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Dibujo-Tecnico-II",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2026/Examen-Titular-Dibujo-Tecnico-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Dibujo-Tecnico-II_Ex",
+                  "ruta": "raw/pau/dibujo-tecnico-ii/2026/Examen-Titular-Dibujo-Tecnico-II_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "tecnologia-e-ingenieria-ii",
           "nombre": "Tecnología e Ingeniería II",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/tecnologia-e-ingenieria-ii/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Criterios_Reserva-A_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Criterios_Reserva-B_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Criterios_Suplente-A_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Criterios_Suplente-B_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Criterios_Titular-A_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Criterios_Titular-B_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Examen_Reserva-A_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Examen_Reserva-B_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Examen_Suplente-A_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Examen_Suplente-B_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Examen_Titular-A_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_TECNOLOGIA-E-INGENIERIA-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2024/Examen_Titular-B_TECNOLOGIA-E-INGENIERIA-II.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Criterios_Suplente1-A_TecnologiaIngenieriaII.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Criterios_Suplente1-B_TecnologiaIngenieriaII.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Criterios_Suplente2-A_TecnologiaIngenieriaII.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Criterios_Suplente2-B_TecnologiaIngenieriaII.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Criterios_Titular-A_TecnologiaIngenieriaII.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Criterios_Titular-B_TecnologiaIngenieriaII.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Examen_Suplente1-A_TecnologiaIngenieriaII.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Examen_Suplente1-B_TecnologiaIngenieriaII.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Examen_Suplente2-A_TecnologiaIngenieriaII.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Examen_Suplente2-B_TecnologiaIngenieriaII.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Examen_Titular-A_TecnologiaIngenieriaII.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_TecnologiaIngenieriaII",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2025/Examen_Titular-B_TecnologiaIngenieriaII.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1-Tecnologia-e-Ingenieria-II_Ex",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2026/Criterios-Suplente-1-Tecnologia-e-Ingenieria-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2-Tecnologia-e-Ingenieria-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2026/Criterios-Suplente-2-Tecnologia-e-Ingenieria-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Tecnologia-e-Ingenieria-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2026/Criterios-Titular-Tecnologia-e-Ingenieria-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Tecnologia-e-Ingenieria-II_Ex",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2026/Criterios-Titular-Tecnologia-e-Ingenieria-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Tecnologia-e-Ingenieria-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2026/Examen-Suplente-1-Tecnologia-e-Ingenieria-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Tecnologia-e-Ingenieria-II_Ex",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2026/Examen-Suplente-1-Tecnologia-e-Ingenieria-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Tecnologia-e-Ingenieria-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2026/Examen-Suplente-2-Tecnologia-e-Ingenieria-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Tecnologia-e-Ingenieria-II",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2026/Examen-Titular-Tecnologia-e-Ingenieria-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Tecnologia-e-Ingenieria-II_Ex",
+                  "ruta": "raw/pau/tecnologia-e-ingenieria-ii/2026/Examen-Titular-Tecnologia-e-Ingenieria-II_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "geologia-y-ciencias-ambientales",
           "nombre": "Geología y Ciencias Ambientales",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/geologia-y-ciencias-ambientales/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Criterios_Reserva-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Criterios_Reserva-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Criterios_Suplente-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Criterios_Suplente-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Criterios_Titular-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Criterios_Titular-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Examen_Reserva-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Examen_Reserva-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Examen_Suplente-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Examen_Suplente-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Examen_Titular-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2024/Examen_Titular-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "CRITERIOS_Suplente1-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/CRITERIOS_Suplente1-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "CRITERIOS_Suplente1-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/CRITERIOS_Suplente1-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "CRITERIOS_Suplente2-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/CRITERIOS_Suplente2-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "CRITERIOS_Suplente2-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/CRITERIOS_Suplente2-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "CRITERIOS_Titular-A_-GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/CRITERIOS_Titular-A_-GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "CRITERIOS_Titular-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/CRITERIOS_Titular-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "EXAMEN_Suplente1-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/EXAMEN_Suplente1-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "EXAMEN_Suplente2-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/EXAMEN_Suplente2-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "EXAMEN_Suplente2-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/EXAMEN_Suplente2-B_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "EXAMEN_Titular-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/EXAMEN_Titular-A_GEOLOGIA-Y-CIENCIAS-AMBIENTALES.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_Geologia-y-Ciencias-Ambientales",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/Examen_Suplente1-A_Geologia-y-Ciencias-Ambientales.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Geologia-y-Ciencias-Ambientales",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2025/Examen_Titular-B_Geologia-y-Ciencias-Ambientales.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1-Geologia-y-Ciencias-Ambientales",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2026/Criterios-Suplente-1-Geologia-y-Ciencias-Ambientales.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Geologia-y-Ciencias-Ambientales",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2026/Criterios-Titular-Geologia-y-Ciencias-Ambientales.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Geologia-y-Ciencias-Ambientales_Ex",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2026/Criterios-Titular-Geologia-y-Ciencias-Ambientales_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Geologia-y-Ciencias-Ambientales",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2026/Examen-Suplente-1-Geologia-y-Ciencias-Ambientales.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Geologia-y-Ciencias-Ambientales",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2026/Examen-Titular-Geologia-y-Ciencias-Ambientales.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Geologia-y-Ciencias-Ambientales_Ex",
+                  "ruta": "raw/pau/geologia-y-ciencias-ambientales/2026/Examen-Titular-Geologia-y-Ciencias-Ambientales_Ex.pdf"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -98,38 +1926,970 @@
         {
           "id": "matematicas-aplicadas-a-las-cc-sociales-ii",
           "nombre": "Matemáticas Aplicadas a las CC. Sociales II",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "._Examen-Matematicas-Aplicadas-Ciencias-Sociales",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/._Examen-Matematicas-Aplicadas-Ciencias-Sociales.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-A_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Criterios_Reserva-A_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Criterios_Reserva-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Criterios_Suplente-A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Criterios_Suplente-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Criterios_Titular-A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Criterios_Titular-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Examen_Reserva-A_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Examen_Reserva-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Examen_Suplente-A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Examen_Suplente-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Examen_Titular-A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Examen_Titular-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                },
+                {
+                  "nombre": "Tabla-Normal_Reserva-A_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Tabla-Normal_Reserva-A_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                },
+                {
+                  "nombre": "Tabla-Normal_Reserva-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Tabla-Normal_Reserva-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                },
+                {
+                  "nombre": "Tabla-Normal_Suplente-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Tabla-Normal_Suplente-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                },
+                {
+                  "nombre": "Tabla-Normal_Suplente_A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Tabla-Normal_Suplente_A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II.pdf"
+                },
+                {
+                  "nombre": "Tabla-Normal_Titular-A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Tabla-Normal_Titular-A_MATEMATICAS-APLICADAS-A-LAS-CCSS-II.pdf"
+                },
+                {
+                  "nombre": "Tabla-Normal_Titular-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2024/Tabla-Normal_Titular-B_MATEMATICAS-APLICADAS-A-LAS-CC.SS.-II.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterio_Suplente2-A_Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Criterio_Suplente2-A_Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-A_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Criterios_Suplente1-A_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Criterios_Suplente1-B_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Criterios_Suplente2-B_Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Criterios_Titular-A_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Criterios_Titular-B_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Examen_Suplente1-A_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Examen_Suplente1-B_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Examen_Suplente2-A_Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Examen_Suplente2-B_Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Examen_Titular-A_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Examen_Titular-B_-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Tablas-Normal",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2025/Tablas-Normal.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2026/Criterios-Suplente-1-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-1-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II_Ex",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2026/Criterios-Suplente-1-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2026/Criterios-Suplente-2-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2026/Criterios-Titular-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II_Ex",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2026/Criterios-Titular-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2026/Examen-Suplente-1-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II_Ex",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2026/Examen-Suplente-1-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2026/Examen-Suplente-2-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II_Ex",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2026/Examen-Suplente-2-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2026/Examen-Titular-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II_Ex",
+                  "ruta": "raw/pau/matematicas-aplicadas-a-las-cc-sociales-ii/2026/Examen-Titular-Matematicas-Aplicadas-a-las-Ciencias-Sociales-II_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "empresa-y-diseno-de-modelos-de-negocio",
           "nombre": "Empresa y Diseño de Modelos de Negocio",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Criterios_Reserva-A_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Criterios_Reserva-B_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Criterios_Suplente-A_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Criterios_Suplente-B_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Criterios_Titular-A_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Criterios_Titular-B_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Examen_Reserva-A_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Examen_Reserva-B_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Examen_Suplente-A_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Examen_Suplente-B_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Examen_Titular-A_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_EMPRESA-Y-MODELOS-DE-NEGOCIO",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2024/Examen_Titular-B_EMPRESA-Y-MODELOS-DE-NEGOCIO.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Criterios_Suplente1-A_EmpresayDisenodeModelosdeNegocio.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Criterios_Suplente1-B_EmpresayDisenodeModelosdeNegocio.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Criterios_Suplente2-A_EmpresayDisenodeModelosdeNegocio.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Criterios_Suplente2-B_EmpresayDisenodeModelosdeNegocio.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Criterios_Titular-A_EmpresayDisenodeModelosdeNegocio.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Criterios_Titular-B_EmpresayDisenodeModelosdeNegocio.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Examen_Suplente1-A_EmpresayDisenodeModelosdeNegocio.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Examen_Suplente1-B_EmpresayDisenodeModelosdeNegocio.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Examen_Suplente2-A_EmpresayDisenodeModelosdeNegocio.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Examen_Suplente2-B_EmpresayDisenodeModelosdeNegocio.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Examen_Titular-A_EmpresayDisenodeModelosdeNegocio.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_EmpresayDisenodeModelosdeNegocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2025/Examen_Titular-B_EmpresayDisenodeModelosdeNegocio.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1_Empresa-y-Diseno-de-Modelos-de-Negocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2026/Criterios-Suplente-1_Empresa-y-Diseno-de-Modelos-de-Negocio.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-1_Empresa-y-Diseno-de-Modelos-de-Negocio_Ex",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2026/Criterios-Suplente-1_Empresa-y-Diseno-de-Modelos-de-Negocio_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2_Empresa-y-Diseno-de-Modelos-de-Negocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2026/Criterios-Suplente-2_Empresa-y-Diseno-de-Modelos-de-Negocio.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Empresa-y-Diseno-de-Modelos-de-Negocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2026/Criterios-Titular-Empresa-y-Diseno-de-Modelos-de-Negocio.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Empresa-y-Diseno-de-Modelos-de-Negocio_Ex",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2026/Criterios-Titular-Empresa-y-Diseno-de-Modelos-de-Negocio_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1_Empresa-y-Diseno-de-Modelos-de-Negocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2026/Examen-Suplente-1_Empresa-y-Diseno-de-Modelos-de-Negocio.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1_Empresa-y-Diseno-de-Modelos-de-Negocio_Ex",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2026/Examen-Suplente-1_Empresa-y-Diseno-de-Modelos-de-Negocio_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2_Empresa-y-Diseno-de-Modelos-de-Negocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2026/Examen-Suplente-2_Empresa-y-Diseno-de-Modelos-de-Negocio.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2_Empresa-y-Diseno-de-Modelos-de-Negocio_Ex",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2026/Examen-Suplente-2_Empresa-y-Diseno-de-Modelos-de-Negocio_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Empresa-y-Diseno-de-Modelos-de-Negocio",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2026/Examen-Titular-Empresa-y-Diseno-de-Modelos-de-Negocio.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Empresa-y-Diseno-de-Modelos-de-Negocio_Ex",
+                  "ruta": "raw/pau/empresa-y-diseno-de-modelos-de-negocio/2026/Examen-Titular-Empresa-y-Diseno-de-Modelos-de-Negocio_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "geografia",
           "nombre": "Geografía",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/geografia/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Criterios_Reserva-A_GEOGRAFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Criterios_Reserva-B_GEOGRAFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Criterios_Suplente-A_GEOGRAFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Criterios_Suplente-B_GEOGRAFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Criterios_Titular-A_GEOGRAFIA.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Criterios_Titular-B_GEOGRAFIA.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-A_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Examen-Titular-A_GEOGRAFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Examen_Reserva-A_GEOGRAFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Examen_Reserva-B_GEOGRAFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Examen_Suplente-A_GEOGRAFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Examen_Suplente-B_GEOGRAFIA.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_GEOGRAFIA",
+                  "ruta": "raw/pau/geografia/2024/Examen_Titular-B_GEOGRAFIA.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Criterios_Suplente1-A_Geografia.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Criterios_Suplente1-B_Geografia.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Criterios_Suplente2-A_Geografia.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Criterios_Suplente2-B_Geografia.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Criterios_Titular-A_Geografia.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Criterios_Titular-B_Geografia.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Examen_Suplente1-A_Geografia.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Examen_Suplente1-B_Geografia.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Examen_Suplente2-A_Geografia.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Examen_Suplente2-B_Geografia.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Examen_Titular-A_Geografia.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Geografia",
+                  "ruta": "raw/pau/geografia/2025/Examen_Titular-B_Geografia.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1-Geografia",
+                  "ruta": "raw/pau/geografia/2026/Criterios-Suplente-1-Geografia.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2-Geografia",
+                  "ruta": "raw/pau/geografia/2026/Criterios-Suplente-2-Geografia.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Geografia",
+                  "ruta": "raw/pau/geografia/2026/Criterios-Titular-Geografia.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Geografia_Ex",
+                  "ruta": "raw/pau/geografia/2026/Criterios-Titular-Geografia_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Geografia",
+                  "ruta": "raw/pau/geografia/2026/Examen-Suplente-1-Geografia.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Geografia",
+                  "ruta": "raw/pau/geografia/2026/Examen-Suplente-2-Geografia.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Geografia_Ex",
+                  "ruta": "raw/pau/geografia/2026/Examen-Suplente-2-Geografia_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Geografia",
+                  "ruta": "raw/pau/geografia/2026/Examen-Titular-Geografia.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Geografia_Ex",
+                  "ruta": "raw/pau/geografia/2026/Examen-Titular-Geografia_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "historia-del-arte",
           "nombre": "Historia del Arte",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/historia-del-arte/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_HISTORIA-DEL-ARTE",
+                  "ruta": "raw/pau/historia-del-arte/2024/Criterios_Reserva-A_HISTORIA-DEL-ARTE.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_HISTORIA-DEL-ARTE",
+                  "ruta": "raw/pau/historia-del-arte/2024/Criterios_Reserva-B_HISTORIA-DEL-ARTE.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_HISTORIA-DEL-ARTE",
+                  "ruta": "raw/pau/historia-del-arte/2024/Criterios_Suplente-B_HISTORIA-DEL-ARTE.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_HISTORIA-DEL-ARTE",
+                  "ruta": "raw/pau/historia-del-arte/2024/Criterios_Titular-A_HISTORIA-DEL-ARTE.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_HISTORIA-DEL-ARTE",
+                  "ruta": "raw/pau/historia-del-arte/2024/Criterios_Titular-B_HISTORIA-DEL-ARTE.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_HISTORIA-DEL-ARTE",
+                  "ruta": "raw/pau/historia-del-arte/2024/Examen_Reserva-A_HISTORIA-DEL-ARTE.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_HISTORIA-DEL-ARTE",
+                  "ruta": "raw/pau/historia-del-arte/2024/Examen_Reserva-B_HISTORIA-DEL-ARTE.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_HISTORIA-DEL-ARTE",
+                  "ruta": "raw/pau/historia-del-arte/2024/Examen_Suplente-B_HISTORIA-DEL-ARTE.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_HISTORIA-DEL-ARTE",
+                  "ruta": "raw/pau/historia-del-arte/2024/Examen_Titular-A_HISTORIA-DEL-ARTE.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_HISTORIA-DEL-ARTE",
+                  "ruta": "raw/pau/historia-del-arte/2024/Examen_Titular-B_HISTORIA-DEL-ARTE.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_HistoriadelArte",
+                  "ruta": "raw/pau/historia-del-arte/2025/Criterios_Suplente1-A_HistoriadelArte.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_HistoriadelArte",
+                  "ruta": "raw/pau/historia-del-arte/2025/Criterios_Suplente1-B_HistoriadelArte.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_HistoriadelArte",
+                  "ruta": "raw/pau/historia-del-arte/2025/Criterios_Suplente2-A_HistoriadelArte.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_HistoriadelArte",
+                  "ruta": "raw/pau/historia-del-arte/2025/Criterios_Suplente2-B_HistoriadelArte.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_HistoriadelArte",
+                  "ruta": "raw/pau/historia-del-arte/2025/Criterios_Titular-A_HistoriadelArte.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_HistoriadelArte",
+                  "ruta": "raw/pau/historia-del-arte/2025/Criterios_Titular-B_HistoriadelArte.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_HistoriadelArte",
+                  "ruta": "raw/pau/historia-del-arte/2025/Examen_Suplente1-A_HistoriadelArte.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_HistoriadelArte",
+                  "ruta": "raw/pau/historia-del-arte/2025/Examen_Suplente1-B_HistoriadelArte.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_HistoriadelArte",
+                  "ruta": "raw/pau/historia-del-arte/2025/Examen_Suplente2-A_HistoriadelArte.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_HistoriadelArteD",
+                  "ruta": "raw/pau/historia-del-arte/2025/Examen_Suplente2-B_HistoriadelArteD.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_HistoriadelArte",
+                  "ruta": "raw/pau/historia-del-arte/2025/Examen_Titular-A_HistoriadelArte.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_HistoriadelArte",
+                  "ruta": "raw/pau/historia-del-arte/2025/Examen_Titular-B_HistoriadelArte.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-2-Historia-del-Arte",
+                  "ruta": "raw/pau/historia-del-arte/2026/Criterios-Suplente-2-Historia-del-Arte.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Historia-del-Arte",
+                  "ruta": "raw/pau/historia-del-arte/2026/Criterios-Titular-Historia-del-Arte.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Historia-del-Arte_Ex",
+                  "ruta": "raw/pau/historia-del-arte/2026/Criterios-Titular-Historia-del-Arte_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Historia-del-Arte",
+                  "ruta": "raw/pau/historia-del-arte/2026/Examen-Suplente-2-Historia-del-Arte.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Historia-del-Arte",
+                  "ruta": "raw/pau/historia-del-arte/2026/Examen-Titular-Historia-del-Arte.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Historia-del-Arte_Ex",
+                  "ruta": "raw/pau/historia-del-arte/2026/Examen-Titular-Historia-del-Arte_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "latin-ii",
           "nombre": "Latín II",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/latin-ii/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Reserva-A_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Criterios_Reserva-A_LATIN-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Criterios_Reserva-B_LATIN-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Criterios_Suplente-A_LATIN-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Criterios_Suplente-B_LATIN-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Criterios_Titular-A_LATIN-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Criterios_Titular-B_LATIN-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Examen_Reserva-A_LATIN-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Examen_Reserva-B_LATIN-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Examen_Suplente-A_LATIN-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Examen_Suplente-B_LATIN-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Examen_Titular-A_LATIN-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_LATIN-II",
+                  "ruta": "raw/pau/latin-ii/2024/Examen_Titular-B_LATIN-II.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Criterios_Suplente1-A_Latin-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Criterios_Suplente1-B_Latin-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Criterios_Suplente2-A_Latin-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Criterios_Suplente2-B_Latin-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Criterios_Titular-A_Latin-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Criterios_Titular-B_Latin-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Examen_Suplente1-A_Latin-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Examen_Suplente1-B_Latin-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Examen_Suplente2-A_Latin-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Examen_Suplente2-B_Latin-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Examen_Titular-A_Latin-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Latin-II",
+                  "ruta": "raw/pau/latin-ii/2025/Examen_Titular-B_Latin-II.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1-Latin-II",
+                  "ruta": "raw/pau/latin-ii/2026/Criterios-Suplente-1-Latin-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-1-Latin-II_Ex",
+                  "ruta": "raw/pau/latin-ii/2026/Criterios-Suplente-1-Latin-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2-Latin-II",
+                  "ruta": "raw/pau/latin-ii/2026/Criterios-Suplente-2-Latin-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Latin-II",
+                  "ruta": "raw/pau/latin-ii/2026/Criterios-Titular-Latin-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Latin-II_Ex",
+                  "ruta": "raw/pau/latin-ii/2026/Criterios-Titular-Latin-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Latin-II",
+                  "ruta": "raw/pau/latin-ii/2026/Examen-Suplente-1-Latin-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Latin-II_Ex",
+                  "ruta": "raw/pau/latin-ii/2026/Examen-Suplente-1-Latin-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Latin-II",
+                  "ruta": "raw/pau/latin-ii/2026/Examen-Suplente-2-Latin-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Latin-II_Ex",
+                  "ruta": "raw/pau/latin-ii/2026/Examen-Suplente-2-Latin-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Latin-II",
+                  "ruta": "raw/pau/latin-ii/2026/Examen-Titular-Latin-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Latin-II_Ex",
+                  "ruta": "raw/pau/latin-ii/2026/Examen-Titular-Latin-II_Ex.pdf"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "griego-ii",
           "nombre": "Griego II",
-          "orientaciones": null,
-          "examenes": []
+          "orientaciones": "raw/pau/griego-ii/orientaciones-2026-2027.pdf",
+          "examenes": [
+            {
+              "año": "2024",
+              "archivos": [
+                {
+                  "nombre": "._EXAMEN-GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/._EXAMEN-GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-A_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Criterios_Reserva-A_GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Reserva-B_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Criterios_Reserva-B_GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-A_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Criterios_Suplente-A_GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente-B_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Criterios_Suplente-B_GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Criterios_Titular-A_GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Criterios_Titular-B_GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-A_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Examen_Reserva-A_GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Reserva-B_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Examen_Reserva-B_GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-A_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Examen_Suplente-A_GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente-B_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Examen_Suplente-B_GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Examen_Titular-A_GRIEGO-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_GRIEGO-II",
+                  "ruta": "raw/pau/griego-ii/2024/Examen_Titular-B_GRIEGO-II.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2025",
+              "archivos": [
+                {
+                  "nombre": "Criterios_Suplente1-A_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Criterios_Suplente1-A_Griego-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente1-B_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Criterios_Suplente1-B_Griego-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-A_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Criterios_Suplente2-A_Griego-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Suplente2-B_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Criterios_Suplente2-B_Griego-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-A_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Criterios_Titular-A_Griego-II.pdf"
+                },
+                {
+                  "nombre": "Criterios_Titular-B_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Criterios_Titular-B_Griego-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-A_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Examen_Suplente1-A_Griego-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente1-B_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Examen_Suplente1-B_Griego-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-A_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Examen_Suplente2-A_Griego-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Suplente2-B_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Examen_Suplente2-B_Griego-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-A_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Examen_Titular-A_Griego-II.pdf"
+                },
+                {
+                  "nombre": "Examen_Titular-B_Griego-II",
+                  "ruta": "raw/pau/griego-ii/2025/Examen_Titular-B_Griego-II.pdf"
+                }
+              ]
+            },
+            {
+              "año": "2026",
+              "archivos": [
+                {
+                  "nombre": "Criterios-Suplente-1-Griego-II",
+                  "ruta": "raw/pau/griego-ii/2026/Criterios-Suplente-1-Griego-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-1-Griego-II_Ex",
+                  "ruta": "raw/pau/griego-ii/2026/Criterios-Suplente-1-Griego-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Criterios-Suplente-2-Griego-II",
+                  "ruta": "raw/pau/griego-ii/2026/Criterios-Suplente-2-Griego-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Griego-II",
+                  "ruta": "raw/pau/griego-ii/2026/Criterios-Titular-Griego-II.pdf"
+                },
+                {
+                  "nombre": "Criterios-Titular-Griego-II_Ex",
+                  "ruta": "raw/pau/griego-ii/2026/Criterios-Titular-Griego-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Griego-II",
+                  "ruta": "raw/pau/griego-ii/2026/Examen-Suplente-1-Griego-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-1-Griego-II_Ex",
+                  "ruta": "raw/pau/griego-ii/2026/Examen-Suplente-1-Griego-II_Ex.pdf"
+                },
+                {
+                  "nombre": "Examen-Suplente-2-Griego-II",
+                  "ruta": "raw/pau/griego-ii/2026/Examen-Suplente-2-Griego-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Griego-II",
+                  "ruta": "raw/pau/griego-ii/2026/Examen-Titular-Griego-II.pdf"
+                },
+                {
+                  "nombre": "Examen-Titular-Griego-II_Ex",
+                  "ruta": "raw/pau/griego-ii/2026/Examen-Titular-Griego-II_Ex.pdf"
+                }
+              ]
+            }
+          ]
         }
       ]
     }

@@ -89,7 +89,7 @@ async function descargar(url, fichero) {
   const r = await pedir(new URL(url, BASE));
   await mkdir(path.dirname(fichero), { recursive: true });
   await writeFile(fichero, Buffer.from(await r.arrayBuffer()));
-  await pausa(1500); // no saturar la web
+  await pausa(4000); // no saturar la web: la vez anterior nos bloquearon
   return true;
 }
 

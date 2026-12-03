@@ -18,3 +18,9 @@ fecha_actualizacion: 2026-12-03
 - Fuentes: [[his-orientaciones-2026-2027]], [[len-orientaciones-2026-2027]], [[pau-tabla-junta]], [[pau-catalogo]] y [[matesenaccion-conceptos]].
 - Lint: 62 páginas, 0 errores, avisos de densidad de enlaces en los temas.
 - No se ha podido descargar nada nuevo: la web de la Junta no responde.
+
+## 2026-12-03 · Fase 2, fuentes oficiales (segunda parte)
+- Descargadas (desde otra red: la anterior estaba bloqueada) las orientaciones 2026-2027 de las 16 asignaturas que faltaban y los exámenes de 2024-2026 de las 18.
+- Creadas 16 páginas de asignatura y 138 temas esqueleto, repartidos entre 4 subagentes que leyeron cada documento entero.
+- Creadas 73 páginas de fuente (orientaciones y exámenes por año), con las erratas encontradas.
+- Lint: 286 páginas, 2623 enlaces, 0 errores, 143 avisos.

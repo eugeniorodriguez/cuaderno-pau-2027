@@ -25,7 +25,7 @@ De 1875 a 1902 el turno funciona: los conservadores consolidan el régimen y los
 Tema completo (modelo oficial 2026-27, itinerario B). Diferéncialo bien de [[his-t12-restauracion-sistema-canovista]]: aquel explica **cómo funciona** el sistema; este, **qué hizo cada gobierno**.
 
 ## Ejercicios
-Pendientes: llegarán con los exámenes PAU de 2024, 2025 y 2026.
+Pendientes: llegarán con los exámenes de [[his-pau-2024]], [[his-pau-2025]] y [[his-pau-2026]].
 
 ## Dudas abiertas
 - Explicación redactada con Claude a partir de las orientaciones oficiales: falta que la revise alguien que sepa de la materia.

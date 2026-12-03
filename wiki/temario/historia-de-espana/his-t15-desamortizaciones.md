@@ -30,10 +30,10 @@ Que el Estado **expropie** bienes «amortizados» (que no se podían vender: de 
 El Estado expropia tierras de la Iglesia y los ayuntamientos y las subasta; cambian de dueño, pero no se reparten.
 
 ## Cómo cae en la PAU
-Pendiente de verificar con los exámenes de 2024-2026 (aún no descargados).
+Pendiente de verificar con los exámenes de [[his-pau-2024]], [[his-pau-2025]] y [[his-pau-2026]].
 
 ## Ejercicios
-Pendientes: llegarán con los exámenes PAU de 2024, 2025 y 2026.
+Pendientes: llegarán con los exámenes de [[his-pau-2024]], [[his-pau-2025]] y [[his-pau-2026]].
 
 ## Dudas abiertas
 - Explicación redactada con Claude a partir de las orientaciones oficiales: falta que la revise alguien que sepa de la materia.

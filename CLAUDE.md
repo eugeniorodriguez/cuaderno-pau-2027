@@ -53,7 +53,7 @@ app/                 la web: React 18 + Vite (más adelante Firebase, PWA y el b
 
 ## Fases (PROMPT.md §8)
 1. Esqueleto ✔
-2. Fuentes oficiales y una página por asignatura ← **aquí** (Historia y Lengua hechas; el resto espera a la web de la Junta)
+2. Fuentes oficiales y una página por asignatura ← **aquí** (18 asignaturas, 190 temas; pendiente de validar)
 3. Firebase + Auth + reglas + PWA
 4. Bot con NVIDIA (middleware local + Cloudflare Worker)
 5. Primer tema real

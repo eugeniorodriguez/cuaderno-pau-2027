@@ -7,16 +7,18 @@ fecha_actualizacion: 2026-12-03
 ---
 # En qué punto estamos
 
-**Fase actual:** 2 · Fuentes oficiales (a medias: la web de la Junta no responde).
+**Fase actual:** 2 · Fuentes oficiales (terminada, pendiente de validar).
 
 ## Hecho
-- Fase 1 validada: estructura de carpetas y app React en modo local.
-- [[historia-de-espana]] (29 temas) y [[lengua-castellana-y-literatura-ii]] (23 temas), migradas de la wiki anterior al formato de temario. Todos los temas están en **borrador**: los redactó Claude a partir de [[his-orientaciones-2026-2027]] y [[len-orientaciones-2026-2027]] y falta que los revise alguien que sepa de la materia.
-- Páginas de fuente para todo lo que hay en `raw/` y lint sin errores.
+- Descargadas de la web de la Junta las orientaciones 2026-2027 de las 18 asignaturas y sus exámenes de 2024, 2025 y 2026 (618 PDF de exámenes y criterios). Ver [[pau-tabla-junta]] y [[pau-catalogo]].
+- Una página por asignatura (cómo es el examen y temario PAU) y **190 temas**: [[historia-de-espana]] y [[lengua-castellana-y-literatura-ii]] en **borrador**; las otras 16, en **esqueleto** con los saberes oficiales copiados del documento.
+- 75 páginas de fuente, con las erratas y lagunas que hemos encontrado en cada documento.
+- Lint: 286 páginas, 0 errores.
 
 ## Pendiente
-- **Descargar el resto de orientaciones y los exámenes 2024-2026.** juntadeandalucia.es y su espejo distritounicoandaluz.es cortan la conexión desde este ordenador (probablemente bloquearon la IP tras el scraping). Hay que probar desde otra red o bajarlos a mano a `raw/inbox/`.
-- Avisos del lint: los temas tienen 3-5 enlaces (piden 8) y pocos entrantes. Se resuelve en la fase 5, con las páginas de conceptos.
+- Avisos del lint (enlaces entrantes y densidad): se resuelven en la fase 5, con las páginas de conceptos.
+- Latín y Griego remiten a material de la web de sus Ponencias que no está en `raw/` (antologías y corpus): hay que traerlo.
+- Varios repartos los decidió Claude porque el documento no los fija (están en «Dudas abiertas» de cada tema): las estructuras del Use of English, la tabla C.2 de Latín, el glosario de Geografía y qué pregunta cubre cada bloque en Química.
 
 ## Por decidir
 - Asignatura del directo del 18 de diciembre (en las diapositivas pone Biología).
