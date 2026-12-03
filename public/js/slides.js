@@ -136,10 +136,10 @@ export const SLIDES = [
     titulo: "¿Qué asignatura construimos ahora en directo?",
     encuesta: {
       id: "asignatura-directo",
-      opciones: ["Historia de España", "Biología", "Química", "Física", "Lengua Castellana y Literatura II", "Historia de la Filosofía"],
+      opciones: ["Biología", "Química", "Física", "Historia de la Filosofía", "Geografía", "Historia del Arte"],
     },
     pasos: 1,
-    nota: "La más votada es la que construyes en directo en el bloque siguiente.",
+    nota: "La más votada es la que construyes en directo en el bloque siguiente. Historia de España y Lengua II no están en la encuesta porque ya están construidas: enséñalas como ejemplo de cómo quedará.",
   },
   {
     tipo: "seccion",
