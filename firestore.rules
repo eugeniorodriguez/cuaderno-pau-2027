@@ -1,0 +1,54 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+
+    function dentro() { return request.auth != null; }
+    function esAdmin() {
+      return dentro() && exists(/databases/$(db)/documents/admins/$(request.auth.uid));
+    }
+    function soloCampos(campos) { return request.resource.data.keys().hasOnly(campos); }
+
+    // Quién es admin: se da de alta a mano en la consola de Firebase.
+    match /admins/{uid} {
+      allow read: if dentro() && request.auth.uid == uid;
+      allow write: if false;
+    }
+
+    // Diapositiva actual, paso dentro de ella y "recargar móviles". Solo lo cambia el presentador.
+    match /estado/{doc} {
+      allow read: if true;
+      allow write: if esAdmin();
+    }
+
+    // Encuestas: un voto por móvil (el ID del documento es el uid). Se puede cambiar de opción.
+    match /encuestas/{encuesta}/votos/{uid} {
+      allow read: if dentro();
+      allow create, update: if dentro() && request.auth.uid == uid
+        && soloCampos(['opcion', 't'])
+        && request.resource.data.opcion is int
+        && request.resource.data.opcion >= 0 && request.resource.data.opcion < 8;
+      allow delete: if esAdmin();
+    }
+
+    // Juego del prompt corrector: cada alumno envía un prompt; solo el admin pone la nota.
+    match /prompts/{uid} {
+      allow read: if dentro() && (request.auth.uid == uid || esAdmin() || resource.data.publico == true);
+      allow create, update: if dentro() && request.auth.uid == uid
+        && soloCampos(['texto', 'enviado', 'estado', 'intentos'])
+        && request.resource.data.texto is string
+        && request.resource.data.texto.size() > 0 && request.resource.data.texto.size() <= 800
+        && request.resource.data.estado == 'pendiente'
+        && request.resource.data.intentos is int && request.resource.data.intentos <= 3;
+      allow update: if esAdmin();
+      allow delete: if esAdmin();
+    }
+
+    // Ranking público del juego (lo escribe el panel de admin, sin textos de alumnos sin aprobar).
+    match /ranking/{doc} {
+      allow read: if true;
+      allow write: if esAdmin();
+    }
+
+    // ↓↓↓ Aquí se añaden las reglas de los módulos que construimos en directo ↓↓↓
+  }
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alguadaíra 2026 · Admin</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <main class="admin">
+    <h1>Panel del presentador</h1>
+    <div id="sesion" class="tarjeta"></div>
+    <div id="panel" hidden>
+      <div class="tarjeta">
+        <div class="control">
+          <button class="secundario" id="atras">← Atrás</button>
+          <button id="alante">Adelante →</button>
+          <select id="saltar" style="width:auto"></select>
+          <button class="secundario" id="recargar">Recargar móviles</button>
+          <a href="/presentar" target="_blank" class="chip">Abrir proyector ↗</a>
+        </div>
+        <h2 id="titulo" style="margin:16px 0 8px"></h2>
+        <div class="notas" id="notas"></div>
+      </div>
+
+      <div class="tarjeta">
+        <h2>Juego del prompt corrector</h2>
+        <div class="fila">
+          <input id="clave" type="password" placeholder="Clave de la API de Claude (solo se guarda en esta pestaña)">
+          <label class="fila" style="white-space:nowrap"><input type="checkbox" id="auto" style="width:auto"> Corregir automáticamente</label>
+          <button id="corregir">Corregir pendientes</button>
+        </div>
+        <p class="suave" id="estadoJuego"></p>
+        <table><thead><tr><th>Código</th><th>Prompt</th><th>Nota</th><th>Comentario</th></tr></thead><tbody id="prompts"></tbody></table>
+      </div>
+
+      <div id="modulos"></div>
+
+      <div class="tarjeta">
+        <h2>Ensayo</h2>
+        <p class="suave">Borra los votos de las encuestas y los prompts del juego, para empezar la charla de cero.</p>
+        <button class="secundario" id="borrar">Borrar datos del ensayo</button>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
