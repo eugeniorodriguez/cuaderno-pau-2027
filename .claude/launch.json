@@ -1,7 +1,34 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "cuaderno", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "app", "run", "dev"], "port": 5174 },
-    { "name": "cuaderno-pwa", "runtimeExecutable": "sh", "runtimeArgs": ["-c", "npm --prefix app run build && npm --prefix app run preview -- --port 4174 --strictPort"], "port": 4174 }
+    {
+      "name": "cuaderno",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "app",
+        "run",
+        "dev"
+      ],
+      "port": 5174
+    },
+    {
+      "name": "cuaderno-pwa",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "npm --prefix app run build && npm --prefix app run preview -- --port 4174 --strictPort"
+      ],
+      "port": 4174
+    },
+    {
+      "name": "cuaderno-bot",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": [
+        "-c",
+        "op run --env-file=app/bot/.env.op -- npm --prefix app run dev"
+      ],
+      "port": 5174
+    }
   ]
 }
