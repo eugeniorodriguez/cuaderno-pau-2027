@@ -49,10 +49,13 @@ export default function Bot() {
     const pregunta = texto.trim();
     if (!pregunta || ocupado) return;
     setTexto("");
-    const historial = [...mensajes.filter((m) => m.role !== "busqueda"), { role: "user", content: pregunta }];
+    const historial = [...mensajes.filter((m) => m.role === "user" || (m.role === "assistant" && m.content)), { role: "user", content: pregunta }];
     const { material, asignatura } = materialPara(ruta);
     if (modoBusqueda || necesitaSesion) {
-      setMensajes([...mensajes, { role: "user", content: pregunta }, { role: "busqueda", resultados: buscar(pregunta, { asignatura }) }]);
+      const aviso = necesitaSesion && !modoBusqueda
+        ? [{ role: "aviso", entrar: true, content: `Para que ${NOMBRE} te responda con IA tienes que entrar con Google. Mientras, esto es lo que hay en el Cuaderno:` }]
+        : [];
+      setMensajes([...mensajes, { role: "user", content: pregunta }, ...aviso, { role: "busqueda", resultados: buscar(pregunta, { asignatura }) }]);
       return;
     }
     setMensajes([...mensajes, { role: "user", content: pregunta }, { role: "assistant", content: "" }]);
@@ -92,6 +95,7 @@ export default function Bot() {
         ) : (
           <div key={i} className={`bot-msg ${m.role}`}>
             {m.role === "assistant" ? (m.content ? <div className="wiki" dangerouslySetInnerHTML={{ __html: aHtml(m.content) }} /> : <span className="suave">pensando…</span>) : m.content}
+            {m.entrar && <> <button className="enlace-boton" onClick={() => entrar()}>Entrar con Google</button></>}
           </div>
         ))}
         <div ref={final} />
