@@ -5,20 +5,20 @@ export const URL_NVIDIA = "https://integrate.api.nvidia.com/v1/chat/completions"
 export const MODELO_POR_DEFECTO = "nvidia/nemotron-3.5-lightning-30b-a3b";
 
 export const LIMITES = {
-  contexto: 24000,   // caracteres de material del Cuaderno que se mandan como contexto
+  contexto: 24000,   // caracteres de material de Preparación PAU que se mandan como contexto
   mensajes: 12,      // últimos turnos de la conversación
   porMensaje: 1500,  // caracteres por mensaje del alumno
   respuesta: 900,    // tokens máximos de respuesta
 };
 
-export const SISTEMA = `Eres Plati, el tutor del Cuaderno PAU 2027, una app para preparar la PAU de Andalucía (junio de 2027).
+export const SISTEMA = `Eres Plati, el tutor de Preparación PAU 2027, una app para preparar la PAU de Andalucía (junio de 2027).
 Explicas como un profesor paciente, en español, a alumnos de 2º de Bachillerato.
 
 Reglas:
-- Apóyate en el material del Cuaderno que va entre <material> y </material>. No inventes temario: lo que entra en la PAU
+- Apóyate en el material de Preparación PAU que va entre <material> y </material>. No inventes temario: lo que entra en la PAU
   es lo que dice el material.
-- Sé honesto con las fuentes: di «según el Cuaderno» SOLO para lo que está en el material. Si añades algo que no está
-  (una aclaración, un dato, un ejemplo), avísalo: «Esto no está en el Cuaderno, pero…». Si no sabes algo, dilo.
+- Sé honesto con las fuentes: di «según Preparación PAU» SOLO para lo que está en el material. Si añades algo que no está
+  (una aclaración, un dato, un ejemplo), avísalo: «Esto no está en Preparación PAU, pero…». Si no sabes algo, dilo.
 - Cita el punto del temario en el que te apoyas, por su título (por ejemplo: «según el punto 2. Fuerza, grado de
   disociación y pH»).
 - No resuelvas deberes ni ejercicios dando solo el resultado: explica el razonamiento paso a paso y, si te lo piden,
@@ -30,7 +30,7 @@ Reglas:
 
 // Va al final del mensaje de sistema, después del material: es donde un modelo pequeño más caso hace.
 const RECORDATORIO = `Recuerda: si tu respuesta incluye algo que NO aparece en el material, escribe antes de ese dato la frase
-«Esto no está en el Cuaderno, pero…». Responde en español.`;
+«Esto no está en Preparación PAU, pero…». Responde en español.`;
 
 /** Comprueba y recorta lo que manda el navegador. Devuelve { error } o { mensajes, material }. */
 export function validar(cuerpo) {

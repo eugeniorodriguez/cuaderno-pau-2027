@@ -90,6 +90,21 @@ button { font: inherit; cursor: pointer; }
 .wiki code { font-family: var(--mono); font-size: .88em; background: var(--superficie); border: 1px solid var(--borde); padding: 0 4px; border-radius: 4px; }
 .wiki .roto { color: var(--acento); text-decoration: underline dotted; }
 .lateral ul { padding-left: 1.1em; margin: 0 0 14px; }
+.wiki pre { background: var(--superficie); border: 1px solid var(--borde); border-radius: 10px; padding: 10px 12px; overflow-x: auto; }
+.wiki pre code { border: 0; padding: 0; background: none; font-size: .85rem; }
+
+/* ---------- Animaciones (bloques ```anim```; las monta anim/montar.js con PixiJS) ---------- */
+.anim { margin: 16px 0; background: var(--superficie); border: 1px solid var(--borde); border-radius: var(--radio); padding: 10px; box-shadow: var(--sombra); }
+.anim-lienzo { width: 100%; min-height: 120px; }
+.anim-lienzo canvas { display: block; max-width: 100%; }
+.anim-cargando { margin: 0; padding: 40px 0; text-align: center; color: var(--suave); font-size: .9rem; }
+.anim-controles { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--borde); }
+.anim-controles button { border: 1px solid var(--borde); background: var(--fondo); color: var(--texto); border-radius: 99px; padding: 5px 12px; font-size: .85rem; }
+.anim-velocidades button[aria-pressed="true"] { border-color: var(--acento); color: var(--acento); font-weight: 700; }
+.anim-reproducir { min-width: 8.5em; }
+.anim-velocidades { display: flex; align-items: center; gap: 4px; }
+.anim-etiqueta { font-size: .8rem; color: var(--suave); margin-right: 2px; }
+.anim-aviso, .anim.anim-aviso { color: var(--suave); font-size: .9rem; border-style: dashed; box-shadow: none; }
 
 /* ---------- Temario ---------- */
 .enlace { text-decoration: none; color: var(--texto); transition: border-color .15s; }

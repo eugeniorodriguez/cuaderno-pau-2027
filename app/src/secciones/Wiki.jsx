@@ -1,16 +1,19 @@
 // Wiki: la base de conocimiento completa. Al lado de cada página, las que la enlazan.
 import { paginas, enlazadoDesde, aHtml, rutaDe } from "../domain/wiki.js";
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
+import useAnimaciones from "../componentes/useAnimaciones.js";
 
 export default function Wiki({ ruta }) {
   const [nombre = "index", seccion] = ruta;
   const p = paginas[nombre];
+  const ref = useRef(null);
+  useAnimaciones(ref, [nombre]);
   useEffect(() => { if (seccion) document.getElementById(seccion)?.scrollIntoView(); }, [nombre, seccion]);
   if (!p) return <><h1>Página no encontrada</h1><p><a href="#/wiki">Volver al índice</a></p></>;
   const entrantes = enlazadoDesde(nombre);
   return (
     <div className="wiki-pagina">
-      <article className="wiki" dangerouslySetInnerHTML={{ __html: aHtml(p.cuerpo) }} />
+      <article ref={ref} className="wiki" dangerouslySetInnerHTML={{ __html: aHtml(p.cuerpo) }} />
       <aside className="tarjeta lateral">
         <div className="etiqueta">Enlazan aquí</div>
         {entrantes.length

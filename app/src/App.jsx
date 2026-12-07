@@ -40,7 +40,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="cabecera">
-        <a href="#/" className="marca">Cuaderno <span>PAU 2027</span></a>
+        <a href="#/" className="marca">Preparación <span>PAU 2027</span></a>
         <nav className="nav" aria-label="Secciones">
           {SECCIONES.map((s) => (
             <a key={s.id} href={`#/${s.id}`} className={s === actual ? "activa" : ""} aria-current={s === actual ? "page" : undefined}>

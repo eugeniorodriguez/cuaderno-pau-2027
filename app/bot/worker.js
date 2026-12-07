@@ -1,5 +1,5 @@
 // Cloudflare Worker del bot (producción). Guarda la clave de NVIDIA como secreto (NVIDIA_API_KEY),
-// solo atiende a usuarios con sesión de Google en el Cuaderno (token de Firebase verificado) y reenvía el streaming.
+// solo atiende a usuarios con sesión de Google en Preparación PAU (token de Firebase verificado) y reenvía el streaming.
 import { createRemoteJWKSet, jwtVerify } from "jose";
 import { validar, llamarNvidia } from "./nucleo.js";
 
@@ -22,7 +22,7 @@ export default {
     if (peticion.method === "OPTIONS") return new Response(null, { headers: cab });
     if (peticion.method !== "POST") return json({ error: "Solo POST" }, 405, cab);
 
-    // 1. ¿Quién pregunta? Token de Firebase del proyecto del Cuaderno.
+    // 1. ¿Quién pregunta? Token de Firebase del proyecto de Preparación PAU.
     const token = (peticion.headers.get("Authorization") ?? "").replace(/^Bearer /, "");
     try {
       await jwtVerify(token, CLAVES_GOOGLE, {

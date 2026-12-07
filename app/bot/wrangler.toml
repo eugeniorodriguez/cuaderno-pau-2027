@@ -1,4 +1,4 @@
-# Cloudflare Worker del bot del Cuaderno. La clave va como secreto: `npx wrangler secret put NVIDIA_API_KEY`.
+# Cloudflare Worker del bot de Preparación PAU. La clave va como secreto: `npx wrangler secret put NVIDIA_API_KEY`.
 name = "cuaderno-pau-bot"
 main = "worker.js"
 compatibility_date = "2026-12-01"

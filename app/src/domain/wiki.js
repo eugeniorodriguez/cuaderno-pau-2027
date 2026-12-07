@@ -64,15 +64,41 @@ function enLinea(t) {
     });
 }
 
-/** Markdown mínimo y seguro: se escapa TODO primero y luego títulos, listas (anidadas), citas, negritas y [[wikilinks]]. */
+/**
+ * Markdown mínimo y seguro: se escapa TODO primero y luego títulos, listas (anidadas), citas, negritas, [[wikilinks]]
+ * y bloques de código entre tres comillas invertidas. Un bloque de lenguaje `anim` con un nombre dentro deja un
+ * marcador `<div class="anim" data-anim="nombre">` que luego monta la animación (ver anim/montar.js).
+ */
 export function aHtml(md) {
   let html = "", parrafo = [];
+  let bloque = null; // bloque de código abierto: { lenguaje, lineas }
   const pila = []; // listas abiertas: [{ tipo, nivel }]
   const cerrarListas = (hasta = -1) => { while (pila.length && pila.at(-1).nivel > hasta) html += `</li></${pila.pop().tipo}>`; };
   const cerrarParrafo = () => { if (parrafo.length) { html += `<p>${enLinea(parrafo.join(" "))}</p>`; parrafo = []; } };
+  const cerrarBloque = () => {
+    const { lenguaje, lineas } = bloque;
+    bloque = null;
+    if (lenguaje === "anim") {
+      // El texto ya está escapado, así que puede ir tal cual en el atributo; si el nombre no existe, se avisa al montar.
+      const nombre = lineas.map((x) => x.trim()).find(Boolean) ?? "";
+      html += `<div class="anim" data-anim="${nombre}"></div>`;
+    } else {
+      html += `<pre${lenguaje ? ` data-lenguaje="${lenguaje}"` : ""}><code>${lineas.join("\n")}</code></pre>`;
+    }
+  };
   for (const crudo of esc(md).split("\n")) {
     const l = crudo.trimEnd();
     let m;
+    // Bloques de código: dentro no se interpreta nada (ni títulos, ni listas, ni negritas).
+    if (bloque) {
+      if (/^ *```\s*$/.test(l)) cerrarBloque(); else bloque.lineas.push(crudo);
+      continue;
+    }
+    if ((m = l.match(/^ *```\s*([\w-]*)\s*$/))) {
+      cerrarParrafo(); cerrarListas();
+      bloque = { lenguaje: m[1].toLowerCase(), lineas: [] };
+      continue;
+    }
     if (!l.trim()) { cerrarParrafo(); cerrarListas(); continue; }
     if ((m = l.match(/^(#{1,4}) (.+)/))) {
       cerrarParrafo(); cerrarListas();
@@ -93,6 +119,7 @@ export function aHtml(md) {
     cerrarListas();
     parrafo.push(l.trim());
   }
+  if (bloque) cerrarBloque(); // bloque sin cerrar: se cierra al final
   cerrarParrafo(); cerrarListas();
   return html;
 }

@@ -1,10 +1,11 @@
 // Temario: asignatura → tema, con las pestañas explicación · ejercicios · wiki.
 // Todo sale de la wiki: wiki/asignaturas/<asig>.md y wiki/temario/<asig>/*.md.
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { itinerarios } from "../domain/datos.js";
 import { paginas, temasDe, secciones, aHtml, enlazadoDesde, rutaDe } from "../domain/wiki.js";
 import Vacio from "../componentes/Vacio.jsx";
 import Nivel from "../componentes/Nivel.jsx";
+import useAnimaciones from "../componentes/useAnimaciones.js";
 
 export default function Temario({ ruta }) {
   const [asig, tema, punto] = ruta;
@@ -41,11 +42,13 @@ function Lista() {
 /** Página de una asignatura: cómo es el examen y la lista de temas. */
 function Asignatura({ nombre }) {
   const p = paginas[nombre];
+  const ref = useRef(null);
+  useAnimaciones(ref, [nombre]);
   if (!p) return <Vacio titulo="Asignatura sin temario todavía" fase={2}>Faltan sus orientaciones oficiales.</Vacio>;
   return (
     <>
       <a href="#/temario" className="volver">← Temario</a>
-      <article className="wiki" dangerouslySetInnerHTML={{ __html: aHtml(p.cuerpo) }} />
+      <article ref={ref} className="wiki" dangerouslySetInnerHTML={{ __html: aHtml(p.cuerpo) }} />
     </>
   );
 }
@@ -58,6 +61,8 @@ const DE_EJERCICIOS = /^ejercicios/i;
 function Tema({ nombre, punto }) {
   const p = paginas[nombre];
   const [pestana, setPestana] = useState("explicacion");
+  const ref = useRef(null);
+  useAnimaciones(ref, [nombre, pestana]);
   useEffect(() => { setPestana("explicacion"); }, [nombre]);
   useEffect(() => { if (punto) document.getElementById(punto)?.scrollIntoView({ behavior: "smooth" }); }, [punto, pestana]);
   if (!p) return <Vacio titulo="Tema no encontrado">Vuelve al <a href="#/temario">temario</a>.</Vacio>;
@@ -74,7 +79,7 @@ function Tema({ nombre, punto }) {
   const entrantes = enlazadoDesde(nombre);
 
   return (
-    <div className="tema-pagina">
+    <div className="tema-pagina" ref={ref}>
       <a href={`#/temario/${p.asignatura}`} className="volver">← {asignatura?.titulo ?? "Temario"}</a>
       <div className="wiki" dangerouslySetInnerHTML={{ __html: aHtml(cabecera.md) }} />
       <Nivel tema={nombre} />

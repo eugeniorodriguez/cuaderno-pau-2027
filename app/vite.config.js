@@ -58,8 +58,8 @@ const pwa = VitePWA({
   registerType: "prompt",
   includeAssets: ["favicon.ico", "apple-touch-icon-180x180.png", "icono.svg"],
   manifest: {
-    name: "Cuaderno PAU 2027",
-    short_name: "Cuaderno PAU",
+    name: "Preparación PAU 2027",
+    short_name: "Preparación PAU",
     description: "Temario, exámenes y wiki para preparar la PAU de Andalucía.",
     lang: "es",
     theme_color: "#d6453b",

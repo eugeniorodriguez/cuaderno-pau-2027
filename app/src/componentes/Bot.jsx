@@ -1,4 +1,4 @@
-// Chat de ayuda flotante, en todas las secciones. Responde con el material del Cuaderno (IA de NVIDIA a través
+// Chat de ayuda flotante, en todas las secciones. Responde con el material de Preparación PAU (IA de NVIDIA a través
 // de /api/bot en desarrollo o del Cloudflare Worker en producción). Si la IA falla, o con el botón ⌕, busca en la wiki.
 import { useEffect, useRef, useState } from "react";
 import { useRuta } from "../domain/ruta.js";
@@ -53,7 +53,7 @@ export default function Bot() {
     const { material, asignatura } = materialPara(ruta);
     if (modoBusqueda || necesitaSesion) {
       const aviso = necesitaSesion && !modoBusqueda
-        ? [{ role: "aviso", entrar: true, content: `Para que ${NOMBRE} te responda con IA tienes que entrar con Google. Mientras, esto es lo que hay en el Cuaderno:` }]
+        ? [{ role: "aviso", entrar: true, content: `Para que ${NOMBRE} te responda con IA tienes que entrar con Google. Mientras, esto es lo que hay en Preparación PAU:` }]
         : [];
       setMensajes([...mensajes, { role: "user", content: pregunta }, ...aviso, { role: "busqueda", resultados: buscar(pregunta, { asignatura }) }]);
       return;
@@ -68,7 +68,7 @@ export default function Bot() {
       await leerStream(r, (t) => setMensajes((ms) => { const c = [...ms]; c[c.length - 1] = { ...c.at(-1), content: c.at(-1).content + t }; return c; }));
     } catch (err) {
       // Plan B: la IA no está disponible → buscador local.
-      setMensajes((ms) => [...ms.slice(0, -1), { role: "aviso", content: `${NOMBRE} no está disponible ahora (${err.message}). Te enseño lo que hay en el Cuaderno:` },
+      setMensajes((ms) => [...ms.slice(0, -1), { role: "aviso", content: `${NOMBRE} no está disponible ahora (${err.message}). Te enseño lo que hay en Preparación PAU:` },
         { role: "busqueda", resultados: buscar(pregunta, { asignatura }) }]);
     } finally { setOcupado(false); }
   }
@@ -84,13 +84,13 @@ export default function Bot() {
         <button onClick={() => setAbierto(false)} aria-label="Cerrar">×</button>
       </header>
       <div className="bot-mensajes">
-        {!mensajes.length && <p className="suave">Pregúntame sobre la página que tienes abierta: te respondo solo con el material del Cuaderno.
+        {!mensajes.length && <p className="suave">Pregúntame sobre la página que tienes abierta: te respondo solo con el material de Preparación PAU.
           {necesitaSesion && <> Para usar la IA, <button className="enlace-boton" onClick={() => entrar()}>entra con Google</button>; mientras, busco en la wiki.</>}</p>}
         {mensajes.map((m, i) => m.role === "busqueda" ? (
           <div key={i} className="bot-msg busqueda">
             {m.resultados.length ? m.resultados.map((r) => (
               <a key={r.enlace + r.titulo} href={`#/${r.enlace.replace(/^#\//, "")}`} onClick={() => setAbierto(false)}><strong>{r.titulo}</strong><span>{r.fragmento}</span></a>
-            )) : <p className="suave">No encuentro nada sobre eso en el Cuaderno.</p>}
+            )) : <p className="suave">No encuentro nada sobre eso en Preparación PAU.</p>}
           </div>
         ) : (
           <div key={i} className={`bot-msg ${m.role}`}>
