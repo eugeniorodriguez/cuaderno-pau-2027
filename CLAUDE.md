@@ -32,10 +32,10 @@ app/                 la web: React 18 + Vite + Firebase (Auth con Google y Fires
   bot/               el bot «Tito»: nucleo.js (prompt, límites y llamada a NVIDIA), worker.js (Cloudflare Worker), wrangler.toml
   src/componentes/Bot.jsx · src/domain/buscador.js   chat flotante y buscador local (plan B)
   src/domain/firebase.js, usuario.js, contexto.jsx   sesión y tus datos (progreso y agenda)
-firestore.rules      cada usuario solo lee y escribe usuarios/{uid}; todo lo demás, cerrado
   src/domain/        datos, rutas y la lectura de la wiki (wiki.js)
   src/secciones/     Portada, Temario, Exámenes, Wiki, Agenda, Progreso
   src/styles.css     todos los estilos (variables, claro/oscuro, móvil primero)
+firestore.rules      cada usuario solo lee y escribe usuarios/{uid}; todo lo demás, cerrado
 .claude/launch.json  servidor de desarrollo
 ```
 
