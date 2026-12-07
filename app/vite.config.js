@@ -1,10 +1,11 @@
 // Configuración de Vite. La wiki y las fuentes viven fuera de app/ (en ../wiki y ../raw), por eso se permite leer la carpeta padre.
-import { defineConfig } from "vite";
+import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 import { createReadStream, existsSync, statSync } from "node:fs";
 import { cp } from "node:fs/promises";
 import path from "node:path";
+import { validar, llamarNvidia } from "./bot/nucleo.js";
 
 const PAU = path.resolve(import.meta.dirname, "../raw/pau");
 
@@ -22,6 +23,32 @@ function pdfsOficiales() {
     },
     async writeBundle(opciones) {
       await cp(PAU, path.join(opciones.dir, "pau"), { recursive: true, filter: (f) => statSync(f).isDirectory() || f.endsWith(".pdf") });
+    },
+  };
+}
+
+/** Bot en desarrollo: POST /api/bot. La clave sale de NVIDIA_API_KEY (variable de entorno o app/.env, SIN prefijo VITE_). */
+function botLocal(env) {
+  return {
+    name: "bot-local",
+    configureServer(server) {
+      server.middlewares.use("/api/bot", async (req, res) => {
+        if (req.method !== "POST") { res.statusCode = 405; return res.end(); }
+        let texto = "";
+        for await (const trozo of req) texto += trozo;
+        const datos = validar(JSON.parse(texto || "{}"));
+        if (datos.error) { res.statusCode = 400; return res.end(JSON.stringify({ error: datos.error })); }
+        try {
+          const r = await llamarNvidia(datos, { clave: env.NVIDIA_API_KEY, modelo: env.NVIDIA_MODEL });
+          res.setHeader("Content-Type", "text/event-stream");
+          res.setHeader("Cache-Control", "no-cache");
+          for await (const trozo of r.body) res.write(trozo);
+          res.end();
+        } catch (e) {
+          res.statusCode = e.estado ?? 500;
+          res.end(JSON.stringify({ error: e.message }));
+        }
+      });
     },
   };
 }
@@ -50,7 +77,7 @@ const pwa = VitePWA({
     globPatterns: ["**/*.{js,css,html,ico,png,svg,webmanifest}"],
     globIgnores: ["pau/**"],
     maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
-    navigateFallbackDenylist: [/^\/pau\//, /^\/__\//],
+    navigateFallbackDenylist: [/^\/pau\//, /^\/__\//, /^\/api\//],
     runtimeCaching: [{
       // Los PDF oficiales se guardan al abrirlos (no se precargan: son cientos de megas).
       urlPattern: ({ url }) => url.pathname.startsWith("/pau/"),
@@ -60,7 +87,10 @@ const pwa = VitePWA({
   },
 });
 
-export default defineConfig({
-  plugins: [react(), pdfsOficiales(), pwa],
-  server: { port: 5174, fs: { allow: [".."] } },
+export default defineConfig(({ mode }) => {
+  const env = { ...loadEnv(mode, import.meta.dirname, ""), ...process.env };
+  return {
+    plugins: [react(), pdfsOficiales(), botLocal(env), pwa],
+    server: { port: 5174, fs: { allow: [".."] } },
+  };
 });

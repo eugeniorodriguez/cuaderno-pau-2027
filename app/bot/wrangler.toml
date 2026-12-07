@@ -1,0 +1,9 @@
+# Cloudflare Worker del bot del Cuaderno. La clave va como secreto: `npx wrangler secret put NVIDIA_API_KEY`.
+name = "cuaderno-pau-bot"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+FIREBASE_PROJECT_ID = "cuaderno-pau-2027"
+ORIGENES = "https://cuaderno-pau-2027.web.app,https://cuaderno-pau-2027.firebaseapp.com,http://localhost:4174"
+NVIDIA_MODEL = "nvidia/nemotron-3.5-lightning-30b-a3b"

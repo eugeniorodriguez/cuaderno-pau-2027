@@ -1,0 +1,106 @@
+// Chat de ayuda flotante, en todas las secciones. Responde con el material del Cuaderno (IA de NVIDIA a través
+// de /api/bot en desarrollo o del Cloudflare Worker en producción). Si la IA falla, o con el botón ⌕, busca en la wiki.
+import { useEffect, useRef, useState } from "react";
+import { useRuta } from "../domain/ruta.js";
+import { buscar, materialPara } from "../domain/buscador.js";
+import { aHtml } from "../domain/wiki.js";
+import { useCuaderno } from "../domain/contexto.jsx";
+import { CON_FIREBASE, auth, entrar } from "../domain/firebase.js";
+
+const URL_BOT = import.meta.env.VITE_BOT_URL || "/api/bot";
+const NOMBRE = "Tito";
+
+/** Lee el stream SSE de OpenAI y va llamando a alTrozo con cada trozo de texto. */
+async function leerStream(respuesta, alTrozo) {
+  const lector = respuesta.body.getReader();
+  const dec = new TextDecoder();
+  let resto = "";
+  for (;;) {
+    const { value, done } = await lector.read();
+    if (done) break;
+    resto += dec.decode(value, { stream: true });
+    const lineas = resto.split("\n");
+    resto = lineas.pop();
+    for (const l of lineas) {
+      if (!l.startsWith("data:")) continue;
+      const dato = l.slice(5).trim();
+      if (dato === "[DONE]") return;
+      try { const t = JSON.parse(dato).choices?.[0]?.delta?.content; if (t) alTrozo(t); } catch { /* línea incompleta */ }
+    }
+  }
+}
+
+export default function Bot() {
+  const ruta = useRuta();
+  const { usuario } = useCuaderno();
+  const [abierto, setAbierto] = useState(false);
+  const [modoBusqueda, setModoBusqueda] = useState(false);
+  const [mensajes, setMensajes] = useState([]);
+  const [texto, setTexto] = useState("");
+  const [ocupado, setOcupado] = useState(false);
+  const final = useRef(null);
+  useEffect(() => { final.current?.scrollIntoView({ block: "end" }); }, [mensajes.length, abierto]);
+
+  // En producción el bot exige sesión de Google (el Worker comprueba el token). En desarrollo no hace falta.
+  const necesitaSesion = CON_FIREBASE && import.meta.env.PROD && !usuario;
+
+  async function enviar(e) {
+    e?.preventDefault();
+    const pregunta = texto.trim();
+    if (!pregunta || ocupado) return;
+    setTexto("");
+    const historial = [...mensajes.filter((m) => m.role !== "busqueda"), { role: "user", content: pregunta }];
+    const { material, asignatura } = materialPara(ruta);
+    if (modoBusqueda || necesitaSesion) {
+      setMensajes([...mensajes, { role: "user", content: pregunta }, { role: "busqueda", resultados: buscar(pregunta, { asignatura }) }]);
+      return;
+    }
+    setMensajes([...mensajes, { role: "user", content: pregunta }, { role: "assistant", content: "" }]);
+    setOcupado(true);
+    try {
+      const cabeceras = { "Content-Type": "application/json" };
+      if (auth?.currentUser) cabeceras.Authorization = `Bearer ${await auth.currentUser.getIdToken()}`;
+      const r = await fetch(URL_BOT, { method: "POST", headers: cabeceras, body: JSON.stringify({ mensajes: historial, material }) });
+      if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error ?? `Error ${r.status}`);
+      await leerStream(r, (t) => setMensajes((ms) => { const c = [...ms]; c[c.length - 1] = { ...c.at(-1), content: c.at(-1).content + t }; return c; }));
+    } catch (err) {
+      // Plan B: la IA no está disponible → buscador local.
+      setMensajes((ms) => [...ms.slice(0, -1), { role: "aviso", content: `${NOMBRE} no está disponible ahora (${err.message}). Te enseño lo que hay en el Cuaderno:` },
+        { role: "busqueda", resultados: buscar(pregunta, { asignatura }) }]);
+    } finally { setOcupado(false); }
+  }
+
+  if (!abierto) return <button className="bot-boton" onClick={() => setAbierto(true)} aria-label={`Preguntar a ${NOMBRE}`}>💬</button>;
+
+  return (
+    <section className="bot-panel" aria-label={`Chat con ${NOMBRE}`}>
+      <header>
+        <strong>{NOMBRE}</strong>
+        <span className="suave">{modoBusqueda ? "buscando en la wiki" : "responde con tus apuntes"}</span>
+        <button className={`bot-lupa ${modoBusqueda ? "activo" : ""}`} onClick={() => setModoBusqueda(!modoBusqueda)} title="Buscar en la wiki sin IA">⌕</button>
+        <button onClick={() => setAbierto(false)} aria-label="Cerrar">×</button>
+      </header>
+      <div className="bot-mensajes">
+        {!mensajes.length && <p className="suave">Pregúntame sobre la página que tienes abierta: te respondo solo con el material del Cuaderno.
+          {necesitaSesion && <> Para usar la IA, <button className="enlace-boton" onClick={() => entrar()}>entra con Google</button>; mientras, busco en la wiki.</>}</p>}
+        {mensajes.map((m, i) => m.role === "busqueda" ? (
+          <div key={i} className="bot-msg busqueda">
+            {m.resultados.length ? m.resultados.map((r) => (
+              <a key={r.enlace + r.titulo} href={`#/${r.enlace.replace(/^#\//, "")}`} onClick={() => setAbierto(false)}><strong>{r.titulo}</strong><span>{r.fragmento}</span></a>
+            )) : <p className="suave">No encuentro nada sobre eso en el Cuaderno.</p>}
+          </div>
+        ) : (
+          <div key={i} className={`bot-msg ${m.role}`}>
+            {m.role === "assistant" ? (m.content ? <div className="wiki" dangerouslySetInnerHTML={{ __html: aHtml(m.content) }} /> : <span className="suave">pensando…</span>) : m.content}
+          </div>
+        ))}
+        <div ref={final} />
+      </div>
+      <form onSubmit={enviar}>
+        <textarea value={texto} onChange={(e) => setTexto(e.target.value)} maxLength={1500} rows={2}
+          placeholder={modoBusqueda ? "¿Qué buscas?" : "Escribe tu duda…"} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) enviar(e); }} />
+        <button disabled={ocupado || !texto.trim()}>{modoBusqueda ? "Buscar" : "Enviar"}</button>
+      </form>
+    </section>
+  );
+}

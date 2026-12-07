@@ -4,6 +4,7 @@ import { useRuta } from "./domain/ruta.js";
 import { CON_FIREBASE, entrar, salir } from "./domain/firebase.js";
 import { useCuaderno } from "./domain/contexto.jsx";
 import AvisoVersion from "./componentes/AvisoVersion.jsx";
+import Bot from "./componentes/Bot.jsx";
 import Portada from "./secciones/Portada.jsx";
 import Temario from "./secciones/Temario.jsx";
 import Examenes from "./secciones/Examenes.jsx";
@@ -61,6 +62,7 @@ export default function App() {
       {CON_FIREBASE && usuario === null && <p className="aviso-local">Entra con Google para guardar tu progreso y tu agenda en todos tus dispositivos.</p>}
       <AvisoVersion />
       <main className="contenido"><Componente ruta={resto} /></main>
+      <Bot />
     </div>
   );
 }

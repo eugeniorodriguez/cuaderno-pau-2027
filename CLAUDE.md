@@ -28,7 +28,9 @@ wiki/                la base de conocimiento (se puede abrir con Obsidian)
   index.md · hot.md · log.md
   fuentes/ asignaturas/ temario/<asig>/ ejercicios/<asig>/ examenes/<asig>/ conceptos/<asig>/<bloque>/
 scripts/             scraping de la web oficial y de matesenaccion.com
-app/                 la web: React 18 + Vite + Firebase (Auth con Google y Firestore) + PWA (más adelante, el bot en app/bot/)
+app/                 la web: React 18 + Vite + Firebase (Auth con Google y Firestore) + PWA
+  bot/               el bot «Tito»: nucleo.js (prompt, límites y llamada a NVIDIA), worker.js (Cloudflare Worker), wrangler.toml
+  src/componentes/Bot.jsx · src/domain/buscador.js   chat flotante y buscador local (plan B)
   src/domain/firebase.js, usuario.js, contexto.jsx   sesión y tus datos (progreso y agenda)
 firestore.rules      cada usuario solo lee y escribe usuarios/{uid}; todo lo demás, cerrado
   src/domain/        datos, rutas y la lectura de la wiki (wiki.js)
@@ -53,12 +55,14 @@ firestore.rules      cada usuario solo lee y escribe usuarios/{uid}; todo lo dem
 - Compilar: `npm --prefix app run build` (tiene que acabar sin errores antes de dar algo por terminado).
 - Lint de la wiki: `python3 .claude/skills/ingesta-wiki/lint.py` (0 errores antes de dar algo por terminado; informa de las cifras).
 - Descargar fuentes oficiales: `node scripts/scraping-examenes.mjs` (despacio, con reintentos y copia local; reintenta solo lo que falta).
+- Bot en local: `NVIDIA_API_KEY` en el entorno (mejor con 1Password: `op run --env-file=app/bot/.env.op -- npm --prefix app run dev`). Sin clave, el bot pasa al buscador local.
+- Bot en producción: `cd app/bot && npx wrangler deploy` (la clave, como secreto: `op read "op://…" | npx wrangler secret put NVIDIA_API_KEY`) y `VITE_BOT_URL` en `app/.env`.
 - Publicar: `firebase deploy --only hosting` (proyecto `cuaderno-pau-2027`, sirve `app/dist`). En la fase 6 pasa a hacerlo la skill `publicar`.
 
 ## Fases (PROMPT.md §8)
 1. Esqueleto ✔
 2. Fuentes oficiales y una página por asignatura ✔ (18 asignaturas, 190 temas)
-3. Firebase + Auth + reglas + PWA ← **aquí**
-4. Bot con NVIDIA (middleware local + Cloudflare Worker)
+3. Firebase + Auth + reglas + PWA ✔ (falta probar la entrada con Google)
+4. Bot con NVIDIA (middleware local + Cloudflare Worker) ← **aquí** (falta la clave de NVIDIA y la cuenta de Cloudflare)
 5. Primer tema real
 6. Publicar

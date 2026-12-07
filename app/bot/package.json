@@ -1,0 +1,15 @@
+{
+  "name": "cuaderno-pau-bot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "jose": "^6.3.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
+  }
+}
