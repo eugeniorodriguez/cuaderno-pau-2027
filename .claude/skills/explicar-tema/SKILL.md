@@ -1,6 +1,6 @@
 ---
 name: explicar-tema
-description: Explica o mejora la explicación de un tema del Cuaderno PAU 2027. Úsala cuando digan «explícame el tema N de X», «no entiendo el punto», «explica mejor», «redacta el tema».
+description: Explica o mejora la explicación de un tema de Preparación PAU 2027. Úsala cuando digan «explícame el tema N de X», «no entiendo el punto», «explica mejor», «redacta el tema».
 ---
 
 # Explicar un tema

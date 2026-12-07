@@ -5,7 +5,7 @@ fuentes: []
 fecha_creacion: 2026-12-03
 fecha_actualizacion: 2026-12-07
 ---
-# Cuaderno PAU 2027 · Índice
+# Preparación PAU 2027 · Índice
 
 La base de conocimiento para preparar la PAU de Andalucía (junio de 2027). Se compila a partir de las fuentes de `raw/`
 (patrón LLM Wiki de Andrej Karpathy): cada página resume, explica y enlaza; las fuentes nunca se editan.

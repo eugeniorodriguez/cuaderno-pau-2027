@@ -1,6 +1,6 @@
 ---
 name: ingesta-wiki
-description: Ingesta de material en la wiki del Cuaderno PAU 2027. Úsala cuando digan «procesa», «he subido apuntes», «añade a la wiki», «ingesta», «mete este tema» o dejen archivos en raw/inbox/.
+description: Ingesta de material en la wiki de Preparación PAU 2027. Úsala cuando digan «procesa», «he subido apuntes», «añade a la wiki», «ingesta», «mete este tema» o dejen archivos en raw/inbox/.
 ---
 
 # Ingesta en la wiki (patrón LLM Wiki de Karpathy)

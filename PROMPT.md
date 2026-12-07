@@ -3,7 +3,7 @@
 > **Cómo usar este prompt.** Cambia lo que va entre [corchetes] por tus datos, abre **Claude Code** en una carpeta vacía
 > de tu ordenador y pégalo entero. Claude trabajará por fases y parará al final de cada una para que la revises.
 > Todo es gratis salvo Claude Code, que es de pago (suscripción de Claude).
-> Es el mismo encargo con el que se construyó el Cuaderno PAU 2027: https://cuaderno-pau-2027.web.app
+> Es el mismo encargo con el que se construyó Preparación PAU 2027: https://cuaderno-pau-2027.web.app
 
 ---
 

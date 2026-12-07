@@ -27,10 +27,10 @@ fecha_actualizacion: 2026-12-03
 
 ## 2026-12-03 · Fase 3 (app, sin cambios en la wiki)
 - Entrada con Google, progreso por tema y agenda en Firestore (o en el navegador sin sesión), reglas estrictas y PWA instalable con aviso de versión nueva.
-- Firestore del Cuaderno movido de EE. UU. (nam5) a Europa (eur3): base de datos borrada (solo tenía restos de la app anterior) y creada de nuevo, con las reglas publicadas.
+- Firestore de Preparación PAU movido de EE. UU. (nam5) a Europa (eur3): base de datos borrada (solo tenía restos de la app anterior) y creada de nuevo, con las reglas publicadas.
 
 ## 2026-12-07 · Fase 4 (app, sin cambios en la wiki)
-- Plati, la IA del Cuaderno: modelo gratuito de NVIDIA (Nemotron 3.5 Lightning, sin razonamiento previo), middleware local con la clave en 1Password y Cloudflare Worker que exige sesión de Google. Plan B: buscador local de la wiki.
+- Plati, la IA de Preparación PAU: modelo gratuito de NVIDIA (Nemotron 3.5 Lightning, sin razonamiento previo), middleware local con la clave en 1Password y Cloudflare Worker que exige sesión de Google. Plan B: buscador local de la wiki.
 
 ## 2026-12-07 · Fase 5, primer tema real: derivadas (Matemáticas II)
 - Partido el antiguo tema de Análisis en [[mat-t02-limites-y-continuidad]], [[mat-t03-derivadas-y-aplicaciones]] y [[mat-t04-integrales]]; Matemáticas II pasa de 6 a 8 temas (renumerados) y el punto de probabilidad del bloque B pasa a [[mat-t07-probabilidad]].

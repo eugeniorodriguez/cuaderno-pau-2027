@@ -1,6 +1,6 @@
 ---
 name: publicar
-description: Publica el Cuaderno PAU 2027 (GitHub + Firebase + Worker). Úsala cuando digan «publica», «sube», «despliega», «ponlo en la web».
+description: Publica Preparación PAU 2027 (GitHub + Firebase + Worker). Úsala cuando digan «publica», «sube», «despliega», «ponlo en la web».
 ---
 
 # Publicar

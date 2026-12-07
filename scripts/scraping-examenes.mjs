@@ -40,7 +40,7 @@ const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 async function pedir(url, intentos = 4) {
   for (let i = 1; ; i++) {
     try {
-      const r = await fetch(url, { headers: { "User-Agent": "CuadernoPAU2027 (proyecto educativo)" }, signal: AbortSignal.timeout(120000) });
+      const r = await fetch(url, { headers: { "User-Agent": "PreparacionPAU2027 (proyecto educativo)" }, signal: AbortSignal.timeout(120000) });
       if (!r.ok) throw new Error(`${url}: ${r.status}`);
       return r;
     } catch (e) {

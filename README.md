@@ -1,4 +1,4 @@
-# Cuaderno PAU 2027
+# Preparación PAU 2027
 
 App para preparar la **PAU de Andalucía (junio de 2027)**: temario explicado, exámenes PAU resueltos, una wiki de
 conceptos enlazados, agenda, progreso y un bot de ayuda que responde con tus apuntes.
@@ -18,7 +18,7 @@ npm --prefix app run dev
 Abre http://localhost:5174. Sin configurar Firebase funciona en modo local.
 
 ## El bot de ayuda («Plati»)
-Responde solo con el material del Cuaderno usando un modelo gratuito de NVIDIA (build.nvidia.com). La clave nunca llega al
+Responde solo con el material de Preparación PAU usando un modelo gratuito de NVIDIA (build.nvidia.com). La clave nunca llega al
 navegador: en desarrollo la usa un middleware de Vite (`NVIDIA_API_KEY`, sin prefijo `VITE_`) y en producción un Cloudflare
 Worker gratuito (`app/bot/`) que además comprueba que hayas entrado con Google. Si no hay clave o la IA falla, busca en la wiki.
 

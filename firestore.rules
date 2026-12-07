@@ -1,5 +1,5 @@
 rules_version = '2';
-// Reglas del Cuaderno PAU 2027. Cada usuario solo lee y escribe su propio documento usuarios/{uid}.
+// Reglas de Preparación PAU 2027. Cada usuario solo lee y escribe su propio documento usuarios/{uid}.
 // Todo lo demás está cerrado.
 service cloud.firestore {
   match /databases/{db}/documents {

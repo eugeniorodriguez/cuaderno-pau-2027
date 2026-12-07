@@ -1,4 +1,4 @@
-# Cuaderno PAU 2027
+# Preparación PAU 2027
 
 App para preparar la PAU de Andalucía (junio de 2027): temario explicado, exámenes resueltos, una wiki de conceptos
 enlazados, agenda, progreso y un bot de ayuda. Se construye siguiendo el encargo de [PROMPT.md](PROMPT.md), por fases.
