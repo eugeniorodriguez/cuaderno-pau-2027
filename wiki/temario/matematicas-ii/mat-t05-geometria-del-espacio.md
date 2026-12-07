@@ -56,9 +56,9 @@ Pendientes: llegarán con los exámenes de [[mat-pau-2024]], [[mat-pau-2025]] y 
 - Esqueleto sacado de las orientaciones oficiales: falta redactar la explicación.
 
 ## Relacionado
-[[mat-t01-vectores-y-matrices]] · [[mat-t04-sistemas-de-ecuaciones]] · [[mat-t02-analisis]].
+[[mat-t01-vectores-y-matrices]] · [[mat-t06-sistemas-de-ecuaciones]] · [[mat-t03-derivadas-y-aplicaciones]].
 
-← [[mat-t02-analisis]] · [[mat-t04-sistemas-de-ecuaciones]] →
+← [[mat-t04-integrales]] · [[mat-t06-sistemas-de-ecuaciones]] →
 
 ## Registro de iteraciones
 - **1 · 2026-12-03:** esqueleto creado a partir de las orientaciones oficiales 2026-2027.

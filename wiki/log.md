@@ -31,3 +31,10 @@ fecha_actualizacion: 2026-12-03
 
 ## 2026-12-07 · Fase 4 (app, sin cambios en la wiki)
 - Plati, la IA del Cuaderno: modelo gratuito de NVIDIA (Nemotron 3.5 Lightning, sin razonamiento previo), middleware local con la clave en 1Password y Cloudflare Worker que exige sesión de Google. Plan B: buscador local de la wiki.
+
+## 2026-12-07 · Fase 5, primer tema real: derivadas (Matemáticas II)
+- Partido el antiguo tema de Análisis en [[mat-t02-limites-y-continuidad]], [[mat-t03-derivadas-y-aplicaciones]] y [[mat-t04-integrales]]; Matemáticas II pasa de 6 a 8 temas (renumerados) y el punto de probabilidad del bloque B pasa a [[mat-t07-probabilidad]].
+- [[mat-t03-derivadas-y-aplicaciones]] explicado (10 puntos, borrador, iteración 3), con lo que ha caído en 2024-2026 y dos animaciones (recta-tangente, ventana-optima).
+- Creados 8 conceptos (analisis/), 3 ejercicios PAU resueltos y el examen [[mat-2026-titular]] resuelto entero. Todo recalculado con sympy.
+- Corregida una fórmula mal leída del texto extraído (2024 titular B: es (x − 1/2)·e^(−x²)): se comprobó en el PDF.
+- Lint: 300 páginas, 0 errores.

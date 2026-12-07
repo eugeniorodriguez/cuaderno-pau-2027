@@ -3,7 +3,7 @@ tags: [indice]
 tipo: indice
 fuentes: []
 fecha_creacion: 2026-12-03
-fecha_actualizacion: 2026-12-03
+fecha_actualizacion: 2026-12-07
 ---
 # Cuaderno PAU 2027 · Índice
 
@@ -14,7 +14,7 @@ La base de conocimiento para preparar la PAU de Andalucía (junio de 2027). Se c
 - [[log]]: registro de cada ingesta.
 
 ## Asignaturas
-190 temas en 18 asignaturas. Historia de España y Lengua II están en **borrador**; el resto, en **esqueleto** (los saberes oficiales, sin explicar todavía).
+192 temas en 18 asignaturas. Historia de España y Lengua II están en **borrador**; el resto, en **esqueleto** (los saberes oficiales, sin explicar todavía).
 
 ### Comunes (fase de acceso)
 - [[lengua-castellana-y-literatura-ii]] (23 temas)
@@ -24,7 +24,7 @@ La base de conocimiento para preparar la PAU de Andalucía (junio de 2027). Se c
 - [[lengua-extranjera-frances-ii]] (7 temas)
 
 ### Ciencias y Tecnología
-- [[matematicas-ii]] (6 temas)
+- [[matematicas-ii]] (8 temas)
 - [[fisica]] (5 temas)
 - [[quimica]] (11 temas)
 - [[biologia]] (11 temas)
@@ -39,6 +39,12 @@ La base de conocimiento para preparar la PAU de Andalucía (junio de 2027). Se c
 - [[historia-del-arte]] (11 temas)
 - [[latin-ii]] (6 temas)
 - [[griego-ii]] (7 temas)
+
+## Primer tema completo
+- [[mat-t03-derivadas-y-aplicaciones]]: explicado punto por punto, con 2 animaciones.
+- Ejercicios PAU resueltos: [[mat-t03-e01-crecimiento-y-curvatura-2024]] · [[mat-t03-e02-extremos-absolutos-a-trozos-2025]] · [[mat-t03-e03-parametros-de-un-polinomio-2026]].
+- Examen PAU resuelto entero: [[mat-2026-titular]].
+- Conceptos: [[mat-derivada]] · [[mat-regla-de-la-cadena]] · [[mat-derivabilidad]] · [[mat-recta-tangente]] · [[mat-regla-de-lhopital]] · [[mat-monotonia-y-extremos]] · [[mat-curvatura-e-inflexion]] · [[mat-optimizacion]].
 
 ## Fuentes
 - Generales: [[pau-tabla-junta]] · [[pau-catalogo]] · [[matesenaccion-conceptos]]

@@ -9,7 +9,7 @@ fecha_actualizacion: 2026-12-03
 
 > Siete ejercicios de 2 puntos, respondes cinco (tres obligatorios y uno de cada bloque optativo) en 1 hora y 30 minutos.
 
-**Fuente:** [[mat-orientaciones-2026-2027]] · **Temas:** 6
+**Fuente:** [[mat-orientaciones-2026-2027]] · **Temas:** 8
 
 ## Cómo es el examen
 ### Estructura
@@ -26,7 +26,7 @@ fecha_actualizacion: 2026-12-03
 - Te dan la **tabla de la normal**. Puedes usar **regla**.
 
 ### Criterios de corrección
-- En cada ejercicio, **0,2 puntos** valoran el lenguaje matemático, la elección de estrategias y la toma de decisiones ([[mat-t06-resolucion-de-problemas]]).
+- En cada ejercicio, **0,2 puntos** valoran el lenguaje matemático, la elección de estrategias y la toma de decisiones ([[mat-t08-resolucion-de-problemas]]).
 - Plantear sin resolver no basta; si se pide una deducción razonada, aplicar una fórmula tampoco.
 - Un error en un apartado no se arrastra a los siguientes si su dificultad es equivalente.
 - Errores aritméticos: como mucho **−0,2 puntos** por ejercicio.
@@ -41,23 +41,25 @@ Solo se aplica en ejercicios que exijan un texto prolijo. Las dos primeras falta
 1. [[mat-t01-vectores-y-matrices]]
 
 ### B · Sentido de la medida
-2. [[mat-t02-analisis]]
+2. [[mat-t02-limites-y-continuidad]]
+3. [[mat-t03-derivadas-y-aplicaciones]]
+4. [[mat-t04-integrales]]
 
 ### C · Sentido espacial
-3. [[mat-t03-geometria-del-espacio]]
+5. [[mat-t05-geometria-del-espacio]]
 
 ### D · Sentido algebraico
-4. [[mat-t04-sistemas-de-ecuaciones]]
+6. [[mat-t06-sistemas-de-ecuaciones]]
 
 ### E · Sentido estocástico
-5. [[mat-t05-probabilidad]]
+7. [[mat-t07-probabilidad]]
 
 ### F · Sentido socioafectivo
-6. [[mat-t06-resolucion-de-problemas]]
+8. [[mat-t08-resolucion-de-problemas]]
 
 ## Exámenes
 - PAU 2024: [[mat-pau-2024]]
 - PAU 2025: [[mat-pau-2025]]
-- PAU 2026: [[mat-pau-2026]]
+- PAU 2026: [[mat-pau-2026]] · resuelto: [[mat-2026-titular]]
 
 Volver al [[index]].

@@ -54,9 +54,9 @@ Pendientes: llegarán con los exámenes de [[mat-pau-2024]], [[mat-pau-2025]] y 
 - El saber «Propiedades de las distintas clases de funciones» aparece en este bloque D; se copia donde está, aunque se trabaja con el Análisis.
 
 ## Relacionado
-[[mat-t01-vectores-y-matrices]] · [[mat-t03-geometria-del-espacio]] · [[mat-t02-analisis]].
+[[mat-t01-vectores-y-matrices]] · [[mat-t05-geometria-del-espacio]] · [[mat-t03-derivadas-y-aplicaciones]].
 
-← [[mat-t03-geometria-del-espacio]] · [[mat-t05-probabilidad]] →
+← [[mat-t05-geometria-del-espacio]] · [[mat-t07-probabilidad]] →
 
 ## Registro de iteraciones
 - **1 · 2026-12-03:** esqueleto creado a partir de las orientaciones oficiales 2026-2027.

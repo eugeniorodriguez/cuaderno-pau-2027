@@ -39,6 +39,12 @@ fecha_actualizacion: 2026-12-03
 - Se usan cuatro cifras decimales en los problemas de Estadística y Probabilidad.
 - Si al usar la tabla de la normal en sentido inverso no aparece un valor exacto, vale cualquier criterio (media aritmética, interpolación…).
 
+## 4. La probabilidad como medida de la incertidumbre
+**Lo que hay que saber (orientaciones):**
+- La probabilidad como medida de la incertidumbre asociada a fenómenos aleatorios: interpretación subjetiva, clásica y frecuentista.
+
+*(En las orientaciones este saber aparece en el bloque B, «Sentido de la medida».)*
+
 ## Lo imprescindible
 Pendiente (se redacta en la ingesta).
 
@@ -53,9 +59,9 @@ Pendientes: llegarán con los exámenes de [[mat-pau-2024]], [[mat-pau-2025]] y 
 - Esqueleto sacado de las orientaciones oficiales: falta redactar la explicación.
 
 ## Relacionado
-[[mat-t02-analisis]] · [[mat-t06-resolucion-de-problemas]] · [[mat-t04-sistemas-de-ecuaciones]].
+[[mat-t03-derivadas-y-aplicaciones]] · [[mat-t08-resolucion-de-problemas]] · [[mat-t06-sistemas-de-ecuaciones]].
 
-← [[mat-t04-sistemas-de-ecuaciones]] · [[mat-t06-resolucion-de-problemas]] →
+← [[mat-t06-sistemas-de-ecuaciones]] · [[mat-t08-resolucion-de-problemas]] →
 
 ## Registro de iteraciones
 - **1 · 2026-12-03:** esqueleto creado a partir de las orientaciones oficiales 2026-2027.

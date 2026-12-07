@@ -12,6 +12,6 @@ web de la Junta de Andalucía (ver [[pau-tabla-junta]]).
 
 - **Archivos:** 6 exámenes y 5 documentos de criterios, en `raw/pau/matematicas-ii/2026/`.
 - **Asignatura:** [[matematicas-ii]].
-- **Resueltos en la wiki:** ninguno todavía (llegan con la ingesta de cada tema).
+- **Resueltos en la wiki:** [[mat-2026-titular]] (convocatoria ordinaria).
 
 Volver al [[index]].

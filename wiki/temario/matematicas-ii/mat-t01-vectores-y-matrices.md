@@ -56,9 +56,9 @@ Pendientes: llegarán con los exámenes de [[mat-pau-2024]], [[mat-pau-2025]] y 
 - El documento pone los vectores y las matrices en el mismo bloque A; el examen los reparte entre Álgebra y Geometría.
 
 ## Relacionado
-[[mat-t04-sistemas-de-ecuaciones]] · [[mat-t03-geometria-del-espacio]] · [[mat-t06-resolucion-de-problemas]].
+[[mat-t06-sistemas-de-ecuaciones]] · [[mat-t05-geometria-del-espacio]] · [[mat-t08-resolucion-de-problemas]].
 
-[[mat-t02-analisis]] →
+[[mat-t02-limites-y-continuidad]] →
 
 ## Registro de iteraciones
 - **1 · 2026-12-03:** esqueleto creado a partir de las orientaciones oficiales 2026-2027.

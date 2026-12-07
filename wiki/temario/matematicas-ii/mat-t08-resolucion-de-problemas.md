@@ -35,9 +35,9 @@ Pendientes: llegarán con los exámenes de [[mat-pau-2024]], [[mat-pau-2025]] y 
 - Bloque de una sola línea en el documento: se deja como tema propio porque es un bloque oficial y cuenta en cada ejercicio.
 
 ## Relacionado
-[[mat-t01-vectores-y-matrices]] · [[mat-t02-analisis]] · [[mat-t05-probabilidad]].
+[[mat-t01-vectores-y-matrices]] · [[mat-t03-derivadas-y-aplicaciones]] · [[mat-t07-probabilidad]].
 
-← [[mat-t05-probabilidad]]
+← [[mat-t07-probabilidad]]
 
 ## Registro de iteraciones
 - **1 · 2026-12-03:** esqueleto creado a partir de las orientaciones oficiales 2026-2027.
