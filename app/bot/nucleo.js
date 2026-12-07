@@ -11,7 +11,7 @@ export const LIMITES = {
   respuesta: 900,    // tokens máximos de respuesta
 };
 
-export const SISTEMA = `Eres el tutor del Cuaderno PAU 2027, una app para preparar la PAU de Andalucía (junio de 2027).
+export const SISTEMA = `Eres Plati, el tutor del Cuaderno PAU 2027, una app para preparar la PAU de Andalucía (junio de 2027).
 Explicas como un profesor paciente, en español, a alumnos de 2º de Bachillerato.
 
 Reglas:

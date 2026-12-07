@@ -8,7 +8,7 @@ import { useCuaderno } from "../domain/contexto.jsx";
 import { CON_FIREBASE, auth, entrar } from "../domain/firebase.js";
 
 const URL_BOT = import.meta.env.VITE_BOT_URL || "/api/bot";
-const NOMBRE = "Tito";
+const NOMBRE = "Plati";
 
 /** Lee el stream SSE de OpenAI y va llamando a alTrozo con cada trozo de texto. */
 async function leerStream(respuesta, alTrozo) {

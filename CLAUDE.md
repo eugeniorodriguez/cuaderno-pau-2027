@@ -29,7 +29,7 @@ wiki/                la base de conocimiento (se puede abrir con Obsidian)
   fuentes/ asignaturas/ temario/<asig>/ ejercicios/<asig>/ examenes/<asig>/ conceptos/<asig>/<bloque>/
 scripts/             scraping de la web oficial y de matesenaccion.com
 app/                 la web: React 18 + Vite + Firebase (Auth con Google y Firestore) + PWA
-  bot/               el bot «Tito»: nucleo.js (prompt, límites y llamada a NVIDIA), worker.js (Cloudflare Worker), wrangler.toml
+  bot/               el bot «Plati»: nucleo.js (prompt, límites y llamada a NVIDIA), worker.js (Cloudflare Worker), wrangler.toml
   src/componentes/Bot.jsx · src/domain/buscador.js   chat flotante y buscador local (plan B)
   src/domain/firebase.js, usuario.js, contexto.jsx   sesión y tus datos (progreso y agenda)
   src/domain/        datos, rutas y la lectura de la wiki (wiki.js)

@@ -17,7 +17,7 @@ npm --prefix app run dev
 ```
 Abre http://localhost:5174. Sin configurar Firebase funciona en modo local.
 
-## El bot de ayuda («Tito»)
+## El bot de ayuda («Plati»)
 Responde solo con el material del Cuaderno usando un modelo gratuito de NVIDIA (build.nvidia.com). La clave nunca llega al
 navegador: en desarrollo la usa un middleware de Vite (`NVIDIA_API_KEY`, sin prefijo `VITE_`) y en producción un Cloudflare
 Worker gratuito (`app/bot/`) que además comprueba que hayas entrado con Google. Si no hay clave o la IA falla, busca en la wiki.
