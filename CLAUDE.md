@@ -56,13 +56,13 @@ firestore.rules      cada usuario solo lee y escribe usuarios/{uid}; todo lo dem
 - Lint de la wiki: `python3 .claude/skills/ingesta-wiki/lint.py` (0 errores antes de dar algo por terminado; informa de las cifras).
 - Descargar fuentes oficiales: `node scripts/scraping-examenes.mjs` (despacio, con reintentos y copia local; reintenta solo lo que falta).
 - Bot en local: `NVIDIA_API_KEY` en el entorno (mejor con 1Password: `op run --env-file=app/bot/.env.op -- npm --prefix app run dev`). Sin clave, el bot pasa al buscador local.
-- Bot en producción: `cd app/bot && npx wrangler deploy` (la clave, como secreto: `op read "op://…" | npx wrangler secret put NVIDIA_API_KEY`) y `VITE_BOT_URL` en `app/.env`.
+- Bot en producción: Worker `cuaderno-pau-bot` en Cloudflare (https://cuaderno-pau-bot.hermanito.workers.dev). Desplegar: `cd app/bot && npx wrangler deploy`. Clave como secreto, leída de 1Password y comprobada antes de subirla (si `op` falla, wrangler sube un secreto vacío). `VITE_BOT_URL` va en `app/.env.production`, que solo usa el build.
 - Publicar: `firebase deploy --only hosting` (proyecto `cuaderno-pau-2027`, sirve `app/dist`). En la fase 6 pasa a hacerlo la skill `publicar`.
 
 ## Fases (PROMPT.md §8)
 1. Esqueleto ✔
 2. Fuentes oficiales y una página por asignatura ✔ (18 asignaturas, 190 temas)
 3. Firebase + Auth + reglas + PWA ✔ (falta probar la entrada con Google)
-4. Bot con NVIDIA (middleware local + Cloudflare Worker) ← **aquí** (falta la clave de NVIDIA y la cuenta de Cloudflare)
+4. Bot con NVIDIA (middleware local + Cloudflare Worker) ← **aquí** (desplegado; falta probarlo con sesión de Google)
 5. Primer tema real
 6. Publicar
