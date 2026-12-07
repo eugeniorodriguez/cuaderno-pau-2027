@@ -7,7 +7,7 @@ fecha_actualizacion: 2026-12-03
 ---
 # En qué punto estamos
 
-**Fase actual:** 3 · Firebase + Auth + reglas + PWA (pendiente de probar la entrada con Google y de validar). Fase 2 validada.
+**Fase actual:** 5 · Primer tema real (siguiente). Fases 1, 2 y 4 validadas; la 3, a falta de ver el progreso guardado en Firestore.
 
 ## Hecho
 - Descargadas de la web de la Junta las orientaciones 2026-2027 de las 18 asignaturas y sus exámenes de 2024, 2025 y 2026 (618 PDF de exámenes y criterios). Ver [[pau-tabla-junta]] y [[pau-catalogo]].

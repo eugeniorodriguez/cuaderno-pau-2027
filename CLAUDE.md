@@ -62,7 +62,7 @@ firestore.rules      cada usuario solo lee y escribe usuarios/{uid}; todo lo dem
 ## Fases (PROMPT.md §8)
 1. Esqueleto ✔
 2. Fuentes oficiales y una página por asignatura ✔ (18 asignaturas, 190 temas)
-3. Firebase + Auth + reglas + PWA ✔ (falta probar la entrada con Google)
-4. Bot con NVIDIA (middleware local + Cloudflare Worker) ← **aquí** (desplegado; falta probarlo con sesión de Google)
-5. Primer tema real
+3. Firebase + Auth + reglas + PWA ✔ (entrada con Google probada; falta ver el progreso guardado en Firestore)
+4. Bot «Plati» con NVIDIA (middleware local + Cloudflare Worker) ✔ (probado con sesión de Google)
+5. Primer tema real ← **siguiente**
 6. Publicar

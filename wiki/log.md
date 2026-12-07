@@ -28,3 +28,6 @@ fecha_actualizacion: 2026-12-03
 ## 2026-12-03 · Fase 3 (app, sin cambios en la wiki)
 - Entrada con Google, progreso por tema y agenda en Firestore (o en el navegador sin sesión), reglas estrictas y PWA instalable con aviso de versión nueva.
 - Firestore del Cuaderno movido de EE. UU. (nam5) a Europa (eur3): base de datos borrada (solo tenía restos de la app anterior) y creada de nuevo, con las reglas publicadas.
+
+## 2026-12-07 · Fase 4 (app, sin cambios en la wiki)
+- Plati, la IA del Cuaderno: modelo gratuito de NVIDIA (Nemotron 3.5 Lightning, sin razonamiento previo), middleware local con la clave en 1Password y Cloudflare Worker que exige sesión de Google. Plan B: buscador local de la wiki.
