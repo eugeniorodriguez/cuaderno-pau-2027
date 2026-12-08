@@ -6,6 +6,8 @@ conceptos enlazados, agenda, progreso y un bot de ayuda que responde con tus apu
 Hecha con **Claude Code** (de pago) a partir del encargo de [PROMPT.md](PROMPT.md). El código y el contenido de este
 repositorio son gratuitos: descárgalo, cámbialo y hazte la tuya.
 
+**Para alumnos:** [MANUAL.md](MANUAL.md) (instalarla en el móvil, entrar y usar a Plati).
+
 ## Hazte la tuya
 1. Abre [PROMPT.md](PROMPT.md), cambia lo que va entre [corchetes] por tus datos.
 2. Abre Claude Code en una carpeta vacía y pégalo. Trabajará por fases y parará en cada una para que la revises.

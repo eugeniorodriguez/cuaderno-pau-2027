@@ -38,3 +38,7 @@ fecha_actualizacion: 2026-12-03
 - Creados 8 conceptos (analisis/), 3 ejercicios PAU resueltos y el examen [[mat-2026-titular]] resuelto entero. Todo recalculado con sympy.
 - Corregida una fórmula mal leída del texto extraído (2024 titular B: es (x − 1/2)·e^(−x²)): se comprobó en el PDF.
 - Lint: 300 páginas, 0 errores.
+
+## 2026-12-08 · Fase 6, publicación
+- Publicada la app desde una copia del commit (git archive) en https://cuaderno-pau-2027.web.app, con las reglas de Firestore y el Worker de Plati. El JS servido coincide con el compilado.
+- Manual de una página para alumnos en `MANUAL.md`.
