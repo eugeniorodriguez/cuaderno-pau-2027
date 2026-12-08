@@ -3,7 +3,7 @@ tags: [biologia, asignatura]
 tipo: asignatura
 fuentes: [raw/pau/biologia/orientaciones-2026-2027.pdf]
 fecha_creacion: 2026-12-03
-fecha_actualizacion: 2026-12-03
+fecha_actualizacion: 2026-12-08
 ---
 # Biología
 
@@ -44,7 +44,7 @@ fecha_actualizacion: 2026-12-03
 4. [[bio-t04-acidos-nucleicos-y-vitaminas]]
 
 ### Bloque B · Genética molecular
-5. [[bio-t05-adn-genomas-y-replicacion]]
+5. [[bio-t05-adn-genomas-y-replicacion]] · explicado (borrador), con 3 ejercicios PAU resueltos
 6. [[bio-t06-expresion-genica-y-mutaciones]]
 
 ### Bloque C · Biología celular

@@ -14,8 +14,10 @@ fecha_actualizacion: 2026-12-08
 - Una página por asignatura (cómo es el examen y temario PAU) y **190 temas**: [[historia-de-espana]] y [[lengua-castellana-y-literatura-ii]] en **borrador**; las otras 16, en **esqueleto** con los saberes oficiales copiados del documento.
 - 75 páginas de fuente, con las erratas y lagunas que hemos encontrado en cada documento.
 - Lint: 286 páginas, 0 errores.
+- **Plan B del directo (rama `plan-b-biologia-replicacion`):** [[bio-t05-adn-genomas-y-replicacion]] explicado en 9 puntos (borrador, iteración 2), con 3 ejercicios PAU resueltos y 7 conceptos de genética molecular. Sin fusionar con `main`.
 
 ## Pendiente
+- Que un profesor de Biología revise [[bio-t05-adn-genomas-y-replicacion]] y sus «Dudas abiertas» (elementos del gen, cifras de velocidad y de fragmentos de Okazaki, tipos de ADN polimerasa).
 - Que un profesor de Matemáticas revise [[mat-t03-derivadas-y-aplicaciones]] para marcarlo como validado.
 - Avisos del lint (enlaces entrantes y densidad): se resuelven en la fase 5, con las páginas de conceptos.
 - Latín y Griego remiten a material de la web de sus Ponencias que no está en `raw/` (antologías y corpus): hay que traerlo.

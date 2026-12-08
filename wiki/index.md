@@ -3,7 +3,7 @@ tags: [indice]
 tipo: indice
 fuentes: []
 fecha_creacion: 2026-12-03
-fecha_actualizacion: 2026-12-07
+fecha_actualizacion: 2026-12-08
 ---
 # Preparación PAU 2027 · Índice
 
@@ -40,11 +40,12 @@ La base de conocimiento para preparar la PAU de Andalucía (junio de 2027). Se c
 - [[latin-ii]] (6 temas)
 - [[griego-ii]] (7 temas)
 
-## Primer tema completo
+## Temas completos
 - [[mat-t03-derivadas-y-aplicaciones]]: explicado punto por punto, con 2 animaciones.
 - Ejercicios PAU resueltos: [[mat-t03-e01-crecimiento-y-curvatura-2024]] · [[mat-t03-e02-extremos-absolutos-a-trozos-2025]] · [[mat-t03-e03-parametros-de-un-polinomio-2026]].
 - Examen PAU resuelto entero: [[mat-2026-titular]].
 - Conceptos: [[mat-derivada]] · [[mat-regla-de-la-cadena]] · [[mat-derivabilidad]] · [[mat-recta-tangente]] · [[mat-regla-de-lhopital]] · [[mat-monotonia-y-extremos]] · [[mat-curvatura-e-inflexion]] · [[mat-optimizacion]].
+- [[bio-t05-adn-genomas-y-replicacion]] (Biología): 9 puntos explicados; ejercicios [[bio-t05-e01-replicacion-en-una-bacteria-2026]] · [[bio-t05-e02-horquilla-de-replicacion-2024]] · [[bio-t05-e03-reglas-de-chargaff-2024]]; conceptos [[bio-replicacion-semiconservativa]] · [[bio-horquilla-de-replicacion]] · [[bio-fragmentos-de-okazaki]] · [[bio-enzimas-de-la-replicacion]] · [[bio-reglas-de-chargaff]] · [[bio-gen-y-alelo]] · [[bio-genoma-procariota-y-eucariota]].
 
 ## Fuentes
 - Generales: [[pau-tabla-junta]] · [[pau-catalogo]] · [[matesenaccion-conceptos]]
