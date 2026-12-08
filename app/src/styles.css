@@ -195,3 +195,9 @@ button { font: inherit; cursor: pointer; }
 .bot-panel form button { border: 0; border-radius: 10px; padding: 0 14px; font-weight: 700; background: var(--acento); color: white; }
 .bot-panel form button:disabled { opacity: .5; }
 .enlace-boton { border: 0; background: none; color: var(--acento-2); text-decoration: underline; padding: 0; font: inherit; cursor: pointer; }
+
+/* Tablas de la wiki (Markdown) */
+.tabla-wiki { overflow-x: auto; margin: 12px 0; }
+.tabla-wiki table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+.tabla-wiki th, .tabla-wiki td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--borde); }
+.tabla-wiki th { color: var(--suave); font-weight: 600; background: var(--superficie); }

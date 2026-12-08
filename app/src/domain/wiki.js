@@ -72,6 +72,18 @@ function enLinea(t) {
 export function aHtml(md) {
   let html = "", parrafo = [];
   let bloque = null; // bloque de código abierto: { lenguaje, lineas }
+  let tabla = [];    // filas de una tabla Markdown (| a | b |) pendientes de pintar
+  // Celdas de una fila: parte por «|», pero no dentro de un [[enlace|texto]].
+  const celdas = (fila) => fila.trim().replace(/^\||\|$/g, "").split(/\|(?![^\[]*\]\])/).map((c) => c.trim());
+  const cerrarTabla = () => {
+    if (!tabla.length) return;
+    const filas = tabla.map(celdas);
+    tabla = [];
+    const conCabecera = filas.length > 1 && filas[1].every((c) => /^:?-{3,}:?$/.test(c));
+    const cabecera = conCabecera ? `<thead><tr>${filas[0].map((c) => `<th>${enLinea(c)}</th>`).join("")}</tr></thead>` : "";
+    const cuerpo = (conCabecera ? filas.slice(2) : filas).map((f) => `<tr>${f.map((c) => `<td>${enLinea(c)}</td>`).join("")}</tr>`).join("");
+    html += `<div class="tabla-wiki"><table>${cabecera}<tbody>${cuerpo}</tbody></table></div>`;
+  };
   const pila = []; // listas abiertas: [{ tipo, nivel }]
   const cerrarListas = (hasta = -1) => { while (pila.length && pila.at(-1).nivel > hasta) html += `</li></${pila.pop().tipo}>`; };
   const cerrarParrafo = () => { if (parrafo.length) { html += `<p>${enLinea(parrafo.join(" "))}</p>`; parrafo = []; } };
@@ -99,6 +111,8 @@ export function aHtml(md) {
       bloque = { lenguaje: m[1].toLowerCase(), lineas: [] };
       continue;
     }
+    if (/^ *\|/.test(l)) { cerrarParrafo(); cerrarListas(); tabla.push(l); continue; }
+    cerrarTabla();
     if (!l.trim()) { cerrarParrafo(); cerrarListas(); continue; }
     if ((m = l.match(/^(#{1,4}) (.+)/))) {
       cerrarParrafo(); cerrarListas();
@@ -120,6 +134,6 @@ export function aHtml(md) {
     parrafo.push(l.trim());
   }
   if (bloque) cerrarBloque(); // bloque sin cerrar: se cierra al final
-  cerrarParrafo(); cerrarListas();
+  cerrarTabla(); cerrarParrafo(); cerrarListas();
   return html;
 }
