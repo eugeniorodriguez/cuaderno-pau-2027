@@ -1,6 +1,6 @@
 # Preparación PAU 2027 · Manual para alumnos
 
-**https://cuaderno-pau-2027.web.app** · gratis, sin anuncios.
+**https://preparacion-pau-2027.web.app** · gratis, sin anuncios.
 
 ## 1. Instálala en el móvil (30 segundos)
 - **Android (Chrome):** abre la dirección → menú ⋮ → **Instalar aplicación** (o «Añadir a pantalla de inicio»).

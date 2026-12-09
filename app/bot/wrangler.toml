@@ -5,5 +5,5 @@ compatibility_date = "2026-12-01"
 
 [vars]
 FIREBASE_PROJECT_ID = "cuaderno-pau-2027"
-ORIGENES = "https://cuaderno-pau-2027.web.app,https://cuaderno-pau-2027.firebaseapp.com,http://localhost:4174"
+ORIGENES = "https://preparacion-pau-2027.web.app,https://preparacion-pau-2027.firebaseapp.com,https://cuaderno-pau-2027.web.app,https://cuaderno-pau-2027.firebaseapp.com,http://localhost:4174"
 NVIDIA_MODEL = "nvidia/nemotron-3.5-lightning-30b-a3b"
