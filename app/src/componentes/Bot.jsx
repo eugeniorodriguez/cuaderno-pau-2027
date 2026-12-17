@@ -9,6 +9,23 @@ import { CON_FIREBASE, auth, entrar } from "../domain/firebase.js";
 
 const URL_BOT = import.meta.env.VITE_BOT_URL || "/api/bot";
 const NOMBRE = "Plati";
+const URL_USO = URL_BOT.replace(/\/$/, "") + "/uso";
+
+/** Barra con lo que lleva gastado la clave de NVIDIA entre todos (la cuenta la lleva el Worker o el servidor local). */
+function UsoClave({ uso }) {
+  if (!uso) return null;
+  const parte = Math.min(1, uso.minuto / uso.limite);
+  const nivel = parte >= 0.9 ? "lleno" : parte >= 0.6 ? "medio" : "bien";
+  return (
+    <div className={`bot-uso ${nivel}`} title="La clave gratuita de NVIDIA no tiene cupo diario ni mensual: solo unas 40 preguntas por minuto entre todos.">
+      <div className="bot-uso-barra"><span style={{ width: `${parte * 100}%` }} /></div>
+      <p>
+        Clave de NVIDIA, entre todos: <strong>{uso.minuto}/{uso.limite}</strong> en el último minuto ·{" "}
+        {uso.quedan ? <>quedan <strong>{uso.quedan}</strong></> : <strong>llena, se libera en {uso.libera} s</strong>} · hoy {uso.hoy}
+      </p>
+    </div>
+  );
+}
 
 /** Lee el stream SSE de OpenAI y va llamando a alTrozo con cada trozo de texto. */
 async function leerStream(respuesta, alTrozo) {
@@ -38,8 +55,18 @@ export default function Bot() {
   const [mensajes, setMensajes] = useState([]);
   const [texto, setTexto] = useState("");
   const [ocupado, setOcupado] = useState(false);
+  const [uso, setUso] = useState(null);
   const final = useRef(null);
   useEffect(() => { final.current?.scrollIntoView({ block: "end" }); }, [mensajes.length, abierto]);
+
+  // Con el chat abierto, se pregunta cada 15 s cuánto lleva la clave (así se ve cómo se van liberando huecos).
+  useEffect(() => {
+    if (!abierto) return;
+    const leer = () => { if (!document.hidden) fetch(URL_USO).then((r) => (r.ok ? r.json() : null)).then((u) => u && setUso(u)).catch(() => {}); };
+    leer();
+    const reloj = setInterval(leer, 15_000);
+    return () => clearInterval(reloj);
+  }, [abierto]);
 
   // En producción el bot exige sesión de Google (el Worker comprueba el token). En desarrollo no hace falta.
   const necesitaSesion = CON_FIREBASE && import.meta.env.PROD && !usuario;
@@ -64,6 +91,7 @@ export default function Bot() {
       const cabeceras = { "Content-Type": "application/json" };
       if (auth?.currentUser) cabeceras.Authorization = `Bearer ${await auth.currentUser.getIdToken()}`;
       const r = await fetch(URL_BOT, { method: "POST", headers: cabeceras, body: JSON.stringify({ mensajes: historial, material }) });
+      try { const u = r.headers.get("X-Plati-Uso"); if (u) setUso(JSON.parse(u)); } catch { /* sin cifras */ }
       if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error ?? `Error ${r.status}`);
       await leerStream(r, (t) => setMensajes((ms) => { const c = [...ms]; c[c.length - 1] = { ...c.at(-1), content: c.at(-1).content + t }; return c; }));
     } catch (err) {
@@ -83,6 +111,7 @@ export default function Bot() {
         <button className={`bot-lupa ${modoBusqueda ? "activo" : ""}`} onClick={() => setModoBusqueda(!modoBusqueda)} title="Buscar en la wiki sin IA">⌕</button>
         <button onClick={() => setAbierto(false)} aria-label="Cerrar">×</button>
       </header>
+      <UsoClave uso={uso} />
       <div className="bot-mensajes">
         {!mensajes.length && <p className="suave">Pregúntame sobre la página que tienes abierta: te respondo solo con el material de Preparación PAU.
           {necesitaSesion && <> Para usar la IA, <button className="enlace-boton" onClick={() => entrar()}>entra con Google</button>; mientras, busco en la wiki.</>}</p>}

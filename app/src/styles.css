@@ -188,6 +188,13 @@ button { font: inherit; cursor: pointer; }
 .bot-msg.user { background: var(--acento); color: white; justify-self: end; }
 .bot-msg.assistant { background: var(--fondo); white-space: normal; }
 .bot-msg.assistant .wiki p { margin: 4px 0; }
+.bot-uso { padding: 8px 16px 10px; border-bottom: 1px solid var(--borde); font-size: .92rem; }
+.bot-uso p { margin: 6px 0 0; line-height: 1.35; }
+.bot-uso-barra { height: 8px; border-radius: 99px; background: var(--superficie); border: 1px solid var(--borde); overflow: hidden; }
+.bot-uso-barra span { display: block; height: 100%; border-radius: 99px; background: #2e8b57; transition: width .4s; }
+.bot-uso.medio .bot-uso-barra span { background: #d4a017; }
+.bot-uso.lleno .bot-uso-barra span { background: var(--acento); }
+.bot-uso.lleno p strong { color: var(--acento); }
 .bot-msg .formula { margin: 8px 0; overflow-x: auto; overflow-y: hidden; }
 .bot-msg .katex { font-size: 1.12em; }
 .bot-msg .formula .katex { font-size: 1.5em; }

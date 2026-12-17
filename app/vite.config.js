@@ -5,7 +5,7 @@ import { VitePWA } from "vite-plugin-pwa";
 import { createReadStream, existsSync, statSync } from "node:fs";
 import { cp } from "node:fs/promises";
 import path from "node:path";
-import { validar, llamarNvidia } from "./bot/nucleo.js";
+import { validar, llamarNvidia, Contador } from "./bot/nucleo.js";
 
 const PAU = path.resolve(import.meta.dirname, "../raw/pau");
 
@@ -29,16 +29,23 @@ function pdfsOficiales() {
 
 /** Bot en desarrollo: POST /api/bot. La clave sale de NVIDIA_API_KEY (variable de entorno o app/.env, SIN prefijo VITE_). */
 function botLocal(env) {
+  const contador = new Contador(); // en local, el contador vive mientras dure el servidor
   return {
     name: "bot-local",
     configureServer(server) {
       server.middlewares.use("/api/bot", async (req, res) => {
+        if (req.method === "GET" && req.url.startsWith("/uso")) {
+          res.setHeader("Content-Type", "application/json");
+          return res.end(JSON.stringify(contador.estado()));
+        }
         if (req.method !== "POST") { res.statusCode = 405; return res.end(); }
         let texto = "";
         for await (const trozo of req) texto += trozo;
         const datos = validar(JSON.parse(texto || "{}"));
         if (datos.error) { res.statusCode = 400; return res.end(JSON.stringify({ error: datos.error })); }
         try {
+          if (!env.NVIDIA_API_KEY) throw Object.assign(new Error("Sin clave de NVIDIA"), { estado: 503 });
+          res.setHeader("X-Plati-Uso", JSON.stringify(contador.registrar()));
           const r = await llamarNvidia(datos, { clave: env.NVIDIA_API_KEY, modelo: env.NVIDIA_MODEL });
           res.setHeader("Content-Type", "text/event-stream");
           res.setHeader("Cache-Control", "no-cache");
