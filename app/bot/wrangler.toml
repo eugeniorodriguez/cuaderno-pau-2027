@@ -7,3 +7,12 @@ compatibility_date = "2026-12-01"
 FIREBASE_PROJECT_ID = "cuaderno-pau-2027"
 ORIGENES = "https://preparacion-pau-2027.web.app,https://preparacion-pau-2027.firebaseapp.com,https://cuaderno-pau-2027.web.app,https://cuaderno-pau-2027.firebaseapp.com,http://localhost:4174"
 NVIDIA_MODEL = "nvidia/nemotron-3.5-lightning-30b-a3b"
+
+# Contador común de preguntas a NVIDIA (un Durable Object con SQLite, incluido en el plan gratuito).
+[[durable_objects.bindings]]
+name = "CONTADOR"
+class_name = "ContadorUso"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ContadorUso"]

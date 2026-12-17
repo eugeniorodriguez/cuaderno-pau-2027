@@ -72,3 +72,27 @@ export async function llamarNvidia(datos, { clave, modelo } = {}) {
   if (!r.ok) throw Object.assign(new Error(`NVIDIA respondió ${r.status}`), { estado: r.status === 429 ? 429 : 502 });
   return r;
 }
+
+// ── Contador de uso de la clave ─────────────────────────────────────────────────────────────────────────────────────
+// NVIDIA no dice cuánto llevas: la clave gratuita no tiene cupo diario ni mensual, solo unas 40 peticiones por minuto
+// (cifra no oficial; compruébala en build.nvidia.com). Así que contamos nosotros todas las preguntas que van a NVIDIA.
+export const LIMITE_POR_MINUTO = 40;
+
+const diaDeHoy = (ahora) => new Date(ahora).toLocaleDateString("sv-SE", { timeZone: "Europe/Madrid" });
+
+/** Ventana deslizante de 60 s + total del día (hora de Madrid). Sirve igual en el Worker que en el servidor local. */
+export class Contador {
+  constructor({ dia = "", hoy = 0 } = {}) { this.marcas = []; this.dia = dia; this.hoy = hoy; }
+  limpiar(ahora) {
+    this.marcas = this.marcas.filter((t) => ahora - t < 60_000);
+    if (this.dia !== diaDeHoy(ahora)) { this.dia = diaDeHoy(ahora); this.hoy = 0; }
+  }
+  registrar(ahora = Date.now()) { this.limpiar(ahora); this.marcas.push(ahora); this.hoy++; return this.estado(ahora); }
+  estado(ahora = Date.now()) {
+    this.limpiar(ahora);
+    const minuto = this.marcas.length;
+    // Segundos hasta que la pregunta más antigua salga de la ventana (lo que tarda en liberarse un hueco).
+    const libera = minuto ? Math.max(0, Math.ceil((this.marcas[0] + 60_000 - ahora) / 1000)) : 0;
+    return { limite: LIMITE_POR_MINUTO, minuto, quedan: Math.max(0, LIMITE_POR_MINUTO - minuto), hoy: this.hoy, libera };
+  }
+}
