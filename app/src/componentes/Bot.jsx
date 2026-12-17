@@ -56,6 +56,9 @@ export default function Bot() {
   const [texto, setTexto] = useState("");
   const [ocupado, setOcupado] = useState(false);
   const [uso, setUso] = useState(null);
+  // Tamaño del chat: normal o grande (se recuerda en este navegador).
+  const [grande, setGrande] = useState(() => localStorage.getItem("plati-grande") === "1");
+  useEffect(() => { localStorage.setItem("plati-grande", grande ? "1" : "0"); }, [grande]);
   const final = useRef(null);
   useEffect(() => { final.current?.scrollIntoView({ block: "end" }); }, [mensajes.length, abierto]);
 
@@ -104,11 +107,13 @@ export default function Bot() {
   if (!abierto) return <button className="bot-boton" onClick={() => setAbierto(true)} aria-label={`Preguntar a ${NOMBRE}`}>💬</button>;
 
   return (
-    <section className="bot-panel" aria-label={`Chat con ${NOMBRE}`}>
+    <section className={`bot-panel ${grande ? "grande" : ""}`} aria-label={`Chat con ${NOMBRE}`}>
       <header>
         <strong>{NOMBRE}</strong>
         <span className="suave">{modoBusqueda ? "buscando en la wiki" : "responde con tus apuntes"}</span>
         <button className={`bot-lupa ${modoBusqueda ? "activo" : ""}`} onClick={() => setModoBusqueda(!modoBusqueda)} title="Buscar en la wiki sin IA">⌕</button>
+        <button className="bot-tamano" onClick={() => setGrande(!grande)} aria-label={grande ? "Volver al tamaño normal" : "Agrandar el chat"}
+          title={grande ? "Volver al tamaño normal" : "Agrandar el chat"}>{grande ? "⤡" : "⤢"}</button>
         <button onClick={() => setAbierto(false)} aria-label="Cerrar">×</button>
       </header>
       <UsoClave uso={uso} />
