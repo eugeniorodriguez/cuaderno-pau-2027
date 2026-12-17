@@ -7,7 +7,7 @@ fecha_actualizacion: 2026-12-17
 ---
 # Vectores, matrices y determinantes
 
-> **Explicación:** esqueleto · **Iteración:** 2
+> **Explicación:** esqueleto · **Iteración:** 3
 
 **Asignatura:** [[matematicas-ii]] · **Bloque:** A · Sentido numérico · **Fuente:** [[mat-orientaciones-2026-2027]]
 
@@ -69,8 +69,9 @@ Solo se puede si las dimensiones de dentro coinciden: (m×**n**)·(**n**×p) da 
 mat-producto
 ```
 
-**Lo que el producto no cumple.** En general **AB ≠ BA**: aquí A gira 90° y B estira al doble; hacer primero una y
-luego la otra lleva la misma F a sitios distintos. Por eso (A + B)² = A² + AB + BA + B², y no A² + 2AB + B².
+**Lo que el producto no cumple.** En general **AB ≠ BA**. Con A = (1 2; 0 1) y B = (1 0; 3 1) sale
+AB = (7 2; 3 1), pero BA = (1 2; 3 7): cambiar el orden cambia el resultado. Por eso (A + B)² = A² + AB + BA + B²,
+y no A² + 2AB + B².
 
 ```anim
 mat-no-conmuta
@@ -117,3 +118,4 @@ Pendientes: llegarán con los exámenes de [[mat-pau-2024]], [[mat-pau-2025]] y 
 ## Registro de iteraciones
 - **1 · 2026-12-03:** esqueleto creado a partir de las orientaciones oficiales 2026-2027.
 - **2 · 2026-12-17:** animaciones de matrices (tipos, traspuesta, suma, producto, AB ≠ BA y potencias) traídas de matesenaccion.com en el punto 2.
+- **3 · 2026-12-17:** la animación de AB ≠ BA pasa a ser con números (la de la F girada no se entendía).
