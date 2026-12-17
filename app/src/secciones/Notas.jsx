@@ -40,22 +40,25 @@ export default function Notas() {
   const { notas: guardadas, setNotas, enNube, usuario } = useCuaderno();
   // Copia local para escribir sin esperas; se guarda (en tu cuenta o en el navegador) 0,7 s después del último cambio.
   const [n, setN] = useState(() => ({ ...NOTAS_VACIAS, ...(guardadas ?? {}), pau: { ...NOTAS_VACIAS.pau, ...(guardadas?.pau ?? {}) } }));
-  const cambiado = useRef(false);
+  // Cambios tuyos sin guardar todavía: mientras los haya, no se pisan con lo que llega de la cuenta; en cuanto se guardan,
+  // esta pantalla vuelve a seguir lo guardado (así ves al momento lo que apuntes en el móvil o en otra pestaña).
+  const edicion = useRef(0), guardada = useRef(0);
   const [estado, setEstado] = useState("");
   useEffect(() => {
-    // Mientras no hayas tocado nada, manda lo guardado (en tu cuenta si has entrado; si no, en el navegador).
-    if (!cambiado.current) setN({ ...NOTAS_VACIAS, ...(guardadas ?? {}), pau: { ...NOTAS_VACIAS.pau, ...(guardadas?.pau ?? {}) } });
+    if (edicion.current === guardada.current) setN({ ...NOTAS_VACIAS, ...(guardadas ?? {}), pau: { ...NOTAS_VACIAS.pau, ...(guardadas?.pau ?? {}) } });
   }, [guardadas, usuario?.uid]);
-  // Al entrar o salir de la cuenta, se empieza de nuevo desde lo guardado allí.
-  useEffect(() => { cambiado.current = false; }, [usuario?.uid]);
+  // Al entrar o salir de la cuenta, manda lo guardado allí.
+  useEffect(() => { guardada.current = edicion.current; }, [usuario?.uid]);
   useEffect(() => {
-    if (!cambiado.current) return;
+    if (edicion.current === guardada.current) return; // el cambio viene de lo guardado, no de ti
+    const version = edicion.current;
     setEstado("Guardando…");
-    const t = setTimeout(() => setNotas(n).then(() => setEstado(enNube ? "Guardado en tu cuenta" : "Guardado en este navegador"))
+    const t = setTimeout(() => setNotas(n)
+      .then(() => { guardada.current = Math.max(guardada.current, version); setEstado(enNube ? "Guardado en tu cuenta" : "Guardado en este navegador"); })
       .catch((e) => setEstado(`No se ha podido guardar (${e.code ?? e.message})`)), 700);
     return () => clearTimeout(t);
   }, [n]);
-  const cambiar = (f) => { cambiado.current = true; setN((v) => f(structuredClone(v))); };
+  const cambiar = (f) => { edicion.current++; setN((v) => f(structuredClone(v))); };
 
   return (
     <>
