@@ -32,6 +32,6 @@ export const alto = (ancho) => (ancho < 460 ? 250 : 300);
 
 /** Envuelve un módulo de matesenaccion para que lo entienda el registro de la app. */
 export const mea = (cargar) => () => cargar().then((m) => ({
-  alto,
+  alto: m.alto ?? alto, // si el módulo trae su propia altura, manda la suya
   default: (app, entorno) => m.default(app, { ...entorno, colores: coloresMea(entorno.colores) }),
 }));

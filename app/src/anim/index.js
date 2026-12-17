@@ -21,6 +21,6 @@ export const REGISTRO = {
   "mat-traspuesta": mea(() => import("./mea/matTraspuesta.js")),
   "mat-suma": mea(() => import("./mea/matSuma.js")),
   "mat-producto": mea(() => import("./mea/matProducto.js")),
-  "mat-no-conmuta": mea(() => import("./mea/matNoConmuta.js")),
+  "mat-no-conmuta": mea(() => import("./mea/matNoConmutaNumeros.js")), // con números, no con la F girada
   "mat-potencias": mea(() => import("./mea/matPotencias.js")),
 };
