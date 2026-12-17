@@ -6,12 +6,15 @@ service cloud.firestore {
 
     function propio(uid) { return request.auth != null && request.auth.uid == uid; }
 
-    // Progreso por tema (0-4) y agenda de exámenes.
+    // Progreso por tema (0-4), agenda de exámenes y notas (1º y 2º de Bachillerato y PAU).
     function datosValidos() {
       let d = request.resource.data;
-      return d.keys().hasOnly(['progreso', 'agenda', 'actualizado'])
+      return d.keys().hasOnly(['progreso', 'agenda', 'notas', 'actualizado'])
         && (!('progreso' in d) || (d.progreso is map && d.progreso.size() <= 400))
         && (!('agenda' in d) || (d.agenda is list && d.agenda.size() <= 200))
+        && (!('notas' in d) || (d.notas is map && d.notas.keys().hasOnly(['primero', 'segundo', 'pau', 'objetivo'])
+            && (!('primero' in d.notas) || (d.notas.primero is list && d.notas.primero.size() <= 30))
+            && (!('segundo' in d.notas) || (d.notas.segundo is list && d.notas.segundo.size() <= 30))))
         && (!('actualizado' in d) || d.actualizado == request.time);
     }
 
