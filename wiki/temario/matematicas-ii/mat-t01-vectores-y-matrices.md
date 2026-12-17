@@ -1,13 +1,13 @@
 ---
 tags: [matematicas-ii, temario, a-sentido-numerico]
 tipo: tema
-fuentes: [raw/pau/matematicas-ii/orientaciones-2026-2027.pdf]
+fuentes: [raw/pau/matematicas-ii/orientaciones-2026-2027.pdf, raw/matesenaccion/conceptos.json]
 fecha_creacion: 2026-12-03
-fecha_actualizacion: 2026-12-03
+fecha_actualizacion: 2026-12-17
 ---
 # Vectores, matrices y determinantes
 
-> **Explicación:** esqueleto · **Iteración:** 1
+> **Explicación:** esqueleto · **Iteración:** 2
 
 **Asignatura:** [[matematicas-ii]] · **Bloque:** A · Sentido numérico · **Fuente:** [[mat-orientaciones-2026-2027]]
 
@@ -29,6 +29,60 @@ fecha_actualizacion: 2026-12-03
 **Notación oficial:**
 - AB es el producto de A por B; Aᵗ, la traspuesta; A⁻¹, la inversa de la matriz regular A.
 - Iₙ es la matriz identidad de orden n y Oₙ la matriz nula de orden n.
+
+### Verlo en movimiento
+Animaciones de [[matesenaccion-conceptos|matesenaccion.com]], una por cada cosa que piden las orientaciones.
+
+**Qué es una matriz.** Una tabla de m filas y n columnas (dimensión m×n). El elemento aᵢⱼ está en la fila i y la
+columna j: primero la fila, después la columna. Una **matriz fila** es 1×n y una **matriz columna**, m×1.
+
+```anim
+mat-elemento
+```
+
+**Tipos de matrices cuadradas.** Fíjate en dónde están los ceros: debajo de la diagonal (triangular superior), encima
+(triangular inferior), fuera de ella (diagonal) o en todas partes (nula Oₙ). La identidad Iₙ tiene unos en la diagonal.
+En la simétrica cada aᵢⱼ es igual a aⱼᵢ; en la antisimétrica es su opuesto, y por eso su diagonal es de ceros.
+
+```anim
+mat-tipos
+```
+
+**La traspuesta.** Aᵗ cambia filas por columnas: aᵢⱼ pasa a la posición (j, i), como un reflejo sobre la diagonal.
+Una matriz es simétrica si A = Aᵗ y antisimétrica si Aᵗ = −A.
+
+```anim
+mat-traspuesta
+```
+
+**Suma y producto por un número.** Casilla a casilla: cada elemento del resultado sale solo de los que están en su
+mismo sitio. Por eso solo se suman matrices de la misma dimensión.
+
+```anim
+mat-suma
+```
+
+**Producto de matrices.** Cada elemento de AB es una fila de A por una columna de B (término a término, y se suma).
+Solo se puede si las dimensiones de dentro coinciden: (m×**n**)·(**n**×p) da m×p.
+
+```anim
+mat-producto
+```
+
+**Lo que el producto no cumple.** En general **AB ≠ BA**: aquí A gira 90° y B estira al doble; hacer primero una y
+luego la otra lleva la misma F a sitios distintos. Por eso (A + B)² = A² + AB + BA + B², y no A² + 2AB + B².
+
+```anim
+mat-no-conmuta
+```
+
+**Potencias en situaciones cíclicas.** Se calculan A², A³… hasta ver el patrón (o hasta que vuelve a salir I o A).
+Si R⁴ = I, entonces Rⁿ solo depende del resto de dividir n entre 4: R²⁰²⁷ = R³ porque 2027 = 4·506 + 3.
+
+```anim
+mat-potencias
+```
+
 
 ## 3. Determinantes, matriz inversa y rango
 **Lo que hay que saber (orientaciones):**
@@ -62,3 +116,4 @@ Pendientes: llegarán con los exámenes de [[mat-pau-2024]], [[mat-pau-2025]] y 
 
 ## Registro de iteraciones
 - **1 · 2026-12-03:** esqueleto creado a partir de las orientaciones oficiales 2026-2027.
+- **2 · 2026-12-17:** animaciones de matrices (tipos, traspuesta, suma, producto, AB ≠ BA y potencias) traídas de matesenaccion.com en el punto 2.
