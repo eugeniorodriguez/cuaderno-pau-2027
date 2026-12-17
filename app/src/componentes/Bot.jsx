@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useRuta } from "../domain/ruta.js";
 import { buscar, materialPara } from "../domain/buscador.js";
 import { aHtmlConFormulas } from "../domain/formulas.js";
+import { MARCA_IR, sinMarca, resolverDestino } from "../domain/navegar.js";
 import { useCuaderno } from "../domain/contexto.jsx";
 import { CON_FIREBASE, auth, entrar } from "../domain/firebase.js";
 
@@ -96,7 +97,18 @@ export default function Bot() {
       const r = await fetch(URL_BOT, { method: "POST", headers: cabeceras, body: JSON.stringify({ mensajes: historial, material }) });
       try { const u = r.headers.get("X-Plati-Uso"); if (u) setUso(JSON.parse(u)); } catch { /* sin cifras */ }
       if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error ?? `Error ${r.status}`);
-      await leerStream(r, (t) => setMensajes((ms) => { const c = [...ms]; c[c.length - 1] = { ...c.at(-1), content: c.at(-1).content + t }; return c; }));
+      let respuesta = "";
+      await leerStream(r, (t) => { respuesta += t; setMensajes((ms) => { const c = [...ms]; c[c.length - 1] = { ...c.at(-1), content: c.at(-1).content + t }; return c; }); });
+      // «Llévame a…»: Plati deja la marca [[ir: …]] y aquí se busca la página de verdad y se abre.
+      const ir = respuesta.match(MARCA_IR);
+      if (ir) {
+        const destino = resolverDestino(ir[1]);
+        setMensajes((ms) => { const c = [...ms]; c[c.length - 1] = { ...c.at(-1), destino: destino ?? { noEncontrado: ir[1].trim() } }; return c; });
+        if (destino) {
+          location.hash = destino.ruta;
+          if (matchMedia("(max-width: 759px)").matches) setAbierto(false); // en el móvil el chat tapa la página
+        }
+      }
     } catch (err) {
       // Plan B: la IA no está disponible → buscador local.
       setMensajes((ms) => [...ms.slice(0, -1), { role: "aviso", content: `${NOMBRE} no está disponible ahora (${err.message}). Te enseño lo que hay en Preparación PAU:` },
@@ -128,7 +140,9 @@ export default function Bot() {
           </div>
         ) : (
           <div key={i} className={`bot-msg ${m.role}`}>
-            {m.role === "assistant" ? (m.content ? <div className="wiki" dangerouslySetInnerHTML={{ __html: aHtmlConFormulas(m.content) }} /> : <span className="suave">pensando…</span>) : m.content}
+            {m.role === "assistant" ? (m.content ? <div className="wiki" dangerouslySetInnerHTML={{ __html: aHtmlConFormulas(sinMarca(m.content)) }} /> : <span className="suave">pensando…</span>) : m.content}
+            {m.destino?.ruta && <a className="bot-destino" href={m.destino.ruta}>↪ {m.destino.titulo}</a>}
+            {m.destino?.noEncontrado && <p className="suave">No encuentro ninguna página de «{m.destino.noEncontrado}» en Preparación PAU.</p>}
             {m.entrar && <> <button className="enlace-boton" onClick={() => entrar()}>Entrar con Google</button></>}
           </div>
         ))}
