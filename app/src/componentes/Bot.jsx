@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { useRuta } from "../domain/ruta.js";
 import { buscar, materialPara } from "../domain/buscador.js";
-import { aHtml } from "../domain/wiki.js";
+import { aHtmlConFormulas } from "../domain/formulas.js";
 import { useCuaderno } from "../domain/contexto.jsx";
 import { CON_FIREBASE, auth, entrar } from "../domain/firebase.js";
 
@@ -94,7 +94,7 @@ export default function Bot() {
           </div>
         ) : (
           <div key={i} className={`bot-msg ${m.role}`}>
-            {m.role === "assistant" ? (m.content ? <div className="wiki" dangerouslySetInnerHTML={{ __html: aHtml(m.content) }} /> : <span className="suave">pensando…</span>) : m.content}
+            {m.role === "assistant" ? (m.content ? <div className="wiki" dangerouslySetInnerHTML={{ __html: aHtmlConFormulas(m.content) }} /> : <span className="suave">pensando…</span>) : m.content}
             {m.entrar && <> <button className="enlace-boton" onClick={() => entrar()}>Entrar con Google</button></>}
           </div>
         ))}
