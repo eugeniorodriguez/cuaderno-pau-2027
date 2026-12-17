@@ -10,7 +10,17 @@
 //
 // Se cargan con import() dinámico: ni PixiJS ni las animaciones entran en el JS principal.
 // La velocidad y la pausa las controla el montador con app.ticker.speed: usa siempre ticker.deltaMS para el tiempo.
+import { mea } from "./mea/index.js";
+
 export const REGISTRO = {
   "recta-tangente": () => import("./recta-tangente.js"),
   "ventana-optima": () => import("./ventana-optima.js"),
+  // Matrices, de matesenaccion.com (ver mea/index.js)
+  "mat-elemento": mea(() => import("./mea/matElemento.js")),
+  "mat-tipos": mea(() => import("./mea/matTipos.js")),
+  "mat-traspuesta": mea(() => import("./mea/matTraspuesta.js")),
+  "mat-suma": mea(() => import("./mea/matSuma.js")),
+  "mat-producto": mea(() => import("./mea/matProducto.js")),
+  "mat-no-conmuta": mea(() => import("./mea/matNoConmuta.js")),
+  "mat-potencias": mea(() => import("./mea/matPotencias.js")),
 };

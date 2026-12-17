@@ -10,7 +10,7 @@
 import { REGISTRO } from "./index.js";
 
 const VELOCIDADES = [0.5, 1, 2];
-const VARIABLES = { texto: "--texto", suave: "--suave", acento: "--acento", acento2: "--acento-2", borde: "--borde", superficie: "--superficie", fondo: "--fondo" };
+const VARIABLES = { texto: "--texto", suave: "--suave", acento: "--acento", acento2: "--acento-2", borde: "--borde", verde: "--verde", ambar: "--ambar", superficie: "--superficie", fondo: "--fondo" };
 
 /** Lee los colores del tema actual de las variables CSS de styles.css. */
 function leerColores() {
