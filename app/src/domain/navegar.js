@@ -20,7 +20,6 @@ const SECCIONES = [
   { claves: ["inicio", "portada", "principal"], ruta: "#/", titulo: "Inicio" },
   { claves: ["agenda", "calendario"], ruta: "#/agenda", titulo: "Agenda" },
   { claves: ["progreso"], ruta: "#/progreso", titulo: "Progreso" },
-  { claves: ["notas", "nota", "calculadora", "media"], ruta: "#/notas", titulo: "Mis notas" },
   { claves: ["wiki", "conceptos"], ruta: "#/wiki", titulo: "Wiki" },
   { claves: ["examenes", "examen", "pau"], ruta: "#/examenes", titulo: "Exámenes PAU" },
   { claves: ["temario"], ruta: "#/temario", titulo: "Temario" },
@@ -64,7 +63,7 @@ export function resolverDestino(consulta) {
   // 3. La asignatura entera.
   if (asig && paginas[asig] && !palabras.length) return { ruta: rutaDe(paginas[asig]), titulo: paginas[asig].titulo };
 
-  // 4. Una sección de la app (agenda, notas…).
+  // 4. Una sección de la app (agenda, progreso…).
   const seccion = SECCIONES.find((s) => s.claves.some((c) => new RegExp(`\\b${c}\\b`).test(q)));
   if (seccion && palabras.every((w) => seccion.claves.includes(w) || ["mis", "mi"].includes(w))) return { ruta: seccion.ruta, titulo: seccion.titulo };
 

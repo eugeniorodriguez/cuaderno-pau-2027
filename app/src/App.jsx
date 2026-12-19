@@ -11,7 +11,6 @@ import Examenes from "./secciones/Examenes.jsx";
 import Wiki from "./secciones/Wiki.jsx";
 import Agenda from "./secciones/Agenda.jsx";
 import Progreso from "./secciones/Progreso.jsx";
-import Notas from "./secciones/Notas.jsx";
 
 const SECCIONES = [
   { id: "", nombre: "Inicio", icono: "⌂", Componente: Portada },
@@ -20,7 +19,6 @@ const SECCIONES = [
   { id: "wiki", nombre: "Wiki", icono: "⌘", Componente: Wiki },
   { id: "agenda", nombre: "Agenda", icono: "▦", Componente: Agenda },
   { id: "progreso", nombre: "Progreso", icono: "◔", Componente: Progreso },
-  { id: "notas", nombre: "Notas", icono: "∑", Componente: Notas },
 ];
 
 function useTema() {

@@ -1,10 +1,10 @@
-// Tus datos: progreso por tema (0-4), agenda de exámenes y notas (1º, 2º y PAU).
+// Tus datos: progreso por tema (0-4) y agenda de exámenes.
 // Con sesión de Google se guardan en Firestore (usuarios/{uid}); sin ella, en este navegador (localStorage).
 import { useEffect, useState, useCallback } from "react";
 import { CON_FIREBASE, auth, db, onAuthStateChanged, doc, onSnapshot, setDoc, updateDoc, deleteField, serverTimestamp } from "./firebase.js";
 
 const LOCAL = "cuaderno-pau-2027:datos";
-const vacio = { progreso: {}, agenda: [], notas: null };
+const vacio = { progreso: {}, agenda: [] };
 const leerLocal = () => { try { return { ...vacio, ...JSON.parse(localStorage.getItem(LOCAL)) }; } catch { return vacio; } };
 
 /** Usuario de Firebase (null si no ha entrado; undefined mientras se comprueba). */
@@ -42,10 +42,5 @@ export function useDatos(usuario) {
     else guardarLocal({ ...datos, agenda });
   }, [enNube, datos, ref]);
 
-  const setNotas = useCallback(async (notas) => {
-    if (enNube) await setDoc(ref, { notas, actualizado: serverTimestamp() }, { merge: true });
-    else guardarLocal({ ...leerLocal(), notas });
-  }, [enNube, ref]);
-
-  return { ...datos, enNube, setNivel, setAgenda, setNotas };
+  return { ...datos, enNube, setNivel, setAgenda };
 }
